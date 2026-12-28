@@ -3265,6 +3265,316 @@
       "path": "assets/v1/narration-catalogs/voice-pack-003.bin",
       "size": 5170448,
       "sha256": "03c4158826f597338bd1531c136552d084d6c724e8afe6bb760993ae9e26c274"
+    },
+    {
+      "path": "assets/v1/narration-imre/voice-pack-001.bin",
+      "sha256": "8579a5ab85dc0707f094dd000fb38a1c50de09a11fc127995a63f0a27371b0f9",
+      "size": 7683140
+    },
+    {
+      "path": "assets/v1/narration-imre/voice-pack-004.bin",
+      "sha256": "bf97357888066bcf9056a13dbb3b86a517f921b63b695ddb4c78a5d8f635c843",
+      "size": 7736157
+    },
+    {
+      "path": "assets/v1/narration-imre/voice-pack-006.bin",
+      "sha256": "c53054d48a7d47dce669f8f7fe7bc863c80cd5a05df0ee4f05d03b28c494c89d",
+      "size": 7684808
+    },
+    {
+      "path": "assets/v1/narration-imre/voice-pack-009.bin",
+      "sha256": "f8454c7961282c6ca6337a0cef6b6a7a5c296b25b88fadbd80e998cc57ec7802",
+      "size": 7750431
+    },
+    {
+      "path": "assets/v1/narration-imre/voice-pack-010.bin",
+      "sha256": "94f5f6c747fcb9d9ca0ecf8bf7132217e4caccc00d3c262cbd40c30c640f080c",
+      "size": 7730262
+    },
+    {
+      "path": "assets/v1/narration-imre/voice-pack-011.bin",
+      "sha256": "0aa0af2ccd83c3b725cebdba9cbdfa13fe6355e0297a18504883063d07c6a431",
+      "size": 7729111
+    },
+    {
+      "path": "assets/v1/narration-imre/voice-pack-012.bin",
+      "sha256": "5f826932beb074b5779d1825a09702826550e2b55f1bf6030a0b335fdd1a5498",
+      "size": 7777274
+    },
+    {
+      "path": "assets/v1/narration-imre/manifest.json",
+      "sha256": "d9d587d17940ecc2ea111e7c6f22c207634d8f56b5f2fbac8ec55beb9ff2f61f",
+      "size": 320253
+    },
+    {
+      "path": "assets/v1/narration-imre/VOICE-CREDIT.txt",
+      "sha256": "ea563674bed0ac6c08ccdbe6ae36ff73a6c64b276bf11591225220cee44a5204",
+      "size": 1536
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-000.bin",
+      "sha256": "9ef9ff45a9af51f042b5fb1fecaf772d594e64b90b7e5b1a7aaedd26e094b6b1",
+      "size": 5337214
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-001.bin",
+      "sha256": "e8d15f8f7fa6e37bf28b34f5d6655c98e4bf7a9263283f178d09ec0483f55f1a",
+      "size": 5442330
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-002.bin",
+      "sha256": "0749049d5c9094d2e7a37bc2ada9d95a955cd54ace912e8bbb5ce541799c5363",
+      "size": 4986449
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-003.bin",
+      "sha256": "dd5c46c0986fe200f418c3e40f376e80bb4496f53661981ce5df9553007fb923",
+      "size": 3941552
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-004.bin",
+      "sha256": "3e97eb698a7582e38a4dda7b6872e1ccd6ddc72cc467400381cb2bd77ba8bfdc",
+      "size": 5338891
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-005.bin",
+      "sha256": "e0f7d69f76e66e3577f0b0ce53d649a68fada9c841410aaa62676dd211322dd1",
+      "size": 5769287
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-006.bin",
+      "sha256": "06e55b77028dee5198faf9a0530e103833bdeb132e55524ba4e0bfa7ec4cc301",
+      "size": 5810558
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-007.bin",
+      "sha256": "e6024a52808be8d71031170d2a3c5b2e9e03a69523b788efc9994ba748a0d87c",
+      "size": 5846086
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-008.bin",
+      "sha256": "10203326aa4404a6fe51c293ec7ac85a06b972575437780938ce2fb90c613a7f",
+      "size": 5587159
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-009.bin",
+      "sha256": "2879ac95b868f22e38cc2a9c6f39fe84e5fa89ad6693b106c187445838a1f9e9",
+      "size": 5595307
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-010.bin",
+      "sha256": "ccf3f9e0231d84b98240c771b5aa14334a964b32811eb41013d62ce76a269e70",
+      "size": 5625405
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-011.bin",
+      "sha256": "9c5db689a1ca0d1fc92773721afe48b4b4a1185883b2b49fbf971bcb03b1709a",
+      "size": 4963352
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-012.bin",
+      "sha256": "bfbfe5133d195c62985d71ebfbffa0419140be16b81bc9bc947c0dae0b6b8b89",
+      "size": 4772143
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-013.bin",
+      "sha256": "631241122c4dc3246179afc620f4649c2e6197242548df0ea6930527aac8eb7c",
+      "size": 4883734
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-014.bin",
+      "sha256": "b0f5a7698ae716e8626eaafb52edfe5b4bf85df3b83d68d434efb50a30e0ef35",
+      "size": 4915611
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-015.bin",
+      "sha256": "3c73b3cd86e879e160640f9b346ebca2803323f6fa60b59e9930cedba0218f45",
+      "size": 5649118
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-016.bin",
+      "sha256": "19debe7b716d2297506826cff851ab97928c546be731da56fa0db3dc9ca92ada",
+      "size": 6261531
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-017.bin",
+      "sha256": "ebc144744cccdfc55a20ee97b557dcb4611261ce795165eb601545ef8ab9e414",
+      "size": 4333393
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-018.bin",
+      "sha256": "8981870687b69ce7e3d72ebb0065b18fbd7d54a0cc024e79c234687b094dd126",
+      "size": 4543719
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-019.bin",
+      "sha256": "9177a855693384a0a3a29688da8821276bce8f87881eb904c009222a52c5b45a",
+      "size": 4705051
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-020.bin",
+      "sha256": "27340cfea7a7a9e1ef03f2791727cf300eaa23c7c1894cfd03f89f9abd3f976d",
+      "size": 4826264
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-021.bin",
+      "sha256": "2cd70c37ab80cc8e9515460961119ebc5fc106b3e093b398f077133a391dccca",
+      "size": 4811419
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-022.bin",
+      "sha256": "72a5ea1fde438a6f1941e8fa1ab00faf4e356e93a6c392658ac7ff4211dd4f3c",
+      "size": 4711741
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-023.bin",
+      "sha256": "b7d0d32cd7e8fd13101e3028e1ac714736d5440f6dae270721dffbb8588ceb0b",
+      "size": 4683734
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-024.bin",
+      "sha256": "67cc1fefb97bfe50d3f8ddad0b01f1e6ed8469fcfa85ec2115bb2ea71ee01384",
+      "size": 4663253
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-025.bin",
+      "sha256": "4178b95b9d5bab134635a09ee658ddf936df672b45af2713fe42c952ca7d4de7",
+      "size": 4726155
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-026.bin",
+      "sha256": "060ca7b76db70ad08b361d634437f3ced66c3231844743fcbee42f2cb63d3757",
+      "size": 4815923
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-027.bin",
+      "sha256": "bfaa0142f249d3328f589dc7cf81dcb637623464391dfc300ca3250efc75daab",
+      "size": 4670054
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-028.bin",
+      "sha256": "e63d94d94a0a539878334a726ed43159d0c2415fdad35a0ec7b579259d2a9e11",
+      "size": 4436215
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-029.bin",
+      "sha256": "14e3176b10d8562031b03792e1e4aefaa4abb00d05ab348f36f413fc71e76b78",
+      "size": 4515407
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-030.bin",
+      "sha256": "d31bd5360c5ab9530bc9d9666e7a1070fcb73ab70994ac3925ac145164919a0f",
+      "size": 4462533
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-031.bin",
+      "sha256": "89470be20e389bde8760e761c73488092e33903d9d8dc89db481fa9d311c43db",
+      "size": 4588020
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-032.bin",
+      "sha256": "b1575c3724ede5be4195191dd79b9a06a84a6265c019eae2ce572e3e71a6dae4",
+      "size": 4515410
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-033.bin",
+      "sha256": "0ada54b82618f9000305a8df9e16028deddd8e2461a7d0a35bfeea4d9b2e545b",
+      "size": 4439860
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-034.bin",
+      "sha256": "7c9326d1785692b3d03551cfbc69a8b9a069b492a58f9ef1418c07cb3e931f1c",
+      "size": 4424391
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-035.bin",
+      "sha256": "05d99d1dd4cde0b4e281fc0114e125edf7fe505381029368afe86b4b0f8ec79d",
+      "size": 4467134
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-036.bin",
+      "sha256": "b5d5f223b868a0667ce8eb4b2eba71018488f0e510a3200d0f5231bb93823202",
+      "size": 4480718
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-037.bin",
+      "sha256": "36005578dc6fdacc9fd727462045c44c37afb73f050cd72cc9a95ccad4775b66",
+      "size": 4551038
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-038.bin",
+      "sha256": "8f5872524c8d15484c23d28907337543d38226cb6c24ba809593ed864dff0729",
+      "size": 4896060
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-039.bin",
+      "sha256": "c2ff00294cb8e52b874d412fc5b52a51ba08698fd346c866557a54fd890b7a6f",
+      "size": 5868131
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-040.bin",
+      "sha256": "d4f3df5f0660b2ad3b6a0a8cd06f0f608d03a1e8975b96f00d689d83fc7d0941",
+      "size": 5908986
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-041.bin",
+      "sha256": "d4afc4894d9d3508a84cb630ec9aacd8d3b06a18d092c6d6882a2f4993c3ec71",
+      "size": 5394685
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-042.bin",
+      "sha256": "5c2636a32d8122cfcb1664b19a6a340abb1a68c87e3a46a3655b884bf388ac43",
+      "size": 4732426
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-043.bin",
+      "sha256": "4522b2505a30fd720e72cd1b2ee737e733ef8e32b0815b357a8d859de157c7f4",
+      "size": 4630766
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-044.bin",
+      "sha256": "7839a21c200cb82ebc002239c6e9294032eed6e531c9077f2fde13c5111164bf",
+      "size": 4816752
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-045.bin",
+      "sha256": "3e1795ef033f076eea3f8c22ceee911cc5c97e59f0581906d3d0760205ca2134",
+      "size": 4738073
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-046.bin",
+      "sha256": "2f25b04440da7c7012f5eb3730ae202214452358b87b5df06be15f9957af731a",
+      "size": 4808295
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-047.bin",
+      "sha256": "834e5c6e88b1f1635f15425fb7161ba3feaa1e1e79d6437a909b81d78f164688",
+      "size": 4570473
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-048.bin",
+      "sha256": "e2abd491e7f1405e40d85fae7b9ff91499c5a46642984f67ae389c979caacb27",
+      "size": 4593774
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-049.bin",
+      "sha256": "cf84ad6bff3fbc1ac2828d4f43fb36ee9cb904affc9daf8441b5faa1d8ad981b",
+      "size": 4075082
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/exo-pack-050.bin",
+      "sha256": "ac1595eb202466d9e46b9072606f28dde62faeca7166c17c2fec450d1ae6380b",
+      "size": 2977885
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/pack-manifest.json",
+      "sha256": "3f22cf6186b8f5383e31dc66e61d771566b2742b6590b05be781c828dc6ccbf5",
+      "size": 1688269
+    },
+    {
+      "path": "assets/v1/narration-imre-exo/VOICE-CREDIT.txt",
+      "sha256": "ea563674bed0ac6c08ccdbe6ae36ff73a6c64b276bf11591225220cee44a5204",
+      "size": 1536
     }
   ]
 }
