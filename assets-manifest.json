@@ -3575,6 +3575,41 @@
       "path": "assets/v1/narration-imre-exo/VOICE-CREDIT.txt",
       "sha256": "ea563674bed0ac6c08ccdbe6ae36ff73a6c64b276bf11591225220cee44a5204",
       "size": 1536
+    },
+    {
+      "path": "assets/v1/narration-course-anna/VOICE-CREDIT.txt",
+      "sha256": "fe66d43f96048c7f7e30ccfad0b89a44fa9f3a806f7ca5b5b53ffc273da5033a",
+      "size": 2485
+    },
+    {
+      "path": "assets/v1/narration-course-anna/manifest.json",
+      "sha256": "e47e2a2cece6a6b6a55236cce79c6ea92f9396fb15329c466c32c35211c8deb0",
+      "size": 70857
+    },
+    {
+      "path": "assets/v1/narration-course-anna/voice-pack-000.bin",
+      "sha256": "b805f77f3ed4eb16f9333ad2422900ad1d4d0f3dfe5e7f3c5211c70bd73dcfd0",
+      "size": 7821993
+    },
+    {
+      "path": "assets/v1/narration-course-anna/voice-pack-001.bin",
+      "sha256": "3bc7eff5c996f6296043132e7580edb4be93501a2eef4e242f4f42baf2cf6789",
+      "size": 911891
+    },
+    {
+      "path": "assets/v1/narration-course-imre/VOICE-CREDIT.txt",
+      "sha256": "fe66d43f96048c7f7e30ccfad0b89a44fa9f3a806f7ca5b5b53ffc273da5033a",
+      "size": 2485
+    },
+    {
+      "path": "assets/v1/narration-course-imre/manifest.json",
+      "sha256": "3198dec790145149847dd608ad99e05d008859089eca098f4124ccd97f44f874",
+      "size": 70600
+    },
+    {
+      "path": "assets/v1/narration-course-imre/voice-pack-000.bin",
+      "sha256": "55ab748d5ddb6cf29265c1f972ebc7dc7c88fac56006dd70a18fd53ad68fe5aa",
+      "size": 5321074
     }
   ]
 }
