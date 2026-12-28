@@ -1,0 +1,20 @@
+ORBITA magyar szintetikus narrátorhangok (nem valódi gyermekek vagy tinédzserek, nem személyutánzás).
+A „Lányhang” és „Fiúhang” kifejezések a két választható fiktív narrátorstílust jelölik.
+Lányhang: Piper hu_HU-anna-medium. Magyar hangadat CC0. Tanítási alap Hi-Fi Multi-Speaker English TTS, Cori Samuel (92. felolvasó), CC BY 4.0, https://www.openslr.org/109/ és https://creativecommons.org/licenses/by/4.0/.
+https://huggingface.co/rhasspy/piper-voices/tree/main/hu/hu_HU/anna/medium
+Fiúhang: Piper hu_HU-imre-medium. Magyar hangadat CC0; az alapmodell nl_BE-rdh-medium, CC0.
+https://huggingface.co/rhasspy/piper-voices/tree/main/hu/hu_HU/imre/medium
+https://github.com/OHF-Voice/voice-datasets
+https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md
+Piper 1.9.2 / Open Home Foundation, GPL-3.0-or-later: https://github.com/OHF-Voice/piper1-gpl
+A hangmintákat helyben, ONNX Runtime 1.28.0 (CPU) segítségével szintetizáltuk. A telemetria-kliens endpointja nem szerepelt az ellenőrzött csomag natív könyvtáraiban; a telemetria tiltását is a folyamat indítása előtt beállítottuk. Nincs felhős TTS.
+A hangok módosítása: tempó enyhe gyorsítása, formánst megtartó enyhe hangmagasság-emelés, hangerő-normalizálás és MP3-tömörítés. Nem állítunk valódi életkort vagy emberi előadót.
+Anna model SHA-256: 134086669d0c0565672a4d9db812d8a8578d8dfc8f675a3f730456cf535bd1f2
+Imre model SHA-256: bcec8e6e5404baca0fcaf2895da4d02d414d3340b9f80bd94a2112b5c67061ae
+
+English-language phrase segments use separate, non-cloned official Piper en_US voices:
+Kathleen medium (US English) — OHF Voice dataset CC0; hifi_tts_92 / Cori Samuel base CC BY 4.0, model SHA256 173115e17ff8efb7aa895a4957fb0bccf7c6d9048d82f8c5821902a68f959cc3.
+https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/kathleen/medium
+Joe medium (US English) — OHF Voice dataset CC0, nl_BE-rdh base CC0, model SHA256 abf4b998e34045cbd00eaf050de2de620f81ded6eb8b85a24b022a1c2b3f08d2.
+https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/joe/medium
+English model segments use native English phonemization, independently synthesized offline. Speaker timbre can change at language boundaries; no claim of the same human voice or of exact regional accent for all foreign names. Quiet boundary join, normalized loudness; Imre youth DSP applied to mixed audio. Original Hungarian text and exact keys preserved. No runtime AI requests.

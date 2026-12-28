@@ -3655,6 +3655,21 @@
       "path": "assets/v1/narration-pronunciation-imre/voice-pack-001.bin",
       "sha256": "1e4c2ba7c83a772bbcc9fa419ebd7ad80fcfc6fa69c1f7b029c11a295f3ec048",
       "size": 7793232
+    },
+    {
+      "path": "assets/v1/narration-creation-scene-depth-imre/VOICE-CREDIT.txt",
+      "sha256": "fe66d43f96048c7f7e30ccfad0b89a44fa9f3a806f7ca5b5b53ffc273da5033a",
+      "size": 2485
+    },
+    {
+      "path": "assets/v1/narration-creation-scene-depth-imre/manifest.json",
+      "sha256": "3c858720f80087d5b182b3687ddb7915534d61fc4448bd2699fc511bb5cc9dcb",
+      "size": 82229
+    },
+    {
+      "path": "assets/v1/narration-creation-scene-depth-imre/voice-pack-000.bin",
+      "sha256": "aec8d26ea51e6addddb4edd175b4bc8ff08e60aa7d2094c13cedce769a09ba0b",
+      "size": 4458524
     }
   ]
 }
