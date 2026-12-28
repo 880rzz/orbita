@@ -3610,6 +3610,51 @@
       "path": "assets/v1/narration-course-imre/voice-pack-000.bin",
       "sha256": "55ab748d5ddb6cf29265c1f972ebc7dc7c88fac56006dd70a18fd53ad68fe5aa",
       "size": 5321074
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-anna/VOICE-CREDIT.txt",
+      "sha256": "fe66d43f96048c7f7e30ccfad0b89a44fa9f3a806f7ca5b5b53ffc273da5033a",
+      "size": 2485
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-anna/manifest.json",
+      "sha256": "034f16e955a38f3f9a26100127d804f53cd5ccfeb147c5c8d6a97375c3487304",
+      "size": 200731
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-anna/voice-pack-000.bin",
+      "sha256": "817a41a57ae785ed327356ef011bd37337097e80fc63067bba58bece9d736b9b",
+      "size": 7750124
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-anna/voice-pack-001.bin",
+      "sha256": "c6d1104d975b08360f50860036f8b5473d9bca9906edd8f333b5f5ef274d154d",
+      "size": 7826402
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-anna/voice-pack-002.bin",
+      "sha256": "e3ae29691d2aa66e8bdd19f51815a48dc206a665f10beba2ae98f3f419539755",
+      "size": 6936920
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-imre/VOICE-CREDIT.txt",
+      "sha256": "fe66d43f96048c7f7e30ccfad0b89a44fa9f3a806f7ca5b5b53ffc273da5033a",
+      "size": 2485
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-imre/manifest.json",
+      "sha256": "420313b5f9bc4b55a180686466c4f83116bbf1d9272923dc8d3ab0208a404cd5",
+      "size": 200682
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-imre/voice-pack-000.bin",
+      "sha256": "e930c6ece21c2990e8f58d307e237ed9cc8ba994e581c32c792c411b7043ea19",
+      "size": 7846506
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-imre/voice-pack-001.bin",
+      "sha256": "1e4c2ba7c83a772bbcc9fa419ebd7ad80fcfc6fa69c1f7b029c11a295f3ec048",
+      "size": 7793232
     }
   ]
 }
