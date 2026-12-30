@@ -3323,8 +3323,8 @@
     },
     {
       "path": "assets/v1/freshness/source-registry.json",
-      "sha256": "38255ecd61deb5fdaef2ec3f30f5fdfab052e846e1f8f494193a635a7a24f18c",
-      "size": 14196
+      "sha256": "6dd8e9b64c60fc228d82bb86b24ac1060fb8e612f797a021de7c3f6ef0e728d5",
+      "size": 14493
     }
   ]
 }

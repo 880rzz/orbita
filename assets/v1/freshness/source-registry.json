@@ -237,13 +237,19 @@
     },
     "mpc": {
       "labelHu": "MPC obszervatórium-adatok",
-      "count": 2711,
+      "count": 2745,
       "sourceIds": [
         "mpc-observatories"
       ],
       "dataImportedAt": "2026-12-28T12:42:00Z",
       "baselineFile": "observatory-catalog.json",
-      "idField": "code"
+      "idField": "code",
+      "checkFields": [
+        "code",
+        "name",
+        "observations_type"
+      ],
+      "noteHu": "2711 rögzített koordinátájú és 34 nem fix MPC-állomáskód; koordináták forrásparallaxison alapuló újraszámítását külön szakmai ellenőrzés nélkül nem frissítjük."
     },
     "observatories-extra": {
       "labelHu": "Válogatott űrtávcsövek és földi kamerák",
