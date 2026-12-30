@@ -3310,6 +3310,11 @@
       "path": "assets/v1/narration-pronunciation-anna/voice-pack-002.bin",
       "sha256": "e3ae29691d2aa66e8bdd19f51815a48dc206a665f10beba2ae98f3f419539755",
       "size": 6936920
+    },
+    {
+      "path": "assets/v1/satellites/catalog-update.json",
+      "sha256": "107f7def0a0922a53369b424b5f8ab2228221cac1aa9a44892a39e44ac1d8362",
+      "size": 231024
     }
   ]
 }
