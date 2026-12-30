@@ -3315,6 +3315,16 @@
       "path": "assets/v1/satellites/catalog-update.json",
       "sha256": "107f7def0a0922a53369b424b5f8ab2228221cac1aa9a44892a39e44ac1d8362",
       "size": 231024
+    },
+    {
+      "path": "assets/v1/freshness/source-checks.json",
+      "sha256": "68bd0b9a26774fb8b69f6037c246f6ce68a1ad23e531c6d57c39665d3d7739ac",
+      "size": 99408
+    },
+    {
+      "path": "assets/v1/freshness/source-registry.json",
+      "sha256": "38255ecd61deb5fdaef2ec3f30f5fdfab052e846e1f8f494193a635a7a24f18c",
+      "size": 14196
     }
   ]
 }
