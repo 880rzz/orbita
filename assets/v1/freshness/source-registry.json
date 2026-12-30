@@ -1,0 +1,468 @@
+{
+  "schemaVersion": 1,
+  "snapshotURL": "https://880rzz.github.io/orbita/assets/v1/freshness/source-checks.json",
+  "policy": {
+    "minIntervalHours": 24,
+    "browserCacheHours": 6,
+    "maxSnapshotBytes": 1048576,
+    "coverage": "Csoportos forrásellenőrzés ≠ objektumonkénti adatfrissítés. Forrásadat átvétele ≠ mérési epoch. Csak mért/igazolt rekord módosítható."
+  },
+  "sources": {
+    "nasa-planets": {
+      "labelHu": "NASA bolygó-adatlapok",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "mode": "index",
+      "maxBytes": 512000,
+      "minIntervalHours": 24,
+      "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése."
+    },
+    "jpl-moon-discovery": {
+      "labelHu": "JPL holdfelfedezések",
+      "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+      "mode": "index",
+      "maxBytes": 1048576,
+      "minIntervalHours": 24,
+      "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése."
+    },
+    "jpl-moon-orbit": {
+      "labelHu": "JPL átlagos holdpályák",
+      "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "mode": "index",
+      "maxBytes": 2097152,
+      "minIntervalHours": 24,
+      "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése."
+    },
+    "nasa-exoplanets": {
+      "labelHu": "NASA Exoplanet Archive – kiválasztott TAP mezők",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Csy_dist%2Csy_plx%2Cdisc_year%2Cdiscoverymethod%2Cpl_rade%2Cpl_bmasse%2Cpl_bmassprov%2Cpl_orbper%2Cpl_orbsmax%2Cpl_orbeccen+from+ps+where+default_flag%3D1+order+by+pl_name&format=json",
+      "mode": "exo-records",
+      "maxBytes": 8388608,
+      "minIntervalHours": 24,
+      "coverageHu": "Egyedi rekordazonosítók, a lekérdezett mezők erejéig."
+    },
+    "mpc-observatories": {
+      "labelHu": "Minor Planet Center obszervatóriumkódok",
+      "url": "https://data.minorplanetcenter.net/api/obscodes",
+      "mode": "mpc-records",
+      "maxBytes": 4194304,
+      "minIntervalHours": 24,
+      "coverageHu": "Egyedi rekordazonosítók, a lekérdezett mezők erejéig.",
+      "requestBody": {},
+      "documentation": "https://docs.minorplanetcenter.net/mpc-ops-docs/apis/obscodes/"
+    },
+    "iau-meteor": {
+      "labelHu": "IAU Meteor Data Center – established showers",
+      "url": "https://iaumdc.astro.sk/downloads/lists_shw_data/streamestablisheddata.json",
+      "mode": "index",
+      "maxBytes": 4194304,
+      "minIntervalHours": 24,
+      "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése."
+    },
+    "imo-meteor-calendar": {
+      "labelHu": "International Meteor Organization – éves naptár",
+      "url": "https://www.imo.net/files/data/calendar/cal2027.pdf",
+      "mode": "document",
+      "maxBytes": 8388608,
+      "minIntervalHours": 24,
+      "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése."
+    },
+    "jpl-sbdb": {
+      "labelHu": "JPL Small-Body Database – dokumentáció",
+      "url": "https://ssd-api.jpl.nasa.gov/doc/sbdb.html",
+      "mode": "index",
+      "maxBytes": 1048576,
+      "minIntervalHours": 24,
+      "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése."
+    },
+    "jpl-horizons": {
+      "labelHu": "JPL Horizons – dokumentáció",
+      "url": "https://ssd.jpl.nasa.gov/horizons/manual.html",
+      "mode": "index",
+      "maxBytes": 2097152,
+      "minIntervalHours": 24,
+      "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése."
+    },
+    "nasa-eclipses": {
+      "labelHu": "NASA GSFC fogyatkozáskatalógus",
+      "url": "https://eclipse.gsfc.nasa.gov/SEcat5/SEcatalog.html",
+      "mode": "index",
+      "maxBytes": 1048576,
+      "minIntervalHours": 24,
+      "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése."
+    },
+    "gaia-gcns": {
+      "labelHu": "GAVO Gaia közeli csillagok – forráskatalógus",
+      "url": "https://dc.zah.uni-heidelberg.de/tableinfo/gcns.main?alphaOrder=True",
+      "mode": "index",
+      "maxBytes": 1048576,
+      "minIntervalHours": 24,
+      "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése."
+    },
+    "cns5": {
+      "labelHu": "GAVO CNS5 – forráskatalógus",
+      "url": "https://dc.g-vo.org/tableinfo/cns5.main",
+      "mode": "index",
+      "maxBytes": 1048576,
+      "minIntervalHours": 24,
+      "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése."
+    },
+    "nasa-missions": {
+      "labelHu": "NASA – tudományos küldetések indexe",
+      "url": "https://science.nasa.gov/missions/",
+      "mode": "index",
+      "maxBytes": 2097152,
+      "minIntervalHours": 24,
+      "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése."
+    },
+    "nasa-models": {
+      "labelHu": "NASA 3D Resources – gyűjtemény",
+      "url": "https://science.nasa.gov/3d-resources/",
+      "mode": "index",
+      "maxBytes": 2097152,
+      "minIntervalHours": 24,
+      "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése."
+    },
+    "nasa-media": {
+      "labelHu": "NASA – fotó és média felhasználási szabályok",
+      "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "mode": "index",
+      "maxBytes": 1048576,
+      "minIntervalHours": 24,
+      "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése."
+    },
+    "usgs-terrain": {
+      "labelHu": "USGS Astrogeology – bolygófelszín adatkereső",
+      "url": "https://astrogeology.usgs.gov/search",
+      "mode": "index",
+      "maxBytes": 2097152,
+      "minIntervalHours": 24,
+      "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése."
+    },
+    "nasa-pds": {
+      "labelHu": "NASA Planetary Data System – adatkatalógus",
+      "url": "https://pds.nasa.gov/",
+      "mode": "index",
+      "maxBytes": 1048576,
+      "minIntervalHours": 24,
+      "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése."
+    },
+    "esa-archives": {
+      "labelHu": "ESA Planetary Science Archive",
+      "url": "https://www.cosmos.esa.int/web/psa",
+      "mode": "index",
+      "maxBytes": 2097152,
+      "minIntervalHours": 24,
+      "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése."
+    },
+    "nasa-apollo": {
+      "labelHu": "NASA LRO felszíni leszállóhely-jegyzék",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_sites.html",
+      "mode": "index",
+      "maxBytes": 1048576,
+      "minIntervalHours": 24,
+      "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése."
+    },
+    "celestrak-existing": {
+      "labelHu": "CelesTrak – külön napi civil pályaelem automatizmus",
+      "url": "https://celestrak.org/NORAD/elements/index.php",
+      "mode": "external-lane",
+      "maxBytes": 0,
+      "minIntervalHours": 24,
+      "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése."
+    }
+  },
+  "datasets": {
+    "planets": {
+      "labelHu": "Nap és bolygók",
+      "count": 9,
+      "sourceIds": [
+        "nasa-planets"
+      ],
+      "sourceCheckedAt": "2026-12-28",
+      "dataImportedAt": null
+    },
+    "moons": {
+      "labelHu": "Bolygók holdjai és pályaelemeik",
+      "count": 456,
+      "sourceIds": [
+        "jpl-moon-discovery",
+        "jpl-moon-orbit"
+      ],
+      "sourceCheckedAt": "2026-12-28",
+      "dataImportedAt": null
+    },
+    "pluto": {
+      "labelHu": "Plútó és öt holdja",
+      "count": 6,
+      "sourceIds": [
+        "jpl-moon-discovery",
+        "jpl-moon-orbit"
+      ],
+      "sourceCheckedAt": "2026-12-28",
+      "dataImportedAt": null
+    },
+    "exoplanets": {
+      "labelHu": "NASA exobolygó-katalógus",
+      "count": 6488,
+      "sourceIds": [
+        "nasa-exoplanets"
+      ],
+      "dataImportedAt": "2026-12-28T11:09:04.866398+00:00",
+      "baselineFile": "exoplanets.json",
+      "idField": "pl_name",
+      "checkFields": [
+        "pl_name",
+        "hostname",
+        "ra",
+        "dec",
+        "sy_dist",
+        "sy_plx",
+        "disc_year",
+        "discoverymethod",
+        "pl_rade",
+        "pl_bmasse",
+        "pl_bmassprov",
+        "pl_orbper",
+        "pl_orbsmax",
+        "pl_orbeccen"
+      ]
+    },
+    "exo-photos": {
+      "labelHu": "Exobolygók megfigyelési képei",
+      "count": 13,
+      "sourceIds": [
+        "nasa-media"
+      ],
+      "dataImportedAt": "2026-12-28T11:10:37.561478+00:00"
+    },
+    "mpc": {
+      "labelHu": "MPC obszervatórium-adatok",
+      "count": 2745,
+      "sourceIds": [
+        "mpc-observatories"
+      ],
+      "dataImportedAt": "2026-12-28T12:42:00Z",
+      "baselineFile": "observatory-catalog.json",
+      "idField": "code",
+      "checkFields": [
+        "code",
+        "name",
+        "observations_type"
+      ],
+      "noteHu": "2711 rögzített koordinátájú és 34 nem fix MPC-állomáskód; koordináták forrásparallaxison alapuló újraszámítását külön szakmai ellenőrzés nélkül nem frissítjük."
+    },
+    "observatories-extra": {
+      "labelHu": "Válogatott űrtávcsövek és földi kamerák",
+      "count": 32,
+      "sourceIds": [
+        "nasa-missions",
+        "esa-archives"
+      ],
+      "sourceCheckedAt": "2026-12-28T12:52:00Z"
+    },
+    "satellites": {
+      "labelHu": "Civil műhold OMM/TLE",
+      "count": 327,
+      "sourceIds": [
+        "celestrak-existing"
+      ],
+      "dataImportedAt": "2026-12-28T13:13:26Z",
+      "noteHu": "A rekord saját epochja és forráslekérése elsődleges. Meglévő napi külön frissítőautomatizmus."
+    },
+    "comets": {
+      "labelHu": "JPL kiségitest és üstökös adatok",
+      "count": 14,
+      "sourceIds": [
+        "jpl-sbdb"
+      ],
+      "dataImportedAt": "2026-12-28"
+    },
+    "meteors": {
+      "labelHu": "Meteorrajok: IMO/IAU",
+      "count": 12,
+      "sourceIds": [
+        "iau-meteor",
+        "imo-meteor-calendar"
+      ]
+    },
+    "trajectory": {
+      "labelHu": "JPL Horizons dokumentált pályaablakok",
+      "count": 48,
+      "sourceIds": [
+        "jpl-horizons"
+      ],
+      "dataImportedAt": null
+    },
+    "mission-models": {
+      "labelHu": "Űreszközmodellek",
+      "count": 59,
+      "sourceIds": [
+        "nasa-models",
+        "esa-archives"
+      ],
+      "dataImportedAt": null
+    },
+    "telescope-models": {
+      "labelHu": "Űrtávcsőmodellek",
+      "count": 10,
+      "sourceIds": [
+        "nasa-models",
+        "esa-archives"
+      ],
+      "dataImportedAt": null
+    },
+    "mission-events": {
+      "labelHu": "Űrküldetések történeti eseményei",
+      "count": 108,
+      "sourceIds": [
+        "nasa-missions",
+        "esa-archives"
+      ],
+      "dataImportedAt": null
+    },
+    "history": {
+      "labelHu": "Űrtörténeti események",
+      "count": 176,
+      "sourceIds": [
+        "nasa-missions",
+        "nasa-eclipses"
+      ],
+      "dataImportedAt": null
+    },
+    "eclipses": {
+      "labelHu": "NASA GSFC teljes és hibrid fogyatkozások",
+      "count": 3742,
+      "sourceIds": [
+        "nasa-eclipses"
+      ],
+      "dataImportedAt": null
+    },
+    "gaia": {
+      "labelHu": "Gaia EDR3 GCNS csillagok",
+      "count": 331312,
+      "sourceIds": [
+        "gaia-gcns"
+      ],
+      "dataImportedAt": null
+    },
+    "cns5": {
+      "labelHu": "CNS5 közeli csillagok",
+      "count": 5909,
+      "sourceIds": [
+        "cns5"
+      ],
+      "dataImportedAt": null
+    },
+    "body-photos": {
+      "labelHu": "Égitestek megfigyelési fényképei",
+      "count": 56,
+      "sourceIds": [
+        "nasa-media",
+        "esa-archives"
+      ],
+      "dataImportedAt": null,
+      "recordEvidence": {
+        "amalthea": {
+          "checkedAt": "2026-12-28"
+        },
+        "thebe": {
+          "checkedAt": "2026-12-28"
+        },
+        "metis": {
+          "checkedAt": "2026-12-28"
+        },
+        "adrastea": {
+          "checkedAt": "2026-12-28"
+        },
+        "himalia": {
+          "checkedAt": "2026-12-28"
+        },
+        "atlas": {
+          "checkedAt": "2026-12-28"
+        },
+        "telesto": {
+          "checkedAt": "2026-12-28"
+        },
+        "calypso": {
+          "checkedAt": "2026-12-28"
+        },
+        "methone": {
+          "checkedAt": "2026-12-28"
+        },
+        "nereid": {
+          "checkedAt": "2026-12-28"
+        },
+        "charon": {
+          "checkedAt": "2026-12-28"
+        },
+        "styx": {
+          "checkedAt": "2026-12-28"
+        },
+        "kerberos": {
+          "checkedAt": "2026-12-28"
+        },
+        "nix": {
+          "checkedAt": "2026-12-28"
+        },
+        "hydra": {
+          "checkedAt": "2026-12-28"
+        }
+      }
+    },
+    "terrain": {
+      "labelHu": "Felszíni mérés és archív megfigyelési fotók",
+      "count": 62,
+      "sourceIds": [
+        "usgs-terrain",
+        "nasa-pds",
+        "esa-archives"
+      ],
+      "dataImportedAt": null,
+      "recordEvidence": {
+        "moon-apollo11-lola": {
+          "checkedAt": "2026-12-30"
+        },
+        "mars-gale-hires": {
+          "checkedAt": "2026-12-30"
+        },
+        "enceladus-south-schenk": {
+          "checkedAt": "2026-12-30"
+        }
+      }
+    },
+    "apollo": {
+      "labelHu": "Apollo leszállóhelyadatok, NASA/LROC",
+      "count": 6,
+      "sourceIds": [
+        "nasa-apollo",
+        "nasa-pds"
+      ],
+      "dataImportedAt": null
+    },
+    "interior": {
+      "labelHu": "ISS és Columbia belső forrásanyag",
+      "count": 2,
+      "sourceIds": [
+        "nasa-missions",
+        "nasa-models"
+      ],
+      "dataImportedAt": null
+    },
+    "space-audio": {
+      "labelHu": "Eredeti archív űrhangok",
+      "count": 19,
+      "sourceIds": [
+        "nasa-media",
+        "esa-archives"
+      ],
+      "dataImportedAt": null
+    },
+    "education": {
+      "labelHu": "Szerkesztett oktatási magyarázatok és szimbolikus történet",
+      "count": null,
+      "sourceIds": [],
+      "dataImportedAt": null,
+      "noteHu": "Szerkesztői tartalom; nem élő tudományos adat."
+    }
+  }
+}
