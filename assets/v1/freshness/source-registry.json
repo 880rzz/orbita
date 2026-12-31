@@ -9,12 +9,15 @@
   },
   "sources": {
     "nasa-planets": {
-      "labelHu": "NASA bolygó-adatlapok",
-      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "labelHu": "NASA Science – bolygók áttekintése",
+      "url": "https://science.nasa.gov/solar-system/planets/",
       "mode": "index",
-      "maxBytes": 512000,
+      "maxBytes": 1048576,
       "minIntervalHours": 24,
-      "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése."
+      "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése.",
+      "previousURL": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "endpointNoteHu": "HTTP 503 a korábbi NSSDC ténytáblán; az új NASA-oldal hivatalos csoportos áttekintés, nem a ténytábla számainak pótlása.",
+      "endpointDiagnosedAt": "2026-12-31"
     },
     "jpl-moon-discovery": {
       "labelHu": "JPL holdfelfedezések",
@@ -107,12 +110,15 @@
       "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése."
     },
     "nasa-missions": {
-      "labelHu": "NASA – tudományos küldetések indexe",
-      "url": "https://science.nasa.gov/missions/",
+      "labelHu": "NASA Science – tudományos küldetések",
+      "url": "https://science.nasa.gov/science-missions/",
       "mode": "index",
       "maxBytes": 2097152,
       "minIntervalHours": 24,
-      "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése."
+      "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése.",
+      "previousURL": "https://science.nasa.gov/missions/",
+      "endpointNoteHu": "HTTP 302 a régi útvonalon; az új, hivatalos küldetésindex közvetlenül elérhető.",
+      "endpointDiagnosedAt": "2026-12-31"
     },
     "nasa-models": {
       "labelHu": "NASA 3D Resources – gyűjtemény",
@@ -131,12 +137,15 @@
       "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése."
     },
     "usgs-terrain": {
-      "labelHu": "USGS Astrogeology – bolygófelszín adatkereső",
-      "url": "https://astrogeology.usgs.gov/search",
+      "labelHu": "USGS Astrogeology – bolygótérképek",
+      "url": "https://www.usgs.gov/centers/astrogeology-science-center/maps",
       "mode": "index",
       "maxBytes": 2097152,
       "minIntervalHours": 24,
-      "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése."
+      "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése.",
+      "previousURL": "https://astrogeology.usgs.gov/search",
+      "endpointNoteHu": "HTTP 403 a korábbi keresőn; a nyilvános, külön hivatalos térképindex használata. Nem a korlátozott végpont megkerülése.",
+      "endpointDiagnosedAt": "2026-12-31"
     },
     "nasa-pds": {
       "labelHu": "NASA Planetary Data System – adatkatalógus",
@@ -155,12 +164,15 @@
       "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése."
     },
     "nasa-apollo": {
-      "labelHu": "NASA LRO felszíni leszállóhely-jegyzék",
-      "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_sites.html",
+      "labelHu": "NASA SVS – Apollo-leszállóhelyek / LRO",
+      "url": "https://science.nasa.gov/svs/apollo-landing-sites-with-moon-phases/",
       "mode": "index",
       "maxBytes": 1048576,
       "minIntervalHours": 24,
-      "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése."
+      "coverageHu": "Csak csoportforrás/index, nem egyedi tény, kép vagy pálya ellenőrzése.",
+      "previousURL": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_sites.html",
+      "endpointNoteHu": "HTTP 503 a korábbi NSSDC-táblán; alternatív hivatalos NASA SVS dokumentáció, nem új koordinátamérés.",
+      "endpointDiagnosedAt": "2026-12-31"
     },
     "celestrak-existing": {
       "labelHu": "CelesTrak – külön napi civil pályaelem automatizmus",
@@ -286,8 +298,8 @@
       ]
     },
     "trajectory": {
-      "labelHu": "JPL Horizons dokumentált pályaablakok",
-      "count": 48,
+      "labelHu": "JPL Horizons dokumentált pályaablakok (48 alap + 6 történeti V59)",
+      "count": 54,
       "sourceIds": [
         "jpl-horizons"
       ],
@@ -295,7 +307,7 @@
     },
     "mission-models": {
       "labelHu": "Űreszközmodellek",
-      "count": 59,
+      "count": 60,
       "sourceIds": [
         "nasa-models",
         "esa-archives"
