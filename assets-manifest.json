@@ -3313,8 +3313,8 @@
     },
     {
       "path": "assets/v1/satellites/catalog-update.json",
-      "sha256": "107f7def0a0922a53369b424b5f8ab2228221cac1aa9a44892a39e44ac1d8362",
-      "size": 231024
+      "sha256": "137a1be0d7ec6e64e940dec310345c31ac5cfc6117d2bc459108c046967321ed",
+      "size": 231698
     },
     {
       "path": "assets/v1/freshness/source-checks.json",
