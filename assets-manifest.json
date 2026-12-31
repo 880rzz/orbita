@@ -3318,8 +3318,8 @@
     },
     {
       "path": "assets/v1/freshness/source-checks.json",
-      "sha256": "68bd0b9a26774fb8b69f6037c246f6ce68a1ad23e531c6d57c39665d3d7739ac",
-      "size": 99408
+      "sha256": "bb1aed1da6b36d5ad9ed56356eb38c07258be1305b2458cedae5b1303222fbc2",
+      "size": 119075
     },
     {
       "path": "assets/v1/freshness/source-registry.json",
