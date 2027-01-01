@@ -5985,6 +5985,421 @@
       "path": "assets/v1/narration-education-v120/manifest.json",
       "sha256": "a8f0e7341d186fbca5ee8bef0e6743b868e77a182d698eb4a55a52cf008f2a15",
       "size": 242103
+    },
+    {
+      "path": "assets/v1/object-visual-v124/akatsuki.webp",
+      "sha256": "595e1a10300a5c1d4fd16a7fc896e87571770654c9077bfcc29ae897334c3f20",
+      "size": 39122
+    },
+    {
+      "path": "assets/v1/object-visual-v124/bepicolombo.webp",
+      "sha256": "59f5fe2a4061b015e9f00af6b1c2650c1378dc0851d27f93b0a18c03e20cce12",
+      "size": 42666
+    },
+    {
+      "path": "assets/v1/object-visual-v124/hayabusa2.webp",
+      "sha256": "920ebab373ec3503c44452f2cfcf8b567c9775825dc4d1c3e587486b37a5a6e3",
+      "size": 63636
+    },
+    {
+      "path": "assets/v1/object-visual-v124/pioneer-11.webp",
+      "sha256": "24f535a0b0c241e35d762fdec8a19f88aaf3b53c2a2242c7f130c4912cb1fd6f",
+      "size": 85358
+    },
+    {
+      "path": "assets/v1/object-visual-v124/solar-orbiter.webp",
+      "sha256": "6511f91ac96bca1e0c76788fa20f1495ff536454ee2fce0c48e015903979f19e",
+      "size": 80524
+    },
+    {
+      "path": "assets/v1/object-visual-v124/venus-express.webp",
+      "sha256": "dbe030743e3c0bab19207f6d53922e230de72e04a533cd8dfb5032fcd1f186a7",
+      "size": 47242
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-ace.webp",
+      "sha256": "d5d2869955e3fb5fcfefa16da53307016da13283c9422132ed85c44446260401",
+      "size": 18830
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-apollo-lunar-module.webp",
+      "sha256": "3f6ba83825feedcd979c5046f14be90236d7d11d93e8a9f69e423f9f01156945",
+      "size": 33516
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-apollo-soyuz.webp",
+      "sha256": "6cb06189ff3eb9f4f17975adcd5ee747e6fb99963a3f848f1524fa7e16117f0a",
+      "size": 25728
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-apollo11-columbia-exterior.webp",
+      "sha256": "bb13b85f99a9bb4cd34fbeeb0bd599edfe6ec8249a6cbcfb1b6c176cb95be14b",
+      "size": 23786
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-apollo11-columbia-interior.webp",
+      "sha256": "383c5d25fa512cab3f70acf6c915fc02cadf9a3137e5a1bba52146b891d8e130",
+      "size": 27120
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-aqua.webp",
+      "sha256": "606275bc211f8c5a0ff9e088fce3d44c60f7975bd0048a6e1813039252734722",
+      "size": 36962
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-artemis.webp",
+      "sha256": "46c3bd1ad174b63d5d83597504f87f3c5d30f0554aa35b406c56ec06bca422bb",
+      "size": 22596
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-cassini-low.webp",
+      "sha256": "119aed02ba442712f64d9d2f2dfb8f196435a88289a7416b50d291f30b0b5043",
+      "size": 19540
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-clementine.webp",
+      "sha256": "9a2cad4de6938292b90bd595613cd819d64f255c1f43b25574cc766bbbedb2f7",
+      "size": 32960
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-curiosity.webp",
+      "sha256": "15c2f9eaddb54b2d064bdb5b9e805a66b0f98dde3c61de8591bca24005c6017b",
+      "size": 40670
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-dawn.webp",
+      "sha256": "71acb5729b964498a20649c8b2928693cb870ff734a18c3ea60b55665480f3d3",
+      "size": 20820
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-deep-space-1.webp",
+      "sha256": "51f7b732d9b95e639764b3a8b65b6dd6c9f33754f4357f64d93401a6c3d87a0a",
+      "size": 30864
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-europa-clipper.webp",
+      "sha256": "cfd6d39168f5341dbfc88448f2e8e33ecf2cceb52f22430bd70277c6051e087b",
+      "size": 22432
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-galileo.webp",
+      "sha256": "7862335f15aa1dc3288a5aa38a9c96c9a5b4e725722275454c8325fc709b6e29",
+      "size": 15618
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-gemini.webp",
+      "sha256": "0f2a9d4e9486b4a44a4dd89244a79f2015bdf5ae00a27e8bdaf979be1952141b",
+      "size": 11336
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-goes.webp",
+      "sha256": "1e99bfe0f01f1621ef56d555e00f193592310780c5fbb487f4b972e1ffeddefb",
+      "size": 25476
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-gpm.webp",
+      "sha256": "cb6461408267eadacfa3b1ac7928104fbefea17a94fd1014637be212de5aa5cc",
+      "size": 25602
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-grace-fo1.webp",
+      "sha256": "fdb147b7ba93c19edf91cdbef3232e4c46018ab1e880b89e1db87b25dde662fa",
+      "size": 31866
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-grace.webp",
+      "sha256": "b04b879826b0307ab1936f4dc737179d6708a0bf21ed2f42362a21fe5fe32d59",
+      "size": 25288
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-huygens.webp",
+      "sha256": "440a702b6268c2c878c97da4adabe0f3c4c7713d5a4ff896beda4927aff2dbea",
+      "size": 10618
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-icesat-2.webp",
+      "sha256": "0c02ea140c16e1872550dd67cbe55ec3ecb572fdd31fd9029b7e4bf43a2ae439",
+      "size": 24780
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-insight.webp",
+      "sha256": "65822a0e151b998462c49e91173be470dda43851302e8ce2f8f54af6ad042f8a",
+      "size": 34916
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-iss-compact.webp",
+      "sha256": "85ff1f43bc4c8d376b2a06a2139153e12954bdc802c482cbd7c64481f8f5af78",
+      "size": 19788
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-juice.webp",
+      "sha256": "b6e9dc960d7401b319aa0787a38979d9fe5905da14abfa8e66caa60310c1ab4c",
+      "size": 23580
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-juno-low.webp",
+      "sha256": "327eb39cb7b848bb2bc07d6ef3def02e1a3bcb4e943c66b8f0603a6885f711e2",
+      "size": 15746
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-ladee.webp",
+      "sha256": "fbee4bd589b6ed45fe52ea5b8c6df26f1fd1fab0f097279e555f339ffad864d3",
+      "size": 19756
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-landsat-8.webp",
+      "sha256": "d461ea2e242ff5603b2026470a4856fd24384642c5afdce7a4558b1393437e41",
+      "size": 24392
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-lro.webp",
+      "sha256": "9c88b0e127d3e9d0ca4097509a80b8c3aba7778f2a30bfb138034dfaa421a619",
+      "size": 25716
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-lucy.webp",
+      "sha256": "d88e4edb250b0e091ebff95bafdca7b038f0cdcad57f221703bc2491fc747f04",
+      "size": 48180
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-mars-express.webp",
+      "sha256": "cb44e6fed4118e13f112db442162768118af4ed55d009b513919be61a68cf584",
+      "size": 10222
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-mars-odyssey.webp",
+      "sha256": "5db8d581a7957649faf08dfc59014412c4f6b522daa1edb75505c87ee6e4c92f",
+      "size": 22624
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-mars-reconnaissance-orbiter.webp",
+      "sha256": "e9a75cd6398a056ed58df8f12aa1e7d71c0ee1c8eafb260ca097b4e17dc62ef2",
+      "size": 24460
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-maven.webp",
+      "sha256": "c6ac85d30f01605fdd7ad41a162a26459e79f1db5f649fcb803dd795bc133de0",
+      "size": 18510
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-messenger.webp",
+      "sha256": "1e3feb073649ad0f5b3ce95ce746b32487f0367459112ebaec836f0b35bd52e0",
+      "size": 19630
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-new-horizons.webp",
+      "sha256": "56b01f65593e1f566e781a132b0b6855ad9f1e5f0fcb29b2a8a7125600070c27",
+      "size": 25150
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-opportunity-rover.webp",
+      "sha256": "2cd24bf7863a893211ce1b145c945a7d86f905b7fc8f2a9e67a465d9cd9074e0",
+      "size": 28360
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-osiris-apex.webp",
+      "sha256": "9ae7bc26c21cdd029b03dae30fddbec77295cb82eebefb1d58c696c6e448f71b",
+      "size": 22830
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-osiris-rex-sample-return-capsule.webp",
+      "sha256": "de876063900c9f02e1ff5f232dd0afd518e41daa02187d9e8a2e323c73d12956",
+      "size": 12122
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-parker-solar-probe.webp",
+      "sha256": "f1b63d5045227bef9eaef01b629df33be4dab91aaf932db3a7035b77d40aba03",
+      "size": 20332
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-perseverance.webp",
+      "sha256": "0efa7b9614368df4e0deb63ff7e6add2b08d20f3e82740de072b4b594f049a73",
+      "size": 38244
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-philae.webp",
+      "sha256": "496a0d18f42956f59afdeb0b1a6ed3f436d3915ce337915c9a4501b50bb9ca27",
+      "size": 18170
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-pioneer-10.webp",
+      "sha256": "550b64c83f9c451b4f0e205deeb404ff49b0c0d4117d86939d43f312e3cc5953",
+      "size": 10332
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-psyche.webp",
+      "sha256": "d4f64adef2c925fcec1b4f70baa11f56d1b34552ec6ea1805c1e3bc2ee5781f8",
+      "size": 27142
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-rosetta.webp",
+      "sha256": "d5f342771c161626c0f6464df51b178679e105bdd6f4d6e71bca855280099cf5",
+      "size": 24454
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-saturn-v.webp",
+      "sha256": "3f2f96a59df00e8cae7be23947447c1d400863a576f0984dccafb8f29cb36501",
+      "size": 6454
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-sentinel-6.webp",
+      "sha256": "621f03e1d7f488abaaa9d110525112c7bfa7cae6451f1d6e07f1f3a7a45543a3",
+      "size": 17510
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-skylab.webp",
+      "sha256": "ddb78b83a6beee57f11d9f7c135c3f48a4cfa49fc35ee12ae73e332c822d183a",
+      "size": 26804
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-smap.webp",
+      "sha256": "dd86d828d39fbd7ecc80d9913c6efe6799b4a403ef1977fbef2f5a31c9542e22",
+      "size": 36390
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-soho.webp",
+      "sha256": "b62c0a1503bba42a37e37d2c097d6bdd3c7f54e8c2fe51482ddf8fc302b790b9",
+      "size": 21748
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-space-shuttle.webp",
+      "sha256": "00546a8fe4d98becfd05542b1e0edde698caa6dc1a7bd58a7f15033580ab2d45",
+      "size": 20118
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-spirit-rover.webp",
+      "sha256": "2cd24bf7863a893211ce1b145c945a7d86f905b7fc8f2a9e67a465d9cd9074e0",
+      "size": 28360
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-spitzer.webp",
+      "sha256": "cdd329b8bf883fcdf55dc19ac3eb97d018c3161208f3b9804bb95da6f3fae4b8",
+      "size": 13054
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-stardust.webp",
+      "sha256": "a14c0c4047831962aa58a553c56d27538bd4cb2f5fbab632219583dc1b7bb65e",
+      "size": 26578
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-stereo.webp",
+      "sha256": "b58ccb4cc288a9b9f134e9f8a92c3662181e007302a7d6e12a0bf087d35dfa9a",
+      "size": 18202
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-suomi-npp.webp",
+      "sha256": "88bfa671b0c2aaa4e0101c367ee36e471888dbf17895b7087de1dc2a0e8a122e",
+      "size": 19926
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-swot.webp",
+      "sha256": "33215dd09b0e43c250e399306c4e1624c8707ab20e04066e392b6c6e097041df",
+      "size": 25192
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-terra.webp",
+      "sha256": "17acabed6d94b4b85dc648b0a7e6b077ac9feae5f697583f13d7674b98e8e3fa",
+      "size": 24526
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-ulysses.webp",
+      "sha256": "0ab01087942953d58f37faa46f9f520b2978e8a28e739ef4b1fe68b0ac14235f",
+      "size": 13576
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-viking-lander.webp",
+      "sha256": "46315cddd4c8ea9edc43863dfe3ea1c75610fdc96ee2549c453d0f337d51f14f",
+      "size": 32566
+    },
+    {
+      "path": "assets/v1/object-visual-v124/mission-models-voyager.webp",
+      "sha256": "4a913b5c441511b7fb521c22a1c039c9594992f80803360ce4d81d6aaeb2b241",
+      "size": 21014
+    },
+    {
+      "path": "assets/v1/object-visual-v124/telescope-assets-chandra.webp",
+      "sha256": "dfe48f94f8f013ed897745327e655454c0ed95fd867a2a6aa467f067b0a164cd",
+      "size": 20788
+    },
+    {
+      "path": "assets/v1/object-visual-v124/telescope-assets-euclid.webp",
+      "sha256": "58d789b524854a2aad9064fc01c8133ea1bdd4dc5e71d9f87ad6783bd7f3c779",
+      "size": 16068
+    },
+    {
+      "path": "assets/v1/object-visual-v124/telescope-assets-fermi.webp",
+      "sha256": "c0ce5f1d8ff1cbd90113d2b10d7722263f6aee2c47ca05f567fba2c58550f300",
+      "size": 21260
+    },
+    {
+      "path": "assets/v1/object-visual-v124/telescope-assets-hubble.webp",
+      "sha256": "caef82ced713bb0b6a9efb0b512801eba939f9acd5ee4c1c73fc0f9166234f58",
+      "size": 21272
+    },
+    {
+      "path": "assets/v1/object-visual-v124/telescope-assets-ixpe.webp",
+      "sha256": "759f0c796e22e633333d41e1d16178028f432102441ae3715a403548b21feac3",
+      "size": 10898
+    },
+    {
+      "path": "assets/v1/object-visual-v124/telescope-assets-nustar.webp",
+      "sha256": "78af6dd60d78c3fbff2e19feb468eb4b07c510aa7b5a83618649d11ccad0f363",
+      "size": 10320
+    },
+    {
+      "path": "assets/v1/object-visual-v124/telescope-assets-sdo.webp",
+      "sha256": "2139cb1dd1918088cf636b6499d8055fb3f854f5400f3f60db60ba735c8894d9",
+      "size": 21626
+    },
+    {
+      "path": "assets/v1/object-visual-v124/telescope-assets-tess.webp",
+      "sha256": "8952c5d2a6f80e7fd9d0e78482092452f365e490b0d181045b9cbbb89590efe8",
+      "size": 25916
+    },
+    {
+      "path": "assets/v1/object-visual-v124/telescope-assets-webb.webp",
+      "sha256": "bd4765d9b138057ca257692ff57c717def1098c6faa02e5e06c8f8b94fa4e6bf",
+      "size": 24918
+    },
+    {
+      "path": "assets/v1/object-visual-v124/telescope-assets-xmm.webp",
+      "sha256": "5d5b1f2685a5f336b1c14a59594e5781cb26bacaad9bd6d8e44c327de838193f",
+      "size": 23000
+    },
+    {
+      "path": "assets/v1/object-visual-v124/profile-akatsuki.mp3",
+      "sha256": "7bed0b19c25aca3b80e867661b5aa490522fd50eebdeb96b6458e8b777dfdea2",
+      "size": 140869
+    },
+    {
+      "path": "assets/v1/object-visual-v124/profile-bepicolombo.mp3",
+      "sha256": "3057641dbd68e2084544ef1eed611ed88bf379cf06c844ab77da322560415c5d",
+      "size": 186636
+    },
+    {
+      "path": "assets/v1/object-visual-v124/profile-hayabusa2.mp3",
+      "sha256": "150f43798363334adb121d3b855421f616744b08700911dc580e8a7961d10bdb",
+      "size": 155498
+    },
+    {
+      "path": "assets/v1/object-visual-v124/profile-pioneer-11.mp3",
+      "sha256": "097066b89ce8b6d86a27a104ce9d709d2642e5521dd42f83f94c2624570cad84",
+      "size": 118508
+    },
+    {
+      "path": "assets/v1/object-visual-v124/profile-solar-orbiter.mp3",
+      "sha256": "dc51162cc9b6827d2113657081836142ba2cd28a6d218abd0cb91653ad32ad35",
+      "size": 140765
+    },
+    {
+      "path": "assets/v1/object-visual-v124/profile-venus-express.mp3",
+      "sha256": "40cb8639633bcf2aa01a8c59267e0a04cbc290d940811da731965832e0a550a6",
+      "size": 134391
+    },
+    {
+      "path": "assets/v1/object-visual-v124/object-visual-manifest.json",
+      "sha256": "d878530d71fe622fad2e7d53520b6b6a30d7dce947a51bc0b71cad3a6f06c681",
+      "size": 91072
     }
   ]
 }
