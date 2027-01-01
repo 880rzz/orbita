@@ -3325,6 +3325,56 @@
       "path": "assets/v1/freshness/source-registry.json",
       "sha256": "c17a80ef42b8ebc233f1ca9a9704e5a93265de58680aefa596c7424e83a8737c",
       "size": 15593
+    },
+    {
+      "path": "assets/v1/narration-moons-v101/ee29fab44f0c4dea.mp3",
+      "sha256": "de0559815e94c0f37f0b3182f11dbc6048790ae4fca5286b7ff8e59d52a8d240",
+      "size": 130107
+    },
+    {
+      "path": "assets/v1/narration-moons-v101/763b3198d96b7176.mp3",
+      "sha256": "c89892ca617cb65854f59c9d2ccc464590ab9deef47182934e9693b341316c2e",
+      "size": 135436
+    },
+    {
+      "path": "assets/v1/narration-moons-v101/4975730dd2513ceb.mp3",
+      "sha256": "ed6155f5eb8ff789fffa1efcec851f80656a3d3d06f64e5da3332fa9d982df9a",
+      "size": 132824
+    },
+    {
+      "path": "assets/v1/narration-moons-v101/00d9f2aa50c55f49.mp3",
+      "sha256": "6db12955e386298f52a6238fb2b7001348a0ae064750b8099261475e282bb2d8",
+      "size": 137526
+    },
+    {
+      "path": "assets/v1/narration-moons-v101/e7be20d53112519a.mp3",
+      "sha256": "96fb70f4138c477f9973c27154fe69c176043af70b03ce459bfda37a0ce2055e",
+      "size": 141287
+    },
+    {
+      "path": "assets/v1/narration-moons-v101/f4bcff40ef505fe0.mp3",
+      "sha256": "6738fa9f68d7e6bc3ba56673257c368cb6a770d353bbc57a3dfda574c7f166e4",
+      "size": 134182
+    },
+    {
+      "path": "assets/v1/narration-moons-v101/0844eee6a31fea69.mp3",
+      "sha256": "858399a61b482f9c45461494f01db1730482f60f682bb5c8b24f3341adf4d15c",
+      "size": 136585
+    },
+    {
+      "path": "assets/v1/narration-moons-v101/59e012ee25b64b5f.mp3",
+      "sha256": "bf23885272924997b5f84e826bdb6bac272632bbfb22132d2a6aa6813dd79bfd",
+      "size": 137839
+    },
+    {
+      "path": "assets/v1/narration-moons-v101/591ae63223cb7b50.mp3",
+      "sha256": "35f83e4fc19c89f230598413d79697e860e7ebbf7682e4b4fcb32dc5f0561467",
+      "size": 136690
+    },
+    {
+      "path": "assets/v1/narration-moons-v101/ec3bed53c0443dfa.mp3",
+      "sha256": "611b45cf32cc2b47f97ccc5a57b0bef4a88157d53952c7f6bb1f52dff4435b53",
+      "size": 137839
     }
   ]
 }
