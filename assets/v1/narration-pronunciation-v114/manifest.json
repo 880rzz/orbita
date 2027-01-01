@@ -1,0 +1,59 @@
+{
+  "voice": "Anna",
+  "voiceModelSHA256": "134086669d0c0565672a4d9db812d8a8578d8dfc8f675a3f730456cf535bd1f2",
+  "voiceConfigSHA256": "29471452aad97f5d6143c2fe346bf205cb0e42acdb7b6595413695d792efe5e5",
+  "codec": "mp3",
+  "sampleRate": 22050,
+  "channels": 1,
+  "pronunciationPolicy": "One documented regional family-name vowel correction in the existing Anna voice. No native listening claim; all other spans retained.",
+  "files": [
+    {
+      "key": "history:neptune-discovery",
+      "filename": "77a7217d9db4db2d.mp3",
+      "text": "A Neptunuszra számítások vezettek. A csillagászok észrevették, hogy az Uránusz pályája nem egészen úgy alakul, ahogy várták. Urbain Le Verrier és John Couch Adams számításai egy távolabbi bolygóra utaltak. A szeptember 23-ról 24-re virradó éjjel Johann Galle távcsövén át megtalálta a Neptunuszt.",
+      "textSha256": "71ca0a4a6456e19342d9428ed92af7a72c3d099288ed0c8a44f8b328e1f5c515",
+      "bytes": 79847,
+      "sha256": "739739d0c8b508184e64edecc8ec08ac75e5636779e3b866c7f78ccbaa695533",
+      "durationSeconds": 19.905306,
+      "previousAudioSHA256": "5a9914169462b43c3976caa71f74d686d1323a4f0c410d026b3effbba58ed84b",
+      "renderedText": "A Neptunuszra számítások vezettek. A csillagászok észrevették, hogy az Uránusz pályája nem egészen úgy alakul, ahogy várták. [[ yrbˈɛn lɛ  vɛrjˈe ]] és [[ dʒˈɑːn kˈuːtʃ ˈɛdɛmz ]] számításai egy távolabbi bolygóra utaltak. A szeptember 23-ról 24-re virradó éjjel [[ jˈoːhan ɡˈalɛ ]] távcsövén át megtalálta a Neptunuszt.",
+      "changes": [
+        {
+          "entity": "john-couch-adams",
+          "old": "dʒˈɑːn kˈɑutʃ ˈɛdɛmz",
+          "new": "dʒˈɑːn kˈuːtʃ ˈɛdɛmz",
+          "target": "Couch /kuːtʃ/ (Cornish family name; English)"
+        }
+      ],
+      "source": "https://sigcse.org/programs/special/reports/SP-report-2016-meysenburg-instructors-materials.pdf#page=6",
+      "corroboratingSource": "https://www.cornwallheritage.com/wp-content/uploads/2025/09/Cornish-Association-NSW-Newsletter-417-August-2025.pdf#page=2",
+      "display": "John Couch Adams",
+      "language": "en-gb",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "pronounce:john-couch-adams",
+      "filename": "1bfc22ea9d893a97.mp3",
+      "text": "A név kiejtése: John Couch Adams.",
+      "textSha256": "d310e9c2552e988cc2423d78a75a4d10cf48fa6e3d8710537018a2eac0c21819",
+      "bytes": 11511,
+      "sha256": "e57f0212f78bdf4a032c26439470b989f6a40960defadaa54bc6fb7e1275629d",
+      "durationSeconds": 2.821224,
+      "previousAudioSHA256": null,
+      "renderedText": "A név kiejtése: [[ dʒˈɑːn kˈuːtʃ ˈɛdɛmz ]].",
+      "changes": [
+        {
+          "entity": "john-couch-adams",
+          "old": "dʒˈɑːn kˈɑutʃ ˈɛdɛmz",
+          "new": "dʒˈɑːn kˈuːtʃ ˈɛdɛmz",
+          "target": "Couch /kuːtʃ/ (Cornish family name; English)"
+        }
+      ],
+      "source": "https://sigcse.org/programs/special/reports/SP-report-2016-meysenburg-instructors-materials.pdf#page=6",
+      "corroboratingSource": "https://www.cornwallheritage.com/wp-content/uploads/2025/09/Cornish-Association-NSW-Newsletter-417-August-2025.pdf#page=2",
+      "display": "John Couch Adams",
+      "language": "en-gb",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    }
+  ]
+}
