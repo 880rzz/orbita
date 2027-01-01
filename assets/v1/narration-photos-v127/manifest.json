@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "version": "V127",
+  "voice": "anna",
+  "voiceModel": "hu_HU-anna-medium",
+  "voiceModelSHA256": "134086669d0c0565672a4d9db812d8a8578d8dfc8f675a3f730456cf535bd1f2",
+  "voiceConfigSHA256": "29471452aad97f5d6143c2fe346bf205cb0e42acdb7b6595413695d792efe5e5",
+  "license": "CC0 Hungarian voice dataset; original training base Cori Samuel HiFi reader 92 CC BY 4.0",
+  "files": [
+    {
+      "key": "history-photo:2026-photo-crew11-recovery",
+      "filename": "2026-photo-crew11-recovery.mp3",
+      "text": "A Crew–11 hazatérése. A Crew–11 négy űrhajósát szállító Dragon Endeavour kabint a mentőhajó fedélzetére emelik. A legénység 167 nap űrben töltött idő után tért vissza.",
+      "textSha256": "a8be5c3db3cffe86e51b23a04a6b430a06e018cbe23fe67ea3e38d4e3de717e2",
+      "bytes": 49754,
+      "sha256": "34072abe05465a29be70c8e66869975778ac9aabf656568eb997d5c2dc28fee6",
+      "durationSeconds": 12.382041,
+      "renderedText": "A [[ krˈuː ɛlˈɛvɛn ]] hazatérése. A [[ krˈuː ɛlˈɛvɛn ]] négy űrhajósát szállító [[ drˈɛɡɑn ]] [[ ɛndˈɛvɛr ]] kabint a mentőhajó fedélzetére emelik. A legénység 167 nap űrben töltött idő után tért vissza.",
+      "source": "https://images.nasa.gov/details/NHQ202601150008",
+      "pronunciationSpans": [
+        {
+          "start": 63,
+          "end": 72,
+          "display": "Endeavour",
+          "annaIPA": "ɛndˈɛvɛr"
+        },
+        {
+          "start": 2,
+          "end": 9,
+          "display": "Crew–11",
+          "annaIPA": "krˈuː ɛlˈɛvɛn"
+        },
+        {
+          "start": 24,
+          "end": 31,
+          "display": "Crew–11",
+          "annaIPA": "krˈuː ɛlˈɛvɛn"
+        },
+        {
+          "start": 56,
+          "end": 62,
+          "display": "Dragon",
+          "annaIPA": "drˈɛɡɑn"
+        }
+      ],
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING",
+      "sourcePolicy": "Existing verified 2026 archival photo title and historical story, read verbatim. Anna Hungarian model; foreign name approximations based on previously validated phonetic dictionary and documented NASA pronunciation hints, not a native-speaker certification.",
+      "phoneticSources": []
+    },
+    {
+      "key": "history-photo:2026-photo-curiosity-wheel",
+      "filename": "2026-photo-curiosity-wheel.mp3",
+      "text": "A Curiosity megviselt kereke. A Curiosity saját MAHLI kamerájával 2026. március 23-án, küldetésének 4844. marsi napján lefényképezte a megviselt kerekét. A köves terepen szerzett sérüléseket a földi mérnökök ilyen felvételekkel követik nyomon.",
+      "textSha256": "5e040b149a4ced4e5a0cac3ae127ba578f24172fff3977568ff9295fc486de6d",
+      "bytes": 75668,
+      "sha256": "a1aba8badbf158ec2f6c2a733ddaeadfdfbbc9b39623673d829010bbc5f08bfe",
+      "durationSeconds": 18.860408,
+      "renderedText": "A [[ kjˌuːriˈositi ]] megviselt kereke. A [[ kjˌuːriˈositi ]] saját [[ mˈɑːli ]] kamerájával 2026. március 23-án, küldetésének 4844. marsi napján lefényképezte a megviselt kerekét. A köves terepen szerzett sérüléseket a földi mérnökök ilyen felvételekkel követik nyomon.",
+      "source": "https://mars.nasa.gov/raw_images/1568753/?site=msl",
+      "pronunciationSpans": [
+        {
+          "start": 2,
+          "end": 11,
+          "display": "Curiosity",
+          "annaIPA": "kjˌuːriˈositi"
+        },
+        {
+          "start": 32,
+          "end": 41,
+          "display": "Curiosity",
+          "annaIPA": "kjˌuːriˈositi"
+        },
+        {
+          "start": 48,
+          "end": 53,
+          "display": "MAHLI",
+          "annaIPA": "mˈɑːli"
+        }
+      ],
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING",
+      "sourcePolicy": "Existing verified 2026 archival photo title and historical story, read verbatim. Anna Hungarian model; foreign name approximations based on previously validated phonetic dictionary and documented NASA pronunciation hints, not a native-speaker certification.",
+      "phoneticSources": []
+    },
+    {
+      "key": "history-photo:2026-photo-artemis-ii-earthrise",
+      "filename": "2026-photo-artemis-ii-earthrise.mp3",
+      "text": "Artemis II – Földkelte a Holdnál. Az Orion űrhajó ablakából a Hold túlsó oldala fölött feltűnik a sarló alakú Föld. A NASA az eredeti kép tájolását 90 fokkal elfordította.",
+      "textSha256": "4618039d0da702eb940ebb5ddaeff6024e190717d413ea0e78682e7ee0a15cfe",
+      "bytes": 52053,
+      "sha256": "d64627604b3649c0bed9357f98f699a4c2bcf07ef79d830049c5eda7be4dc541",
+      "durationSeconds": 12.956735,
+      "renderedText": "[[ ˈɑrtɛmis tˈuː ]] – Földkelte a Holdnál. Az [[ orˈɑjrɛn ]] űrhajó ablakából a Hold túlsó oldala fölött feltűnik a sarló alakú Föld. A [[ nˈɛsɛ ]] az eredeti kép tájolását 90 fokkal elfordította.",
+      "source": "https://www.nasa.gov/news-release/nasas-artemis-ii-crew-beams-official-moon-flyby-photos-to-earth/",
+      "pronunciationSpans": [
+        {
+          "start": 0,
+          "end": 10,
+          "display": "Artemis II",
+          "annaIPA": "ˈɑrtɛmis tˈuː"
+        },
+        {
+          "start": 37,
+          "end": 42,
+          "display": "Orion",
+          "annaIPA": "orˈɑjrɛn"
+        },
+        {
+          "start": 118,
+          "end": 122,
+          "display": "NASA",
+          "annaIPA": "nˈɛsɛ"
+        }
+      ],
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING",
+      "sourcePolicy": "Existing verified 2026 archival photo title and historical story, read verbatim. Anna Hungarian model; foreign name approximations based on previously validated phonetic dictionary and documented NASA pronunciation hints, not a native-speaker certification.",
+      "phoneticSources": []
+    },
+    {
+      "key": "history-photo:2026-photo-artemis-ii-earthset",
+      "filename": "2026-photo-artemis-ii-earthset.mp3",
+      "text": "Artemis II – Földnyugta. A Föld lenyugszik a kráterekkel borított Hold horizontja mögött; előtérben az Ohm-kráter.",
+      "textSha256": "8fd61372ea4ccdd9a8768bd1b1db1dc1c98a940507b3e2f54c1977b8c0c207b0",
+      "bytes": 31677,
+      "sha256": "ed97948d15360db747a1b6c47840aedbd86c006866b8ffd00c929591a1ec1104",
+      "durationSeconds": 7.862857,
+      "renderedText": "[[ ˈɑrtɛmis tˈuː ]] – Földnyugta. A Föld lenyugszik a kráterekkel borított Hold horizontja mögött; előtérben az Ohm-kráter.",
+      "source": "https://www.nasa.gov/news-release/nasas-artemis-ii-crew-beams-official-moon-flyby-photos-to-earth/",
+      "pronunciationSpans": [
+        {
+          "start": 0,
+          "end": 10,
+          "display": "Artemis II",
+          "annaIPA": "ˈɑrtɛmis tˈuː"
+        }
+      ],
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING",
+      "sourcePolicy": "Existing verified 2026 archival photo title and historical story, read verbatim. Anna Hungarian model; foreign name approximations based on previously validated phonetic dictionary and documented NASA pronunciation hints, not a native-speaker certification.",
+      "phoneticSources": []
+    },
+    {
+      "key": "history-photo:2026-photo-artemis-ii-eclipse",
+      "filename": "2026-photo-artemis-ii-eclipse.mp3",
+      "text": "Artemis II – Napfogyatkozás az űrből. A Hold eltakarja a Napot az Artemis II űrhajósainak szemszögéből. A fénylő udvar eredetét a kutatók vizsgálják.",
+      "textSha256": "e29703dfccc3b4871d52a20444da126089f9320bf388a30220aa6afcd982c652",
+      "bytes": 43171,
+      "sha256": "7563d6a6955966ccce6f8b4523bb9de3eb303cbbbe68123d0011dae888f7ea58",
+      "durationSeconds": 10.736327,
+      "renderedText": "[[ ˈɑrtɛmis tˈuː ]] – Napfogyatkozás az űrből. A Hold eltakarja a Napot az [[ ˈɑrtɛmis tˈuː ]] űrhajósainak szemszögéből. A fénylő udvar eredetét a kutatók vizsgálják.",
+      "source": "https://www.nasa.gov/news-release/nasas-artemis-ii-crew-beams-official-moon-flyby-photos-to-earth/",
+      "pronunciationSpans": [
+        {
+          "start": 0,
+          "end": 10,
+          "display": "Artemis II",
+          "annaIPA": "ˈɑrtɛmis tˈuː"
+        },
+        {
+          "start": 66,
+          "end": 76,
+          "display": "Artemis II",
+          "annaIPA": "ˈɑrtɛmis tˈuː"
+        }
+      ],
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING",
+      "sourcePolicy": "Existing verified 2026 archival photo title and historical story, read verbatim. Anna Hungarian model; foreign name approximations based on previously validated phonetic dictionary and documented NASA pronunciation hints, not a native-speaker certification.",
+      "phoneticSources": []
+    },
+    {
+      "key": "history-photo:2026-photo-smile-aurora",
+      "filename": "2026-photo-smile-aurora.mp3",
+      "text": "Smile – a sarkifénygyűrű. A Smile ultraibolya kamerája a Föld északi sarkvidéke körüli sarkifénygyűrűt figyelte meg. A színek az ultraibolya mérések szemléltetését szolgálják.",
+      "textSha256": "964e9324ecff7196caebf80417ff8f6a59161243eb352d0428a4fa044f043d5b",
+      "bytes": 46933,
+      "sha256": "30619510a3a78c067f19d3223e726beb351d93aca2cda434f933ec4b1f270ae9",
+      "durationSeconds": 11.676735,
+      "renderedText": "[[ smˈɑjl ]] – a sarkifénygyűrű. A [[ smˈɑjl ]] ultraibolya kamerája a Föld északi sarkvidéke körüli sarkifénygyűrűt figyelte meg. A színek az ultraibolya mérések szemléltetését szolgálják.",
+      "source": "https://www.esa.int/ESA_Multimedia/Images/2026/09/Smile_s_first_ultraviolet_footage_shows_auroral_substorm",
+      "pronunciationSpans": [
+        {
+          "start": 0,
+          "end": 5,
+          "display": "Smile",
+          "annaIPA": "smˈɑjl"
+        },
+        {
+          "start": 28,
+          "end": 33,
+          "display": "Smile",
+          "annaIPA": "smˈɑjl"
+        }
+      ],
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING",
+      "sourcePolicy": "Existing verified 2026 archival photo title and historical story, read verbatim. Anna Hungarian model; foreign name approximations based on previously validated phonetic dictionary and documented NASA pronunciation hints, not a native-speaker certification.",
+      "phoneticSources": []
+    },
+    {
+      "key": "history-photo:2026-photo-moon-new-crater",
+      "filename": "2026-photo-moon-new-crater.mp3",
+      "text": "Új kráter a Holdon. A Lunar Reconnaissance Orbiter kamerájának előtte–utána felvételei egy 2026 augusztusában kialakult új holdkrátert mutatnak, amelyet egy korábbi polgári űrküldetés visszamaradt rakétafokozatának véletlen becsapódása hozott létre.",
+      "textSha256": "0bdb0bfe134041d04f66b2fc12cb102907c2b826033971baaacffcb4d7a16356",
+      "bytes": 67726,
+      "sha256": "e31f83de36ed0765f10b4a087165dc2e44324d594e1f1994c7d72fce35ef27a7",
+      "durationSeconds": 16.875102,
+      "renderedText": "Új kráter a Holdon. A [[ lˈuːnɛr rikˈɑːnisɛns ˈoːrbirɛr ]] kamerájának előtte–utána felvételei egy 2026 augusztusában kialakult új holdkrátert mutatnak, amelyet egy korábbi polgári űrküldetés visszamaradt rakétafokozatának véletlen becsapódása hozott létre.",
+      "source": "https://www.lroc.im-ldi.com/images/1499",
+      "pronunciationSpans": [
+        {
+          "start": 22,
+          "end": 50,
+          "display": "Lunar Reconnaissance Orbiter",
+          "annaIPA": "lˈuːnɛr rikˈɑːnisɛns ˈoːrbirɛr"
+        }
+      ],
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING",
+      "sourcePolicy": "Existing verified 2026 archival photo title and historical story, read verbatim. Anna Hungarian model; foreign name approximations based on previously validated phonetic dictionary and documented NASA pronunciation hints, not a native-speaker certification.",
+      "phoneticSources": []
+    },
+    {
+      "key": "history-photo:2026-photo-sophie-adenot",
+      "filename": "2026-photo-sophie-adenot.mp3",
+      "text": "Sophie Adenot űrsétája. Sophie Adenot francia ESA-űrhajós a Nemzetközi Űrállomáson kívül, 2026. szeptember 1-jén, harmadik űrsétáján. Jessica Meirrel karbantartási és tudományos munkát végzett.",
+      "textSha256": "3bcde6d34fd115ff8b5033678fc77fa436a78972a592390f4f57aae06300be61",
+      "bytes": 58218,
+      "sha256": "da42ab8083dae362eb178ec276bf59c2c720c7726dfce0bd94ffeac6adc896df",
+      "durationSeconds": 14.497959,
+      "renderedText": "[[ sofˈi ɑdɛnˈo ]] űrsétája. [[ sofˈi ɑdɛnˈo ]] francia [[ ˈiːʲ ˈɛs ˈei ]]-űrhajós a Nemzetközi Űrállomáson kívül, 2026. szeptember 1-jén, harmadik űrsétáján. [[ dʒˈɛsikɛ mˈɛr ]]rel karbantartási és tudományos munkát végzett.",
+      "source": "https://www.esa.int/media/eva-99-sophie-adenot-working-in-the-vacuum-of-space",
+      "pronunciationSpans": [
+        {
+          "start": 0,
+          "end": 13,
+          "display": "Sophie Adenot",
+          "annaIPA": "sofˈi ɑdɛnˈo"
+        },
+        {
+          "start": 24,
+          "end": 37,
+          "display": "Sophie Adenot",
+          "annaIPA": "sofˈi ɑdɛnˈo"
+        },
+        {
+          "start": 134,
+          "end": 146,
+          "display": "Jessica Meir",
+          "annaIPA": "dʒˈɛsikɛ mˈɛr"
+        },
+        {
+          "start": 46,
+          "end": 49,
+          "display": "ESA",
+          "annaIPA": "ˈiːʲ ˈɛs ˈei"
+        }
+      ],
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING",
+      "sourcePolicy": "Existing verified 2026 archival photo title and historical story, read verbatim. Anna Hungarian model; foreign name approximations based on previously validated phonetic dictionary and documented NASA pronunciation hints, not a native-speaker certification.",
+      "phoneticSources": []
+    }
+  ]
+}
