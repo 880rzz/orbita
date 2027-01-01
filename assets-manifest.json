@@ -6575,6 +6575,11 @@
       "path": "assets/v1/narration-photos-v127/manifest.json",
       "sha256": "25198dd2ac17280a7e533356df28b626f1dba0d4286994f4a062a0b16019a35c",
       "size": 13962
+    },
+    {
+      "path": "assets/v1/freshness/astro-daily.json",
+      "sha256": "f00758c73bfe4d36838b27acf995f0327b05b0e7399a97eb193be351e7e82bbd",
+      "size": 1348
     }
   ]
 }
