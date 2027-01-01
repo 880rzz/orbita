@@ -6530,6 +6530,51 @@
       "path": "assets/v1/narration-dossiers-v126/manifest.json",
       "sha256": "661b1981c6f18329d963d2ba17efcb056e1a8deea5d40d7812ac8b0cfdc44a96",
       "size": 66461
+    },
+    {
+      "path": "assets/v1/narration-photos-v127/2026-photo-artemis-ii-earthrise.mp3",
+      "sha256": "d64627604b3649c0bed9357f98f699a4c2bcf07ef79d830049c5eda7be4dc541",
+      "size": 52053
+    },
+    {
+      "path": "assets/v1/narration-photos-v127/2026-photo-artemis-ii-earthset.mp3",
+      "sha256": "ed97948d15360db747a1b6c47840aedbd86c006866b8ffd00c929591a1ec1104",
+      "size": 31677
+    },
+    {
+      "path": "assets/v1/narration-photos-v127/2026-photo-artemis-ii-eclipse.mp3",
+      "sha256": "7563d6a6955966ccce6f8b4523bb9de3eb303cbbbe68123d0011dae888f7ea58",
+      "size": 43171
+    },
+    {
+      "path": "assets/v1/narration-photos-v127/2026-photo-crew11-recovery.mp3",
+      "sha256": "34072abe05465a29be70c8e66869975778ac9aabf656568eb997d5c2dc28fee6",
+      "size": 49754
+    },
+    {
+      "path": "assets/v1/narration-photos-v127/2026-photo-curiosity-wheel.mp3",
+      "sha256": "a1aba8badbf158ec2f6c2a733ddaeadfdfbbc9b39623673d829010bbc5f08bfe",
+      "size": 75668
+    },
+    {
+      "path": "assets/v1/narration-photos-v127/2026-photo-moon-new-crater.mp3",
+      "sha256": "e31f83de36ed0765f10b4a087165dc2e44324d594e1f1994c7d72fce35ef27a7",
+      "size": 67726
+    },
+    {
+      "path": "assets/v1/narration-photos-v127/2026-photo-smile-aurora.mp3",
+      "sha256": "30619510a3a78c067f19d3223e726beb351d93aca2cda434f933ec4b1f270ae9",
+      "size": 46933
+    },
+    {
+      "path": "assets/v1/narration-photos-v127/2026-photo-sophie-adenot.mp3",
+      "sha256": "da42ab8083dae362eb178ec276bf59c2c720c7726dfce0bd94ffeac6adc896df",
+      "size": 58218
+    },
+    {
+      "path": "assets/v1/narration-photos-v127/manifest.json",
+      "sha256": "25198dd2ac17280a7e533356df28b626f1dba0d4286994f4a062a0b16019a35c",
+      "size": 13962
     }
   ]
 }
