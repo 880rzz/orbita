@@ -5615,6 +5615,376 @@
       "path": "assets/v1/narration-education-v119/manifest.json",
       "sha256": "338d572893212ad9ad941456decdbe5e6b901706d9427ab0e7014491b1b2fb96",
       "size": 32055
+    },
+    {
+      "path": "assets/v1/narration-education-v120/778b8fb4f42a11e9.mp3",
+      "sha256": "f3d4532c2341794b3e84c35911d5de403426ba48d61c264af3c83a60981734c6",
+      "size": 123942
+    },
+    {
+      "path": "assets/v1/narration-education-v120/b2ad1ca5352bb404.mp3",
+      "sha256": "fe09618b083b06947ad3429c09bb8acbef8ca57e41682442ffc03978b6de529b",
+      "size": 101268
+    },
+    {
+      "path": "assets/v1/narration-education-v120/888a41ce917b2cb3.mp3",
+      "sha256": "3e9635ce2a8c9382a44ffccfd1173d9e5452cda87f5573808254b42f6e334e1e",
+      "size": 86953
+    },
+    {
+      "path": "assets/v1/narration-education-v120/4d482e91392b73df.mp3",
+      "sha256": "b8d2f45147d4e7dacd1586dc22d991a21954147175145b0ebf12594d7f69648b",
+      "size": 88102
+    },
+    {
+      "path": "assets/v1/narration-education-v120/6f069bfc30c0e9cf.mp3",
+      "sha256": "0f76147833d9292828497e54430790cf7e86d9d2c5be6ad85e034077294ce40f",
+      "size": 80683
+    },
+    {
+      "path": "assets/v1/narration-education-v120/23ce46ba67131995.mp3",
+      "sha256": "16ed557b88ae1bb34a205a3cbcb2009a779f96ce94f04be5a850486730e534e2",
+      "size": 104402
+    },
+    {
+      "path": "assets/v1/narration-education-v120/644e1bf95c78fdc1.mp3",
+      "sha256": "f2951b14a05bbcce48e795a2327affd2135a544a42e9855448b0e6719c0f0dd2",
+      "size": 205548
+    },
+    {
+      "path": "assets/v1/narration-education-v120/cea787d5e5756cfc.mp3",
+      "sha256": "29471a3a16893ee410a4927d567b2c6fe1e76e811476d2ea28c07e224542fc6c",
+      "size": 187785
+    },
+    {
+      "path": "assets/v1/narration-education-v120/2a83117d85f5928a.mp3",
+      "sha256": "acbaf8c1536e2143f317457fceccbc277650b85a418d3674222d60c69cbd5788",
+      "size": 191756
+    },
+    {
+      "path": "assets/v1/narration-education-v120/87293283f6fa4999.mp3",
+      "sha256": "df02ad3c21edf8e76b298fff4db37fd9129b8ce3aa69179af1eeb9dcb92bccc5",
+      "size": 182770
+    },
+    {
+      "path": "assets/v1/narration-education-v120/dda5786f84ca84cb.mp3",
+      "sha256": "432a82d7b30a7a3dbc79610d7966acb770517b09832d66a32687f02a483047f8",
+      "size": 200115
+    },
+    {
+      "path": "assets/v1/narration-education-v120/2a31be8f438060fc.mp3",
+      "sha256": "0fbbf3c99847c368420291a69b1245f57031b153077223a2cc630622d1cd91ee",
+      "size": 198652
+    },
+    {
+      "path": "assets/v1/narration-education-v120/003b255e4dc1f6d7.mp3",
+      "sha256": "0fbb8c0fe7e0ad1733bb9c1cb4c72cd7acd86d35d9a8476c08f0bd6091ab436c",
+      "size": 195831
+    },
+    {
+      "path": "assets/v1/narration-education-v120/ca13370e1ba4fff4.mp3",
+      "sha256": "35b5691da79010fd1ef4b097615e0be2633f71d39b4f32460558c446be93d19a",
+      "size": 193114
+    },
+    {
+      "path": "assets/v1/narration-education-v120/522a6b8d5ea8576e.mp3",
+      "sha256": "be99a36f41969ece49b9cc534a090a9fa752ad7eb86722d394ef6278a0e63101",
+      "size": 81206
+    },
+    {
+      "path": "assets/v1/narration-education-v120/47766e1da64b0b1d.mp3",
+      "sha256": "90d7f831cfa5a002694a8897c883e7780a786b858d4182c6bf045146a403b19d",
+      "size": 52157
+    },
+    {
+      "path": "assets/v1/narration-education-v120/05bf1be7b05592d3.mp3",
+      "sha256": "e13f2c866423783f40bd208186f039eee37fd6ee281da31abb3e2887429c4f37",
+      "size": 38051
+    },
+    {
+      "path": "assets/v1/narration-education-v120/c422795dc22b7220.mp3",
+      "sha256": "12a400a812700fc39ef34363056d116d2c7950b1830bc3c87dfcdd6e2a506a22",
+      "size": 9212
+    },
+    {
+      "path": "assets/v1/narration-education-v120/f3ada7f1d5d423fc.mp3",
+      "sha256": "53ee05518641fc2e6f73a80c586251470e59f3b99f36c418a69f4a19d334a7b0",
+      "size": 9630
+    },
+    {
+      "path": "assets/v1/narration-education-v120/e1459c4c5f1aad8d.mp3",
+      "sha256": "8ea670f91b5e45157bf688c758e999e310465da12dfbe332717eb85eaeba49f1",
+      "size": 9317
+    },
+    {
+      "path": "assets/v1/narration-education-v120/7848cabbc2e77eac.mp3",
+      "sha256": "2f708928d282247ac7ee063d7712aa6a721295c16f0e49183afe584210e3d03f",
+      "size": 9944
+    },
+    {
+      "path": "assets/v1/narration-education-v120/6ca683e7b42b51d2.mp3",
+      "sha256": "a59c0aefb02413b2598bee58851b4990271ccd2ed502d4c6e3fe19f8bd5550c8",
+      "size": 10779
+    },
+    {
+      "path": "assets/v1/narration-education-v120/1b7777d05a880d91.mp3",
+      "sha256": "71a58ccbc33613f78459b297f037dfc559b24a9d37769457048526f0bb51330e",
+      "size": 222058
+    },
+    {
+      "path": "assets/v1/narration-education-v120/9ac90d55ecfb572d.mp3",
+      "sha256": "d13932b2c8f21b2307ff882ba2460a6cd35559996ee300fa9177064978d5a263",
+      "size": 215684
+    },
+    {
+      "path": "assets/v1/narration-education-v120/f760c03684fad947.mp3",
+      "sha256": "f4c9834f59b19fd45494bf765577b27a66984f0276681723e55e9259cc5e59b5",
+      "size": 212445
+    },
+    {
+      "path": "assets/v1/narration-education-v120/6e4a4880b9fc42ae.mp3",
+      "sha256": "2127d14c5defc7f3ea2a2bd77d04cec37b52a48960c5f991b2ac3fb69f790b55",
+      "size": 231566
+    },
+    {
+      "path": "assets/v1/narration-education-v120/47f64d9ab2aef3ff.mp3",
+      "sha256": "75c87b7625b68a3772c8e58eddfa73ade1191c6932b6844d6c6b36e6b020a3e5",
+      "size": 226446
+    },
+    {
+      "path": "assets/v1/narration-education-v120/e52315f41315805e.mp3",
+      "sha256": "e8d84619835a01f0da4fe50e63318ee65819a6744eb0151a856a1f12fc81230f",
+      "size": 229059
+    },
+    {
+      "path": "assets/v1/narration-education-v120/92c7d2d562a31dab.mp3",
+      "sha256": "a6251f1c3106f7034d2b404797756672085e78e02eed70eacb8653c8501cf5c4",
+      "size": 218401
+    },
+    {
+      "path": "assets/v1/narration-education-v120/7ad09260c97ca2a8.mp3",
+      "sha256": "6fc2c857acc1db2b80bea102651484e4e4a9f4ed56d585b6a97471cd02ba0875",
+      "size": 223207
+    },
+    {
+      "path": "assets/v1/narration-education-v120/b8a8abf584c75233.mp3",
+      "sha256": "0aecd8b274605f58ec10110fc1dd0d9a2cddb707d6693b7a8626e3cb62e508ec",
+      "size": 209101
+    },
+    {
+      "path": "assets/v1/narration-education-v120/fc3e5d5d6c842f8d.mp3",
+      "sha256": "63fc147230a7f7303d68fc1813b20c57468f85c656f3df1e29259a35428d47cf",
+      "size": 215684
+    },
+    {
+      "path": "assets/v1/narration-education-v120/058ebc824eb72e53.mp3",
+      "sha256": "0cd4c2d15bf63a1351b60854b4f7b39287ac0bece75d46331c291865e9b7498f",
+      "size": 193532
+    },
+    {
+      "path": "assets/v1/narration-education-v120/525984c094e51f92.mp3",
+      "sha256": "d5cda8beec939cd4857e9eae2a298118f074d8d538204290d8241d40b27fc061",
+      "size": 218505
+    },
+    {
+      "path": "assets/v1/narration-education-v120/6b433bf0716da99e.mp3",
+      "sha256": "b286a52f786aa7479064070a008a999a091f3c035c97ea492530b5ded18d227a",
+      "size": 223416
+    },
+    {
+      "path": "assets/v1/narration-education-v120/343116644260090a.mp3",
+      "sha256": "2b1debeb2ece89fcce0586ac1d45213295a02db9cded3cc07522c7efaa513a6a",
+      "size": 223416
+    },
+    {
+      "path": "assets/v1/narration-education-v120/380394993418ec6a.mp3",
+      "sha256": "4a479616986a2304af37cfdc2bdfc2fae062e43a954a405d244597e4658c74e8",
+      "size": 223939
+    },
+    {
+      "path": "assets/v1/narration-education-v120/609ef20ec2393b43.mp3",
+      "sha256": "c35c3a0b8c39f8644be3f2b8acaeb01f8d49c0914084fbbee6c561385cc1eba2",
+      "size": 231253
+    },
+    {
+      "path": "assets/v1/narration-education-v120/bde499911b59c3af.mp3",
+      "sha256": "08190acb04623db7cb11197353082bbcbf92e363a0c27f945063c8ebdb51e045",
+      "size": 236791
+    },
+    {
+      "path": "assets/v1/narration-education-v120/c73cb2db09c06076.mp3",
+      "sha256": "814ebd298c874ec3a5bc8be4c79b1f8ce172174c7fff8cde56751c39d5930800",
+      "size": 223730
+    },
+    {
+      "path": "assets/v1/narration-education-v120/217e38c4f2eecbf0.mp3",
+      "sha256": "9f7a200397b7d07400d261428e9a8298f474fd07420d9fbf66d31062ff74f42f",
+      "size": 235433
+    },
+    {
+      "path": "assets/v1/narration-education-v120/ea0eccb869138e1d.mp3",
+      "sha256": "cb1534a7c8f433717f9debcf8220e68c6ff790eeca548f2197041753efdf520c",
+      "size": 227073
+    },
+    {
+      "path": "assets/v1/narration-education-v120/7aeb3a02aa75fc56.mp3",
+      "sha256": "cee9ad994df31d89df993b1286c5e1643beb8af3302a7a2e08b03e0cc266709b",
+      "size": 237000
+    },
+    {
+      "path": "assets/v1/narration-education-v120/665967d190e8d53f.mp3",
+      "sha256": "6068081cf824fbd0e44d9a705ad5aa17ce5ceb57b82a66b5333e9ec569fcc690",
+      "size": 225193
+    },
+    {
+      "path": "assets/v1/narration-education-v120/3fb1d98f3b896fc3.mp3",
+      "sha256": "631f9a7cfbf1d2c2a075706ab3e143a567bb0a69abebe380054a4b0bcc887879",
+      "size": 242433
+    },
+    {
+      "path": "assets/v1/narration-education-v120/210f4988694962f1.mp3",
+      "sha256": "81ca059b31ed467be8dab332681eb9cd20e7816061782802d2e19dc38c626446",
+      "size": 225506
+    },
+    {
+      "path": "assets/v1/narration-education-v120/5dccbe03bce0f29b.mp3",
+      "sha256": "ca0401f310a87a81b93122a51a06c4a5d0f94c7e18cc955656324cfc7abf0e15",
+      "size": 221849
+    },
+    {
+      "path": "assets/v1/narration-education-v120/25392e350d4a3605.mp3",
+      "sha256": "c2d1f7c1146a5b650a9b773e2936c7896ba0629ac7ce18acae81a60ec8df5efe",
+      "size": 220595
+    },
+    {
+      "path": "assets/v1/narration-education-v120/5db3953cb7dca9bd.mp3",
+      "sha256": "e6aad34aca1443bf820e7d0ed22e1c270a3d189863fba6ffc8ce2e3acd726ede",
+      "size": 233447
+    },
+    {
+      "path": "assets/v1/narration-education-v120/ae967b1fd7d45b19.mp3",
+      "sha256": "44d12f520b629fd78c47114de39fd5112a85e2fbace5d890bd42be66ba33e52f",
+      "size": 226028
+    },
+    {
+      "path": "assets/v1/narration-education-v120/4de9018ceb24cf95.mp3",
+      "sha256": "155ab6ca336e34189224f1017efd1c1780057b16082a4bff35cd621657d7f39e",
+      "size": 230104
+    },
+    {
+      "path": "assets/v1/narration-education-v120/6b15bb9f652e1f96.mp3",
+      "sha256": "db2ef91dbb915546f65d879432e5bb5cb1acbba10fb4f92f1588b64cd934d243",
+      "size": 236373
+    },
+    {
+      "path": "assets/v1/narration-education-v120/4dff4803b991317a.mp3",
+      "sha256": "9de3acc5e795686a5b2d2de0f3dbcd9c76c34e0c411b9d61be74a70ecf52c698",
+      "size": 214639
+    },
+    {
+      "path": "assets/v1/narration-education-v120/f958dba2ccc2aaeb.mp3",
+      "sha256": "a838b01acf8cb0df03358e07c66f8175d6a1f80339f27de886413f9f04d0bf86",
+      "size": 241597
+    },
+    {
+      "path": "assets/v1/narration-education-v120/3c4a0aa07d0fec44.mp3",
+      "sha256": "cc66ceacf065deb451341d7f42a32337e0db8c1e6c3a225bc23400928714487f",
+      "size": 212027
+    },
+    {
+      "path": "assets/v1/narration-education-v120/d6f40c32b23c227d.mp3",
+      "sha256": "b9e5e94377accdc0c221c0755005b556e868fa9322993c75ba03c6013789fce2",
+      "size": 228850
+    },
+    {
+      "path": "assets/v1/narration-education-v120/c8af926e0b70f484.mp3",
+      "sha256": "1036d8a6c9c57ae90e40ab54c5dab0e1274e89ec7e8475bbebae1eae30a8986e",
+      "size": 236791
+    },
+    {
+      "path": "assets/v1/narration-education-v120/15f6d43275d50342.mp3",
+      "sha256": "35825a47a53c83315f69d4f9d70a0cfc1c0ba17301a91c8b42025a3149497c9a",
+      "size": 224252
+    },
+    {
+      "path": "assets/v1/narration-education-v120/61af19737511e0a1.mp3",
+      "sha256": "cb1e7249f5f530262f1f747cdfb9ccc2826b84e6a90ef643a5b6854d36d2acba",
+      "size": 253300
+    },
+    {
+      "path": "assets/v1/narration-education-v120/e3bfbe8e3c7ff85c.mp3",
+      "sha256": "3dc94663ae2341b739a898a4a50c601b8c9be056b4306de9eeeff79b3f882e2f",
+      "size": 227178
+    },
+    {
+      "path": "assets/v1/narration-education-v120/9f17f95b35070429.mp3",
+      "sha256": "fe06e70a4c074158aaed571c088f87fb8149d70c6a654d2d0d348c845ffffb59",
+      "size": 234806
+    },
+    {
+      "path": "assets/v1/narration-education-v120/d6bd0610a0b0de21.mp3",
+      "sha256": "a93522ce0271d6f914a64e1f17bf6fd7202440315c8c0bcb36829507278bbc47",
+      "size": 240344
+    },
+    {
+      "path": "assets/v1/narration-education-v120/bafd4177d26f31be.mp3",
+      "sha256": "fc5a6ddd104f8900d1fe0075207dae7be89e54815c2538adaaff667efca4643e",
+      "size": 255704
+    },
+    {
+      "path": "assets/v1/narration-education-v120/4fcf4d6968fd0107.mp3",
+      "sha256": "b08be532054c4577daea6317983687bb8f535490a00f7edf93ea57a04be27583",
+      "size": 222580
+    },
+    {
+      "path": "assets/v1/narration-education-v120/5b94baf6f36d563d.mp3",
+      "sha256": "2495051439f8cab8f72a50724d6fe7b3f4cef3014cdb5711cdfc2f25a8f5e054",
+      "size": 235537
+    },
+    {
+      "path": "assets/v1/narration-education-v120/9eb26f960ae9c07f.mp3",
+      "sha256": "8ab6389b22997cc2cdd0970d2cb1286993c6969945a8ff7bdb36b217be135370",
+      "size": 243374
+    },
+    {
+      "path": "assets/v1/narration-education-v120/98594d15629aa06b.mp3",
+      "sha256": "500d4eb036fa83a2f6dfe42521ec8dafd3cb94d8efb61dcce5eff1525c481080",
+      "size": 237209
+    },
+    {
+      "path": "assets/v1/narration-education-v120/e09c724fc922452d.mp3",
+      "sha256": "c87c09476024c96d361f1381b91409909dd58abb64d949f04147c47e5a258671",
+      "size": 240762
+    },
+    {
+      "path": "assets/v1/narration-education-v120/74cfdcf54eef8849.mp3",
+      "sha256": "9555346480f4ce4fb4497e29574ba6783bbe49a9697c2d686fdbef11da16eb4e",
+      "size": 250897
+    },
+    {
+      "path": "assets/v1/narration-education-v120/4af5c1ec27b84e20.mp3",
+      "sha256": "da803dab61d169258b75d6f8e1cd1edaada5f10b980a7c08f19a2fbb2ec66270",
+      "size": 256017
+    },
+    {
+      "path": "assets/v1/narration-education-v120/7585e4f548b06375.mp3",
+      "sha256": "f3e4320356b50be9ed70faa3a746a385b3951172df13acada3d0c06051b848af",
+      "size": 257584
+    },
+    {
+      "path": "assets/v1/narration-education-v120/d4f88c729034e98a.mp3",
+      "sha256": "9b16c3e5ea0ade3b774983a30bee18c1e44359cf2a8df0384a45d0302518db83",
+      "size": 253509
+    },
+    {
+      "path": "assets/v1/narration-education-v120/9974ff741dfc055c.mp3",
+      "sha256": "06fd19f9d09da833446dbf057284b5e74730287f9b07741a3e9dce74508656a0",
+      "size": 244523
+    },
+    {
+      "path": "assets/v1/narration-education-v120/manifest.json",
+      "sha256": "e711b974e20c408706d8577370aae9b9646a1b8d503c5aaf85d78af8cfb5267d",
+      "size": 247670
     }
   ]
 }
