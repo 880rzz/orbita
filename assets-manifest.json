@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "assets/v1/freshness/source-checks.json",
-      "sha256": "bb1aed1da6b36d5ad9ed56356eb38c07258be1305b2458cedae5b1303222fbc2",
-      "size": 119075
+      "sha256": "6b64fbdf1328279d024dd6454881da5d436ba1fab93cfb941c6eccab714dfeb9",
+      "size": 119892
     },
     {
       "path": "assets/v1/freshness/source-registry.json",
