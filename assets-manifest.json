@@ -6400,6 +6400,136 @@
       "path": "assets/v1/object-visual-v124/object-visual-manifest.json",
       "sha256": "d878530d71fe622fad2e7d53520b6b6a30d7dce947a51bc0b71cad3a6f06c681",
       "size": 91072
+    },
+    {
+      "path": "assets/v1/narration-dossiers-v126/profile-cassini.mp3",
+      "sha256": "98ce7b9bb3648df64b7d35d11542e8707084b10915f06112a471c1bf3603cd7c",
+      "size": 170440
+    },
+    {
+      "path": "assets/v1/narration-dossiers-v126/profile-dawn.mp3",
+      "sha256": "add807159a0944fdadb23bd754b96bf4cc019fe451163eb2977e16a21e753e83",
+      "size": 131256
+    },
+    {
+      "path": "assets/v1/narration-dossiers-v126/profile-deep-space-1.mp3",
+      "sha256": "01c96b12786eeea91ef801270f32f6f653e13f25eb8b69539df59d4f42ecb1d2",
+      "size": 186009
+    },
+    {
+      "path": "assets/v1/narration-dossiers-v126/profile-europa-clipper.mp3",
+      "sha256": "bf4c965db6431537b4e6d4e9fca5978f3d9b4fcd05f40a548c6ac991c47c4624",
+      "size": 154766
+    },
+    {
+      "path": "assets/v1/narration-dossiers-v126/profile-galileo.mp3",
+      "sha256": "3c4838276a3a85a957692695868ea52651e5ecdcaee064a1a840a915f74018cd",
+      "size": 156752
+    },
+    {
+      "path": "assets/v1/narration-dossiers-v126/profile-juice.mp3",
+      "sha256": "277ddd34a1e57a2f0d3ee97eb5406fab388c4055fae1b300a6515118dccaf99a",
+      "size": 152781
+    },
+    {
+      "path": "assets/v1/narration-dossiers-v126/profile-juno.mp3",
+      "sha256": "17996b5685963175f05e736b2e9d7da96d528085b49ae4a41f8066b4c723b252",
+      "size": 149751
+    },
+    {
+      "path": "assets/v1/narration-dossiers-v126/profile-ladee.mp3",
+      "sha256": "0a5961b0b92fcaea98a572de58dac9a6e33795140bb01fc617cdfc831cc6c4b1",
+      "size": 165215
+    },
+    {
+      "path": "assets/v1/narration-dossiers-v126/profile-lro.mp3",
+      "sha256": "6337392b8948f6389bd145a1de358421cd52fbdb9886376a1e1e246428c1d967",
+      "size": 157379
+    },
+    {
+      "path": "assets/v1/narration-dossiers-v126/profile-lucy.mp3",
+      "sha256": "78f9ef2e36aa9de4d6c88d4e1e6c07f6e73a0a1e0f74f2f3ed94c69671239e3d",
+      "size": 126972
+    },
+    {
+      "path": "assets/v1/narration-dossiers-v126/profile-mars-express.mp3",
+      "sha256": "802360ca387f26a4d0c55cec58509efc799812c81ddc9fdd79a84ee6759c74bc",
+      "size": 149124
+    },
+    {
+      "path": "assets/v1/narration-dossiers-v126/profile-mars-odyssey.mp3",
+      "sha256": "50a9cd47b409e77efe74df5831078d1ab87a524c99a6535de53424d0285ef97e",
+      "size": 138466
+    },
+    {
+      "path": "assets/v1/narration-dossiers-v126/profile-mars-reconnaissance-orbiter.mp3",
+      "sha256": "8420376acd82a04b4eff9801536e76bb9ee601a763ba2925a0791d000b6b0110",
+      "size": 134286
+    },
+    {
+      "path": "assets/v1/narration-dossiers-v126/profile-maven.mp3",
+      "sha256": "cb3dcd408093d985e6fe44164d7e68a8f90ae03182910a77c37b4e8e411183fb",
+      "size": 153304
+    },
+    {
+      "path": "assets/v1/narration-dossiers-v126/profile-messenger.mp3",
+      "sha256": "5954a4cb686510354f60fc0e1207d1c02ae7cca013102dc9d96fdff802162c24",
+      "size": 151214
+    },
+    {
+      "path": "assets/v1/narration-dossiers-v126/profile-new-horizons.mp3",
+      "sha256": "1d4677384e1982827edb4f839ff91f09ae3385be0d9060ec0586fdd9ce1af58a",
+      "size": 142646
+    },
+    {
+      "path": "assets/v1/narration-dossiers-v126/profile-osiris-apex.mp3",
+      "sha256": "e24280d4b0ae1174b916699a7d60cc30389d26e08ed597c72886937c29f93d27",
+      "size": 191233
+    },
+    {
+      "path": "assets/v1/narration-dossiers-v126/profile-parker-solar-probe.mp3",
+      "sha256": "64eda7d14cd6c8e9285e6db064c6ffcea67fdafb3d05dd0f1ee3ae361a762212",
+      "size": 112970
+    },
+    {
+      "path": "assets/v1/narration-dossiers-v126/profile-pioneer-10.mp3",
+      "sha256": "4d63d7e46efc4b3ea62292a0f090ff02ee785149801160c2525ff8c4fb959275",
+      "size": 122479
+    },
+    {
+      "path": "assets/v1/narration-dossiers-v126/profile-psyche.mp3",
+      "sha256": "809fe40a127105b312ea4f5e6ef865120c338f6c183cad4e8ddfe25a40a9a169",
+      "size": 141705
+    },
+    {
+      "path": "assets/v1/narration-dossiers-v126/profile-rosetta.mp3",
+      "sha256": "bde7f2f57527a6777a893448e57138430d53f37f7682d7c88a6de246f17ee2ce",
+      "size": 158110
+    },
+    {
+      "path": "assets/v1/narration-dossiers-v126/profile-stardust.mp3",
+      "sha256": "435775efebdad380dfcaa0382771f182f238a8700e3c7bfeb3cccef673bb938e",
+      "size": 251733
+    },
+    {
+      "path": "assets/v1/narration-dossiers-v126/profile-ulysses.mp3",
+      "sha256": "5fa91a9d523c4fca597c1fc059443b1b58f8b29eb3eb4d425b86716c06813f3b",
+      "size": 167619
+    },
+    {
+      "path": "assets/v1/narration-dossiers-v126/profile-voyager-1.mp3",
+      "sha256": "5894726b42f264001d7c4128d46e045a2d57e1e773c68372b25cd6eb3948503b",
+      "size": 150378
+    },
+    {
+      "path": "assets/v1/narration-dossiers-v126/profile-voyager-2.mp3",
+      "sha256": "83248b0ac18f62016ad65c40e8236e3bec26552d383d505a6e43b809dff2ed66",
+      "size": 141601
+    },
+    {
+      "path": "assets/v1/narration-dossiers-v126/manifest.json",
+      "sha256": "661b1981c6f18329d963d2ba17efcb056e1a8deea5d40d7812ac8b0cfdc44a96",
+      "size": 66461
     }
   ]
 }
