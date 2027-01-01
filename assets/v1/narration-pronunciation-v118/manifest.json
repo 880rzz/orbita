@@ -1,0 +1,1257 @@
+{
+  "voice": "Anna",
+  "voiceModelSHA256": "134086669d0c0565672a4d9db812d8a8578d8dfc8f675a3f730456cf535bd1f2",
+  "voiceConfigSHA256": "29471452aad97f5d6143c2fe346bf205cb0e42acdb7b6595413695d792efe5e5",
+  "codec": "mp3",
+  "sampleRate": 22050,
+  "channels": 1,
+  "pronunciationPolicy": "V118: documented Hungarian planetological pronunciation (ELTE 2010 printed p.302), exact previous English spans retained, current four Cassini discovery corrections, verified historic identities; French/German/English approximate phonemes of the single Hungarian model; no native listening claim.",
+  "files": [
+    {
+      "key": "body:io",
+      "filename": "7a872ac0593860ae.mp3",
+      "text": "Szia! Ismerkedjünk meg Io égitesttel. A Jupiter egyik nagy holdja. A felszínén rengeteg aktív vulkán található. A Naprendszer vulkanikusan legaktívabb égiteste. A Jupiter hatalmas gravitációja és a többi hold hatása újra és újra megnyújtja az Iót. A belseje ettől felmelegszik, és kénben gazdag vulkánok működnek a felszínén. A JPL katalógusa szerinti felfedezési év: 1610. Felfedező: Galileo. A módszer: Földi távcsöves megfigyelés. A Jupiter körül kering; egy teljes kör 1,763 földi nap. A részletes adatlapon többet is megtudhatsz róla.",
+      "textSha256": "4dd0facf82f499ccb07f2f5ddf4fbb10accdd056775d973031c003d934902a25",
+      "bytes": 164170,
+      "sha256": "3e2a96764e35b12dfecae83172cd692149b38dac6c2979dd6405c93acdabbc90",
+      "durationSeconds": 40.986122,
+      "previousAudioSHA256": "ef8d23ca37c2ac5ea28ee020dcc6bec8329d98dedaf4778b741dbead1082a4d4",
+      "previousTextSHA256": "785df2b7cdfd203da6ad4806ceba63b862ce9ed3c7f624f0278268cf1e71c145",
+      "renderedText": "Szia! Ismerkedjünk meg Ió égitesttel. A Jupiter egyik nagy holdja. A felszínén rengeteg aktív vulkán található. A Naprendszer vulkanikusan legaktívabb égiteste. A Jupiter hatalmas gravitációja és a többi hold hatása újra és újra megnyújtja az Iót. A belseje ettől felmelegszik, és kénben gazdag vulkánok működnek a felszínén. A [[ dʒˈeːj pˈiː ˈɛl ]] katalógusa szerinti felfedezési év: 1610. Felfedező: [[ ɡalilˈɛo ]]. A módszer: Földi távcsöves megfigyelés. A Jupiter körül kering; egy teljes kör 1,763 földi nap. A részletes adatlapon többet is megtudhatsz róla.",
+      "pronunciationSpans": [
+        {
+          "start": 23,
+          "end": 25,
+          "display": "Io",
+          "spoken": "Ió",
+          "policy": "Hungarian planetary nomenclature, ELTE p.302"
+        },
+        {
+          "start": 328,
+          "end": 331,
+          "display": "JPL",
+          "spoken": "[[ dʒˈeːj pˈiː ˈɛl ]]",
+          "policy": "English letter names"
+        },
+        {
+          "start": 385,
+          "end": 392,
+          "display": "Galileo",
+          "spoken": "[[ ɡalilˈɛo ]]",
+          "policy": "existing Italian span"
+        }
+      ],
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/",
+      "sourcePolicy": "Current displayed storyText; corrected historical method where applicable; Hungarian planetological forms, prior Italian/English names.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "body:europa",
+      "filename": "33fd5042079d8122.mp3",
+      "text": "Szia! Ismerkedjünk meg Europa égitesttel. A Jupiter jeges holdja. A repedezett jég alatt valószínűleg óceán rejtőzik. A kutatók azt vizsgálják, alkalmasak lehetnek-e a körülményei az életre; életet még nem találtak rajta. Az Europa fényes jégpáncélján hosszú repedések láthatók. A Jupiter gravitációs hatása belső hőt kelthet. Az Europa Clipper küldetés célja a jeges világ lakhatóságának vizsgálata, nem az élet bizonyított felfedezése. A JPL katalógusa szerinti felfedezési év: 1610. Felfedező: Galileo. A módszer: Földi távcsöves megfigyelés. A Jupiter körül kering; egy teljes kör 3,525 földi nap. A részletes adatlapon többet is megtudhatsz róla.",
+      "textSha256": "a53359f2b619dca63e7417c1c1796182ca1fdf6e77f0f968b90413aa73ad668a",
+      "bytes": 193114,
+      "sha256": "d7764b65863dbce86a5e8f531bb8c9089a6bdc54cfcf2dbb072195a03b98f37a",
+      "durationSeconds": 48.222041,
+      "previousAudioSHA256": "aa476ad788da778769399f771ee71827e3be091a5db6bc06f3e7e6ee258560f5",
+      "previousTextSHA256": "44c6b947b2fd664d3968cef1f80cd2761db52f83fdd7903a6cdf657ffbb3d539",
+      "renderedText": "Szia! Ismerkedjünk meg Európa égitesttel. A Jupiter jeges holdja. A repedezett jég alatt valószínűleg óceán rejtőzik. A kutatók azt vizsgálják, alkalmasak lehetnek-e a körülményei az életre; életet még nem találtak rajta. Az Európa fényes jégpáncélján hosszú repedések láthatók. A Jupiter gravitációs hatása belső hőt kelthet. Az [[ jurrˈoupɛ klˈipɛr ]] küldetés célja a jeges világ lakhatóságának vizsgálata, nem az élet bizonyított felfedezése. A [[ dʒˈeːj pˈiː ˈɛl ]] katalógusa szerinti felfedezési év: 1610. Felfedező: [[ ɡalilˈɛo ]]. A módszer: Földi távcsöves megfigyelés. A Jupiter körül kering; egy teljes kör 3,525 földi nap. A részletes adatlapon többet is megtudhatsz róla.",
+      "pronunciationSpans": [
+        {
+          "start": 23,
+          "end": 29,
+          "display": "Europa",
+          "spoken": "Európa",
+          "policy": "Hungarian planetary nomenclature, ELTE p.302"
+        },
+        {
+          "start": 225,
+          "end": 231,
+          "display": "Europa",
+          "spoken": "Európa",
+          "policy": "Hungarian planetary nomenclature, ELTE p.302"
+        },
+        {
+          "start": 330,
+          "end": 344,
+          "display": "Europa Clipper",
+          "spoken": "[[ jurrˈoupɛ klˈipɛr ]]",
+          "policy": "existing US mission span"
+        },
+        {
+          "start": 440,
+          "end": 443,
+          "display": "JPL",
+          "spoken": "[[ dʒˈeːj pˈiː ˈɛl ]]",
+          "policy": "English letter names"
+        },
+        {
+          "start": 497,
+          "end": 504,
+          "display": "Galileo",
+          "spoken": "[[ ɡalilˈɛo ]]",
+          "policy": "existing Italian span"
+        }
+      ],
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/",
+      "sourcePolicy": "Current displayed storyText; corrected historical method where applicable; Hungarian planetological forms, prior Italian/English names.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "body:ganymede",
+      "filename": "4f35fd07039bac06.mp3",
+      "text": "Szia! Ismerkedjünk meg Ganymede égitesttel. A Naprendszer legnagyobb holdja, még a Merkúrnál is nagyobb. Saját mágneses tere van. A Ganymede nagyobb a Merkúrnál, bár a tömege kisebb. Jég és kőzet alkotja; a kutatók szerint a felszín alatt sós víz lehet. A saját mágneses mezeje különleges a holdak között. A JPL katalógusa szerinti felfedezési év: 1610. Felfedező: Galileo. A módszer: Földi távcsöves megfigyelés. A Jupiter körül kering; egy teljes kör 7,156 földi nap. A részletes adatlapon többet is megtudhatsz róla.",
+      "textSha256": "ed821d2ceb5d519f6aae6a8bbdc18bb58e6af76a84c2bac40fe03d8bfc9daa30",
+      "bytes": 154975,
+      "sha256": "a9af11a656aaec15dfa46da7fd92de3a788d7cdefbc07efa92f992d5881f5db6",
+      "durationSeconds": 38.687347,
+      "previousAudioSHA256": "974cabb6c2754440c0353e1e8ecd3cc01bfc9f4537e13a72898004d55a7d6c19",
+      "previousTextSHA256": "19852c827b2d10d18bb67fae306c4dad762472f2c1cca2515628e7d2e6840b8e",
+      "renderedText": "Szia! Ismerkedjünk meg Ganümédesz égitesttel. A Naprendszer legnagyobb holdja, még a Merkúrnál is nagyobb. Saját mágneses tere van. A Ganümédesz nagyobb a Merkúrnál, bár a tömege kisebb. Jég és kőzet alkotja; a kutatók szerint a felszín alatt sós víz lehet. A saját mágneses mezeje különleges a holdak között. A [[ dʒˈeːj pˈiː ˈɛl ]] katalógusa szerinti felfedezési év: 1610. Felfedező: [[ ɡalilˈɛo ]]. A módszer: Földi távcsöves megfigyelés. A Jupiter körül kering; egy teljes kör 7,156 földi nap. A részletes adatlapon többet is megtudhatsz róla.",
+      "pronunciationSpans": [
+        {
+          "start": 23,
+          "end": 31,
+          "display": "Ganymede",
+          "spoken": "Ganümédesz",
+          "policy": "Hungarian planetary nomenclature, ELTE p.302"
+        },
+        {
+          "start": 132,
+          "end": 140,
+          "display": "Ganymede",
+          "spoken": "Ganümédesz",
+          "policy": "Hungarian planetary nomenclature, ELTE p.302"
+        },
+        {
+          "start": 308,
+          "end": 311,
+          "display": "JPL",
+          "spoken": "[[ dʒˈeːj pˈiː ˈɛl ]]",
+          "policy": "English letter names"
+        },
+        {
+          "start": 365,
+          "end": 372,
+          "display": "Galileo",
+          "spoken": "[[ ɡalilˈɛo ]]",
+          "policy": "existing Italian span"
+        }
+      ],
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/",
+      "sourcePolicy": "Current displayed storyText; corrected historical method where applicable; Hungarian planetological forms, prior Italian/English names.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "body:callisto",
+      "filename": "47fbd452361ba9d7.mp3",
+      "text": "Szia! Ismerkedjünk meg Callisto égitesttel. A Jupiter nagy, sötétebb holdja. Sok régi becsapódási kráter borítja. A négy legnagyobb Jupiter-hold közül a legtávolabb kering. A Callisto kráteres felszíne a Naprendszer korai történetének nyomait őrzi. A többi Galilei-holdnál távolabb kering a Jupitertől, ezért másfajta hatások érik. A JPL katalógusa szerinti felfedezési év: 1610. Felfedező: Galileo. A módszer: Földi távcsöves megfigyelés. A Jupiter körül kering; egy teljes kör 16,69 földi nap. A részletes adatlapon többet is megtudhatsz róla.",
+      "textSha256": "bcda1b61c21f1085024dc6008e04217b427cbdf86053f4d533c1533dd75ce55f",
+      "bytes": 163230,
+      "sha256": "464b0d2c70835e05c27a5d563c1670b726647db6d8fe786eda39d9adb77ad048",
+      "durationSeconds": 40.75102,
+      "previousAudioSHA256": "d0ae667c11cd0a734a5663a2c88b1b0b27837584220015dbdd939818424a3400",
+      "previousTextSHA256": "63f455551bec5dd8ec6221365f2a4e1462f105222ac0d0407316ebdaf9db82e1",
+      "renderedText": "Szia! Ismerkedjünk meg Kallisztó égitesttel. A Jupiter nagy, sötétebb holdja. Sok régi becsapódási kráter borítja. A négy legnagyobb Jupiter-hold közül a legtávolabb kering. A Kallisztó kráteres felszíne a Naprendszer korai történetének nyomait őrzi. A többi Galilei-holdnál távolabb kering a Jupitertől, ezért másfajta hatások érik. A [[ dʒˈeːj pˈiː ˈɛl ]] katalógusa szerinti felfedezési év: 1610. Felfedező: [[ ɡalilˈɛo ]]. A módszer: Földi távcsöves megfigyelés. A Jupiter körül kering; egy teljes kör 16,69 földi nap. A részletes adatlapon többet is megtudhatsz róla.",
+      "pronunciationSpans": [
+        {
+          "start": 23,
+          "end": 31,
+          "display": "Callisto",
+          "spoken": "Kallisztó",
+          "policy": "Hungarian planetary nomenclature, ELTE p.302"
+        },
+        {
+          "start": 175,
+          "end": 183,
+          "display": "Callisto",
+          "spoken": "Kallisztó",
+          "policy": "Hungarian planetary nomenclature, ELTE p.302"
+        },
+        {
+          "start": 334,
+          "end": 337,
+          "display": "JPL",
+          "spoken": "[[ dʒˈeːj pˈiː ˈɛl ]]",
+          "policy": "English letter names"
+        },
+        {
+          "start": 391,
+          "end": 398,
+          "display": "Galileo",
+          "spoken": "[[ ɡalilˈɛo ]]",
+          "policy": "existing Italian span"
+        }
+      ],
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/",
+      "sourcePolicy": "Current displayed storyText; corrected historical method where applicable; Hungarian planetological forms, prior Italian/English names.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "body:enceladus",
+      "filename": "57cb19c328f1c488.mp3",
+      "text": "Szia! Ismerkedjünk meg Enceladus égitesttel. A Szaturnusz fényes, jeges holdja. A jégpáncél alatt folyékony víz található. A déli sarkvidékről vízpára és jégszemcsék törnek ki. A Szaturnusz árapályereje melegítheti az Enceladus belsejét. A Cassini űrszonda a déli sarkvidékről kilövellő vízgőzön és jégszemcséken is keresztülhaladt, hogy vizsgálja összetételüket. A JPL katalógusa szerinti felfedezési év: 1789. Felfedező: W. Herschel. A módszer pontos részlete nincs megadva a katalógusban. A Szaturnusz körül kering; egy teljes kör 1,37 földi nap. A részletes adatlapon többet is megtudhatsz róla.",
+      "textSha256": "9248dc195537fe5daeb3fd955fa7c5def5d5a223885829fc2f1e8e543efea3b7",
+      "bytes": 178590,
+      "sha256": "5aa9c117ed384911fe5f0fbbbf30aff1b4155a60bb2e0ade828a2c8329bf8b31",
+      "durationSeconds": 44.59102,
+      "previousAudioSHA256": "8261ff3c40e28725b1bf7463474a3ce8afb3224a2b259e3e8030659b9f8f4599",
+      "previousTextSHA256": "00d5083cf2bf4833506b1d72f591a79c9688697c1ae4f130bb4c94fa09bfd213",
+      "renderedText": "Szia! Ismerkedjünk meg Enceládusz égitesttel. A Szaturnusz fényes, jeges holdja. A jégpáncél alatt folyékony víz található. A déli sarkvidékről vízpára és jégszemcsék törnek ki. A Szaturnusz árapályereje melegítheti az Enceládusz belsejét. A [[ kɑssˈini ]] űrszonda a déli sarkvidékről kilövellő vízgőzön és jégszemcséken is keresztülhaladt, hogy vizsgálja összetételüket. A [[ dʒˈeːj pˈiː ˈɛl ]] katalógusa szerinti felfedezési év: 1789. Felfedező: [[ vˈiljɛm hˈɛːʃɛl ]]. A módszer pontos részlete nincs megadva a katalógusban. A Szaturnusz körül kering; egy teljes kör 1,37 földi nap. A részletes adatlapon többet is megtudhatsz róla.",
+      "pronunciationSpans": [
+        {
+          "start": 23,
+          "end": 32,
+          "display": "Enceladus",
+          "spoken": "Enceládusz",
+          "policy": "Hungarian planetary nomenclature, ELTE p.302"
+        },
+        {
+          "start": 218,
+          "end": 227,
+          "display": "Enceladus",
+          "spoken": "Enceládusz",
+          "policy": "Hungarian planetary nomenclature, ELTE p.302"
+        },
+        {
+          "start": 240,
+          "end": 247,
+          "display": "Cassini",
+          "spoken": "[[ kɑssˈini ]]",
+          "policy": "existing Italian span"
+        },
+        {
+          "start": 366,
+          "end": 369,
+          "display": "JPL",
+          "spoken": "[[ dʒˈeːj pˈiː ˈɛl ]]",
+          "policy": "English letter names"
+        },
+        {
+          "start": 423,
+          "end": 434,
+          "display": "W. Herschel",
+          "spoken": "[[ vˈiljɛm hˈɛːʃɛl ]]",
+          "policy": "William Herschel, British name form"
+        }
+      ],
+      "source": "https://science.nasa.gov/saturn/moons/enceladus/",
+      "sourcePolicy": "Current displayed storyText; corrected historical method where applicable; Hungarian planetological forms, prior Italian/English names.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "body:iapetus",
+      "filename": "958371d1f5c39ac2.mp3",
+      "text": "Szia! Ismerkedjünk meg Iapetus égitesttel. A Szaturnusz távoli nagy holdja. Az egyik oldala sötét, a másik feltűnően világos. Az egyenlítője mentén különleges hegylánc húzódik. A JPL katalógusa szerinti felfedezési év: 1671. Felfedező: G.D. Cassini. A módszer: Földi távcsöves megfigyelés. A Szaturnusz körül kering; egy teljes kör 79,331 földi nap. A részletes adatlapon többet is megtudhatsz róla.",
+      "textSha256": "5703823fb6681c9ff0f8295bb198b87b1d54f3ee2e4b031cc72430021a9be6d9",
+      "bytes": 133659,
+      "sha256": "03e2fc73e51042d81c4e7acda931393957a31e0e62b0f78816c25aca2277a310",
+      "durationSeconds": 33.358367,
+      "previousAudioSHA256": "3e7004d39cd218e519d947f4be32244652fa6ad93b3fda458a00e2a76fa6ab47",
+      "previousTextSHA256": "eafe1d72f62427e0b79c4226a6c863fa32b6aeeaa5bd6e59f900133af19c813b",
+      "renderedText": "Szia! Ismerkedjünk meg Japetusz égitesttel. A Szaturnusz távoli nagy holdja. Az egyik oldala sötét, a másik feltűnően világos. Az egyenlítője mentén különleges hegylánc húzódik. A [[ dʒˈeːj pˈiː ˈɛl ]] katalógusa szerinti felfedezési év: 1671. Felfedező: [[ dʒovˈɑnni domˈɛniko kɑssˈini ]]. A módszer: Földi távcsöves megfigyelés. A Szaturnusz körül kering; egy teljes kör 79,331 földi nap. A részletes adatlapon többet is megtudhatsz róla.",
+      "pronunciationSpans": [
+        {
+          "start": 23,
+          "end": 30,
+          "display": "Iapetus",
+          "spoken": "Japetusz",
+          "policy": "Hungarian planetary nomenclature, ELTE p.302"
+        },
+        {
+          "start": 179,
+          "end": 182,
+          "display": "JPL",
+          "spoken": "[[ dʒˈeːj pˈiː ˈɛl ]]",
+          "policy": "English letter names"
+        },
+        {
+          "start": 236,
+          "end": 248,
+          "display": "G.D. Cassini",
+          "spoken": "[[ dʒovˈɑnni domˈɛniko kɑssˈini ]]",
+          "policy": "Giovanni Domenico Cassini (Italian)"
+        }
+      ],
+      "source": "https://science.nasa.gov/saturn/moons/iapetus/",
+      "sourcePolicy": "Current displayed storyText; corrected historical method where applicable; Hungarian planetological forms, prior Italian/English names.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "body:tethys",
+      "filename": "2be6a80a584f753b.mp3",
+      "text": "Szia! Ismerkedjünk meg Tethys égitesttel. A Szaturnusz jégben gazdag holdja, hatalmas kráterrel. Az Odysseus-kráter a hold egyik legfeltűnőbb képződménye. A JPL katalógusa szerinti felfedezési év: 1684. Felfedező: G.D. Cassini. A módszer: Földi távcsöves megfigyelés. A Szaturnusz körül kering; egy teljes kör 1,888 földi nap. A részletes adatlapon többet is megtudhatsz róla.",
+      "textSha256": "765b76590823161ab4850b87795eb0603b7be27e4bce66c1f32afbe9729a3250",
+      "bytes": 123106,
+      "sha256": "a9222e63f1935b0b54326871a46e306a73676a346e15e89d4fe06aa5e23d2113",
+      "durationSeconds": 30.72,
+      "previousAudioSHA256": "a5b6ec820248f86fe2042ee112b6a7ad50b29af3dd2bc7e0fc44cf2116aaa45b",
+      "previousTextSHA256": "05fdcc6aadd2b17161d95d3eb13d409f2857df67011d61548bc956719d9ada35",
+      "renderedText": "Szia! Ismerkedjünk meg Tethys égitesttel. A Szaturnusz jégben gazdag holdja, hatalmas kráterrel. Az Odysseus-kráter a hold egyik legfeltűnőbb képződménye. A [[ dʒˈeːj pˈiː ˈɛl ]] katalógusa szerinti felfedezési év: 1684. Felfedező: [[ dʒovˈɑnni domˈɛniko kɑssˈini ]]. A módszer: Földi távcsöves megfigyelés. A Szaturnusz körül kering; egy teljes kör 1,888 földi nap. A részletes adatlapon többet is megtudhatsz róla.",
+      "pronunciationSpans": [
+        {
+          "start": 157,
+          "end": 160,
+          "display": "JPL",
+          "spoken": "[[ dʒˈeːj pˈiː ˈɛl ]]",
+          "policy": "English letter names"
+        },
+        {
+          "start": 214,
+          "end": 226,
+          "display": "G.D. Cassini",
+          "spoken": "[[ dʒovˈɑnni domˈɛniko kɑssˈini ]]",
+          "policy": "Giovanni Domenico Cassini (Italian)"
+        }
+      ],
+      "source": "https://science.nasa.gov/saturn/moons/tethys/",
+      "sourcePolicy": "Current displayed storyText; corrected historical method where applicable; Hungarian planetological forms, prior Italian/English names.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "body:dione",
+      "filename": "e62260d17fed9875.mp3",
+      "text": "Szia! Ismerkedjünk meg Dione égitesttel. A Szaturnusz kráteres, jeges holdja. A felszínén fényes szakadékok és hosszú hasadékok is vannak. A JPL katalógusa szerinti felfedezési év: 1684. Felfedező: G.D. Cassini. A módszer: Földi távcsöves megfigyelés. A Szaturnusz körül kering; egy teljes kör 2,737 földi nap. A részletes adatlapon többet is megtudhatsz róla.",
+      "textSha256": "20e1932ad8dc228de5266b897752b8a1ff767b46e1051c37a095389cf030d2ad",
+      "bytes": 120494,
+      "sha256": "3296bb344aea2e030931d7dcad41b13dc1960165872f96403a0b0c5d7e564fed",
+      "durationSeconds": 30.066939,
+      "previousAudioSHA256": "3a753c442590a600072c23abc89c91994fe1ab08d59fb226d4c06d458e6135dd",
+      "previousTextSHA256": "8806d8b436836266a07e80d9e289863ac4197571558b20689d414c6d0345f6af",
+      "renderedText": "Szia! Ismerkedjünk meg Dione égitesttel. A Szaturnusz kráteres, jeges holdja. A felszínén fényes szakadékok és hosszú hasadékok is vannak. A [[ dʒˈeːj pˈiː ˈɛl ]] katalógusa szerinti felfedezési év: 1684. Felfedező: [[ dʒovˈɑnni domˈɛniko kɑssˈini ]]. A módszer: Földi távcsöves megfigyelés. A Szaturnusz körül kering; egy teljes kör 2,737 földi nap. A részletes adatlapon többet is megtudhatsz róla.",
+      "pronunciationSpans": [
+        {
+          "start": 141,
+          "end": 144,
+          "display": "JPL",
+          "spoken": "[[ dʒˈeːj pˈiː ˈɛl ]]",
+          "policy": "English letter names"
+        },
+        {
+          "start": 198,
+          "end": 210,
+          "display": "G.D. Cassini",
+          "spoken": "[[ dʒovˈɑnni domˈɛniko kɑssˈini ]]",
+          "policy": "Giovanni Domenico Cassini (Italian)"
+        }
+      ],
+      "source": "https://science.nasa.gov/saturn/moons/dione/",
+      "sourcePolicy": "Current displayed storyText; corrected historical method where applicable; Hungarian planetological forms, prior Italian/English names.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "body:rhea",
+      "filename": "1ff9ca0849b1f740.mp3",
+      "text": "Szia! Ismerkedjünk meg Rhea égitesttel. A Szaturnusz második legnagyobb holdja. Felszínét sok kráter tarkítja. Fagyos hold, amely nagyrészt jégből és kőzetből áll. A JPL katalógusa szerinti felfedezési év: 1672. Felfedező: G.D. Cassini. A módszer: Földi távcsöves megfigyelés. A Szaturnusz körül kering; egy teljes kör 4,518 földi nap. A részletes adatlapon többet is megtudhatsz róla.",
+      "textSha256": "5984d200ea837994c43e25b88218a07056d1bcf24549d81ec95006a52c34bc71",
+      "bytes": 126241,
+      "sha256": "b944720591e5f5e0d4185819452daac4a18d42f32364ca8f8006e2a7eef2314c",
+      "durationSeconds": 31.503673,
+      "previousAudioSHA256": "2e84bbcd43465434379a3170247619c7e42ca5b94974b05816f1d7a6d5a00931",
+      "previousTextSHA256": "6dcd9d16a1fbff44cfe7eebef3c089699b022408861a3313e860424062fcee3b",
+      "renderedText": "Szia! Ismerkedjünk meg Rhea égitesttel. A Szaturnusz második legnagyobb holdja. Felszínét sok kráter tarkítja. Fagyos hold, amely nagyrészt jégből és kőzetből áll. A [[ dʒˈeːj pˈiː ˈɛl ]] katalógusa szerinti felfedezési év: 1672. Felfedező: [[ dʒovˈɑnni domˈɛniko kɑssˈini ]]. A módszer: Földi távcsöves megfigyelés. A Szaturnusz körül kering; egy teljes kör 4,518 földi nap. A részletes adatlapon többet is megtudhatsz róla.",
+      "pronunciationSpans": [
+        {
+          "start": 166,
+          "end": 169,
+          "display": "JPL",
+          "spoken": "[[ dʒˈeːj pˈiː ˈɛl ]]",
+          "policy": "English letter names"
+        },
+        {
+          "start": 223,
+          "end": 235,
+          "display": "G.D. Cassini",
+          "spoken": "[[ dʒovˈɑnni domˈɛniko kɑssˈini ]]",
+          "policy": "Giovanni Domenico Cassini (Italian)"
+        }
+      ],
+      "source": "https://science.nasa.gov/saturn/moons/rhea/",
+      "sourcePolicy": "Current displayed storyText; corrected historical method where applicable; Hungarian planetological forms, prior Italian/English names.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "body:uranus",
+      "filename": "c41ee5c754d35c5e.mp3",
+      "text": "Szia! Ismerkedjünk meg Uránusz égitesttel. Hideg jégóriás, amelynek kékeszöld színét a légkörében lévő metán adja. Szinte az oldalán fekve forog a tengelye körül. Az Uránusz szokatlan tengelyferdesége miatt az évszakai egészen mások, mint a Földön: egy-egy sarkvidék hosszú ideig napfényt vagy sötétséget kap. Halvány gyűrűi is vannak. 1986-ban a Voyager–2 közelről elhaladt mellette és a holdjai mellett. William Herschel 1781. március 13-án távcsövével új égitestet látott, amelyet először üstökösnek gondolt. A további megfigyelések alapján új bolygóként azonosították. A részletes adatlapon többet is megtudhatsz róla.",
+      "textSha256": "b4884fa043798688cdd68dc8b0e19f395d8bbb71d48181600c638c933a87f91b",
+      "bytes": 179113,
+      "sha256": "ef6a8f25f8d9eb9b8fada5aae3c4a82caf8952b10f748bd3a7bd7aa1510ef898",
+      "durationSeconds": 44.721633,
+      "previousAudioSHA256": "834cfcb48244d10c2969d7ef417c9dd4b5f8103b454974d8ba013c94068013b4",
+      "previousTextSHA256": "b4884fa043798688cdd68dc8b0e19f395d8bbb71d48181600c638c933a87f91b",
+      "renderedText": "Szia! Ismerkedjünk meg Uránusz égitesttel. Hideg jégóriás, amelynek kékeszöld színét a légkörében lévő metán adja. Szinte az oldalán fekve forog a tengelye körül. Az Uránusz szokatlan tengelyferdesége miatt az évszakai egészen mások, mint a Földön: egy-egy sarkvidék hosszú ideig napfényt vagy sötétséget kap. Halvány gyűrűi is vannak. 1986-ban a [[ vˈojidʒɛr ]]–2 közelről elhaladt mellette és a holdjai mellett. [[ vˈiljɛm hˈɛːʃɛl ]] 1781. március 13-án távcsövével új égitestet látott, amelyet először üstökösnek gondolt. A további megfigyelések alapján új bolygóként azonosították. A részletes adatlapon többet is megtudhatsz róla.",
+      "pronunciationSpans": [
+        {
+          "start": 347,
+          "end": 354,
+          "display": "Voyager",
+          "spoken": "[[ vˈojidʒɛr ]]",
+          "policy": "prior exact span"
+        },
+        {
+          "start": 406,
+          "end": 422,
+          "display": "William Herschel",
+          "spoken": "[[ vˈiljɛm hˈɛːʃɛl ]]",
+          "policy": "UK /ˈwɪliəm ˈhɜːʃəl/"
+        }
+      ],
+      "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Herschel_William/",
+      "sourcePolicy": "Exact active text; William Herschel English rather than Hungarian orthography.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "mission:deepspace1-borrelly",
+      "filename": "952c54fa59631628.mp3",
+      "text": "Deep Space–1 a Borrelly-üstökösnél. A szonda közeli képeket és adatokat küldött az üstökös magjáról és környezetéről.",
+      "textSha256": "03e3265dc20df9cc862e15a6bcdfd5c83b716740486f331439ef8b552aeef58e",
+      "bytes": 33349,
+      "sha256": "cb00720880a8c8db3a1e63769228005e2411067892421697506dee271c681f39",
+      "durationSeconds": 8.280816,
+      "previousAudioSHA256": "520ff77be86fe113ce0a2fc71a8ce3357c4334ae7fac8e3c9c19fb945e54307b",
+      "previousTextSHA256": "03e3265dc20df9cc862e15a6bcdfd5c83b716740486f331439ef8b552aeef58e",
+      "renderedText": "[[ dˈiːp spˈeːjs ]]–1 a [[ borɛlˈi ]]-üstökösnél. A szonda közeli képeket és adatokat küldött az üstökös magjáról és környezetéről.",
+      "pronunciationSpans": [
+        {
+          "start": 0,
+          "end": 10,
+          "display": "Deep Space",
+          "spoken": "[[ dˈiːp spˈeːjs ]]",
+          "policy": "prior exact span"
+        },
+        {
+          "start": 15,
+          "end": 23,
+          "display": "Borrelly",
+          "spoken": "[[ borɛlˈi ]]",
+          "policy": "French-context approximation, not direct historical testimony"
+        }
+      ],
+      "source": "https://science.nasa.gov/solar-system/comets/19p-borrelly/",
+      "sourcePolicy": "Exact active packed text; preserve existing phonetic spans, repair verified name forms.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "mission:deep-impact",
+      "filename": "a42775d148680787.mp3",
+      "text": "Deep Impact: az üstökös belsejének kutatása. A tudományos küldetés mesterséges becsapódással vizsgálta meg a Tempel–1 üstökös felszín alatti anyagát.",
+      "textSha256": "10aaf67f60a180445187f3ee55226dee8a0e0638ad2735264e3900bd350665fb",
+      "bytes": 40350,
+      "sha256": "5e70c403681e6765c68f9f1e1a17db19dd2e1d34c65d0f6544a234e62ec09e64",
+      "durationSeconds": 10.03102,
+      "previousAudioSHA256": "6d9067b8a73b402f104abda3d890e63ee29bf7f5e9ff74ed5cd6ff8ef63e0d63",
+      "previousTextSHA256": "10aaf67f60a180445187f3ee55226dee8a0e0638ad2735264e3900bd350665fb",
+      "renderedText": "[[ dˈiːp ˈimpɛkt ]]: az üstökös belsejének kutatása. A tudományos küldetés mesterséges becsapódással vizsgálta meg a [[ tˈɛmpɛl ]]–1 üstökös felszín alatti anyagát.",
+      "pronunciationSpans": [
+        {
+          "start": 0,
+          "end": 11,
+          "display": "Deep Impact",
+          "spoken": "[[ dˈiːp ˈimpɛkt ]]",
+          "policy": "prior exact span"
+        },
+        {
+          "start": 109,
+          "end": 115,
+          "display": "Tempel",
+          "spoken": "[[ tˈɛmpɛl ]]",
+          "policy": "German surname, Hungarian-model schwa approximation"
+        }
+      ],
+      "source": "https://catalogue.museogalileo.it/biography/ErnstWilhelmLeberechtTempel.html",
+      "sourcePolicy": "Exact active packed text; preserve existing phonetic spans, repair verified name forms.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "comet:tempel-tuttle",
+      "filename": "3c55f1b64f0077f9.mp3",
+      "text": "55P/Tempel-Tuttle. A Nap körüli pályája csillagászati mérésekből ismert. Ernst Tempel (1865) és Horace Tuttle (1866) egymástól függetlenül.",
+      "textSha256": "7ada9ae1a361e978004122b5930c5e6187e9461feb9078f6347c88dafb10203a",
+      "bytes": 45366,
+      "sha256": "be42b6e2fa4ee8af13201c193732b005a4163ce56abaa1c5d9b42018ee213dd4",
+      "durationSeconds": 11.284898,
+      "previousAudioSHA256": "7e02133b3180a294ba31fd2e3c948404c492273153adcc64979283d506710490",
+      "previousTextSHA256": "7ada9ae1a361e978004122b5930c5e6187e9461feb9078f6347c88dafb10203a",
+      "renderedText": "55 pé, [[ tˈɛmpɛl tˈɑdɛl ]]. A Nap körüli pályája csillagászati mérésekből ismert. [[ ˈɛrnst tˈɛmpɛl ]] (1865) és [[ hˈoːrɛs tˈɑdɛl ]] (1866) egymástól függetlenül.",
+      "pronunciationSpans": [
+        {
+          "start": 0,
+          "end": 4,
+          "display": "55P/",
+          "spoken": "55 pé, ",
+          "policy": "read catalogue type P in Hungarian"
+        },
+        {
+          "start": 4,
+          "end": 17,
+          "display": "Tempel-Tuttle",
+          "spoken": "[[ tˈɛmpɛl tˈɑdɛl ]]",
+          "policy": "German surname and existing US Tuttle approximation"
+        },
+        {
+          "start": 73,
+          "end": 85,
+          "display": "Ernst Tempel",
+          "spoken": "[[ ˈɛrnst tˈɛmpɛl ]]",
+          "policy": "German /ɛʁnst ˈtɛmpəl/ approximation"
+        },
+        {
+          "start": 96,
+          "end": 109,
+          "display": "Horace Tuttle",
+          "spoken": "[[ hˈoːrɛs tˈɑdɛl ]]",
+          "policy": "prior exact span"
+        }
+      ],
+      "source": "https://catalogue.museogalileo.it/biography/ErnstWilhelmLeberechtTempel.html",
+      "sourcePolicy": "Exact active packed text; preserve existing phonetic spans, repair verified name forms.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "comet:tempel-1",
+      "filename": "0db6b95960921348.mp3",
+      "text": "9P/Tempel 1 üstökös. Wilhelm Tempel német csillagász fedezte fel 1867-ben. A Deep Impact, majd a Stardust-NExT űrszonda is megfigyelte. A mért pályaelemek szerint megközelítőleg 5,6 év alatt kerüli meg a Napot. A megrajzolt pálya szemléltetés, nem pontos aktuális helyzet.",
+      "textSha256": "9c009df4e1433b8227f57ba04af22c735ab581bfc05ecb28bd66ae0c02ee614b",
+      "bytes": 78907,
+      "sha256": "739acf735cb5cab39707fed21b4f3ddff1849c4ceb6d61c21a044803903d46cf",
+      "durationSeconds": 19.670204,
+      "previousAudioSHA256": "b15d7826e055931fa74ca838432b7c1a740b973db130941f2c482b1839ac2764",
+      "previousTextSHA256": "9c009df4e1433b8227f57ba04af22c735ab581bfc05ecb28bd66ae0c02ee614b",
+      "renderedText": "9 pé, [[ tˈɛmpɛl ]] 1 üstökös. [[ vˈilhɛlm tˈɛmpɛl ]] német csillagász fedezte fel 1867-ben. A [[ dˈiːp ˈimpɛkt ]], majd a [[ stˈɑːrdɑst ]]-[[ nˈɛkst ]] űrszonda is megfigyelte. A mért pályaelemek szerint megközelítőleg 5,6 év alatt kerüli meg a Napot. A megrajzolt pálya szemléltetés, nem pontos aktuális helyzet.",
+      "pronunciationSpans": [
+        {
+          "start": 0,
+          "end": 3,
+          "display": "9P/",
+          "spoken": "9 pé, ",
+          "policy": "read catalogue type P in Hungarian"
+        },
+        {
+          "start": 3,
+          "end": 9,
+          "display": "Tempel",
+          "spoken": "[[ tˈɛmpɛl ]]",
+          "policy": "German surname, Hungarian-model schwa approximation"
+        },
+        {
+          "start": 21,
+          "end": 35,
+          "display": "Wilhelm Tempel",
+          "spoken": "[[ vˈilhɛlm tˈɛmpɛl ]]",
+          "policy": "German /ˈvɪlhɛlm ˈtɛmpəl/ approximation"
+        },
+        {
+          "start": 77,
+          "end": 88,
+          "display": "Deep Impact",
+          "spoken": "[[ dˈiːp ˈimpɛkt ]]",
+          "policy": "prior exact span"
+        },
+        {
+          "start": 97,
+          "end": 105,
+          "display": "Stardust",
+          "spoken": "[[ stˈɑːrdɑst ]]",
+          "policy": "prior exact span"
+        },
+        {
+          "start": 106,
+          "end": 110,
+          "display": "NExT",
+          "spoken": "[[ nˈɛkst ]]",
+          "policy": "English mission acronym"
+        }
+      ],
+      "source": "https://catalogue.museogalileo.it/biography/ErnstWilhelmLeberechtTempel.html",
+      "sourcePolicy": "Exact active packed text; preserve existing phonetic spans, repair verified name forms.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "mission:newhorizons-pluto",
+      "filename": "733e9af15e9d699a.mp3",
+      "text": "New Horizons: Plútó és Charon közelről. A szonda nagy felbontású képeket készített a törpebolygó felszínéről, köztük a híres szív alakú vidékről.",
+      "textSha256": "f861ced2e145f028bc6f0003dca99fe3afbcd64bd77b27d92304f05e3b582f51",
+      "bytes": 39096,
+      "sha256": "38667f259af1e37a5005702bdaad6323b76339bcc87081f84214357459c3711e",
+      "durationSeconds": 9.717551,
+      "previousAudioSHA256": "e869c66ceab7531833f9d972dc790292e84c2c26b5d50de2d5ae3bbbfd8607c9",
+      "previousTextSHA256": "f861ced2e145f028bc6f0003dca99fe3afbcd64bd77b27d92304f05e3b582f51",
+      "renderedText": "[[ nˈuː hɛrrˈɑjzɛnz ]]: Plútó és Kárón közelről. A szonda nagy felbontású képeket készített a törpebolygó felszínéről, köztük a híres szív alakú vidékről.",
+      "pronunciationSpans": [
+        {
+          "start": 0,
+          "end": 12,
+          "display": "New Horizons",
+          "spoken": "[[ nˈuː hɛrrˈɑjzɛnz ]]",
+          "policy": "prior exact span"
+        },
+        {
+          "start": 23,
+          "end": 29,
+          "display": "Charon",
+          "spoken": "Kárón",
+          "policy": "Hungarian planetary nomenclature, ELTE p.302"
+        }
+      ],
+      "source": "https://planetologia.elte.hu/nevanyag.pdf#page=23",
+      "sourcePolicy": "Exact active packed text; preserve existing phonetic spans, repair verified name forms.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "mission:voyager1-jupiter",
+      "filename": "aaa8842dfb1cfe18.mp3",
+      "text": "Voyager–1 a Jupiternél. A szonda különleges felvételeket küldött az óriásbolygóról és holdjairól; az Io aktív vulkánjainak felfedezése is ehhez a küldetéshez kötődik.",
+      "textSha256": "e40757a263fe4e7cc656a4a36d62a289e101633ed71ab0c80c8d8edbfc462c5c",
+      "bytes": 46410,
+      "sha256": "27c78c29b9be6a642773b60bccf30b70a69fcd0e8127847051e52af67130ed47",
+      "durationSeconds": 11.546122,
+      "previousAudioSHA256": "42ad9c20aed42688840a513a2a84e9efb577101f7415bc194c941281ed4e73fd",
+      "previousTextSHA256": "e40757a263fe4e7cc656a4a36d62a289e101633ed71ab0c80c8d8edbfc462c5c",
+      "renderedText": "[[ vˈojidʒɛr ]]–1 a Jupiternél. A szonda különleges felvételeket küldött az óriásbolygóról és holdjairól; az Ió aktív vulkánjainak felfedezése is ehhez a küldetéshez kötődik.",
+      "pronunciationSpans": [
+        {
+          "start": 0,
+          "end": 7,
+          "display": "Voyager",
+          "spoken": "[[ vˈojidʒɛr ]]",
+          "policy": "prior exact span"
+        },
+        {
+          "start": 101,
+          "end": 103,
+          "display": "Io",
+          "spoken": "Ió",
+          "policy": "Hungarian planetary nomenclature, ELTE p.302"
+        }
+      ],
+      "source": "https://planetologia.elte.hu/nevanyag.pdf#page=23",
+      "sourcePolicy": "Exact active packed text; preserve existing phonetic spans, repair verified name forms.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "history:voyager1-jupiter",
+      "filename": "6ef67c919980de71.mp3",
+      "text": "Voyager–1 a Jupiternél. A Voyager–1 űrszonda megközelítette a gázóriást és holdjait. Eredeti képei segítettek megismerni a Jupiter hatalmas viharait és az Io különleges vulkáni világát.",
+      "textSha256": "948d3f384f951d231bc007126acffcdb5bd6e1673bad217deff9aea1729d79a4",
+      "bytes": 52889,
+      "sha256": "b33c5c7e65f48722651be9507f3080628a5a386574680b2de21a2e0f7cc0cad8",
+      "durationSeconds": 13.165714,
+      "previousAudioSHA256": "2ac70a8004f9e58c53eac2d4d1d8396b70cf3e490fc53b4a23896bb18a202fd9",
+      "previousTextSHA256": "948d3f384f951d231bc007126acffcdb5bd6e1673bad217deff9aea1729d79a4",
+      "renderedText": "[[ vˈojidʒɛr ]]–1 a Jupiternél. A [[ vˈojidʒɛr ]]–1 űrszonda megközelítette a gázóriást és holdjait. Eredeti képei segítettek megismerni a Jupiter hatalmas viharait és az Ió különleges vulkáni világát.",
+      "pronunciationSpans": [
+        {
+          "start": 0,
+          "end": 7,
+          "display": "Voyager",
+          "spoken": "[[ vˈojidʒɛr ]]",
+          "policy": "prior exact span"
+        },
+        {
+          "start": 26,
+          "end": 33,
+          "display": "Voyager",
+          "spoken": "[[ vˈojidʒɛr ]]",
+          "policy": "prior exact span"
+        },
+        {
+          "start": 155,
+          "end": 157,
+          "display": "Io",
+          "spoken": "Ió",
+          "policy": "Hungarian planetary nomenclature, ELTE p.302"
+        }
+      ],
+      "source": "https://planetologia.elte.hu/nevanyag.pdf#page=23",
+      "sourcePolicy": "Exact active packed text; preserve existing phonetic spans, repair verified name forms.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "history-v28:audio-saturn-enceladus",
+      "filename": "b86e037085a175b9.mp3",
+      "text": "Szaturnusz és Enceladus kölcsönhatása. A Cassini a bolygó és a jéghold környezetében áramló töltött részecskék plazmahullámait mérte. A kutatók hallható tartományba alakították. A hangtár forrás szerinti időmegjelölése: 2017. szeptember 2.. A hanganyag nem élő adás.",
+      "textSha256": "b4e3d2e0091523de13488f7cad9ed940214912b40804cc2a1a26c0632b7b1cf6",
+      "bytes": 78698,
+      "sha256": "f5705eb29207613c1cdac76aef2d117ba1a250469dd3d6700f001508cd5a9a69",
+      "durationSeconds": 19.617959,
+      "previousAudioSHA256": "9a208cfe241429408dcff48d10c42f6cd4df820c745a160c00bcd390a66e07ec",
+      "previousTextSHA256": "b4e3d2e0091523de13488f7cad9ed940214912b40804cc2a1a26c0632b7b1cf6",
+      "renderedText": "Szaturnusz és Enceládusz kölcsönhatása. A [[ kɑssˈini ]] a bolygó és a jéghold környezetében áramló töltött részecskék plazmahullámait mérte. A kutatók hallható tartományba alakították. A hangtár forrás szerinti időmegjelölése: 2017. szeptember 2.. A hanganyag nem élő adás.",
+      "pronunciationSpans": [
+        {
+          "start": 14,
+          "end": 23,
+          "display": "Enceladus",
+          "spoken": "Enceládusz",
+          "policy": "Hungarian planetary nomenclature, ELTE p.302"
+        },
+        {
+          "start": 41,
+          "end": 48,
+          "display": "Cassini",
+          "spoken": "[[ kɑssˈini ]]",
+          "policy": "prior exact span"
+        }
+      ],
+      "source": "https://planetologia.elte.hu/nevanyag.pdf#page=23",
+      "sourcePolicy": "Exact V53 text; Enceládusz in Hungarian scientific usage.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "v37:enceladus-samarkand-cassini",
+      "filename": "151354d64b6d0881.mp3",
+      "text": "Az Enceladus jeges világ. A Cassini megfigyeléseiből számított terepmodellt látsz, a Samarkand Sulci kiválasztott régiójában. A 200 méteres rács nem jelent ilyen finom, minden ponton közvetlen mérést. Ez nem élő felvétel.",
+      "textSha256": "4de47bddce403dada67834db74bf00c2eb6a76f5eafe0fa5361099d85a7ada94",
+      "bytes": 60830,
+      "sha256": "62e01202a53d3fe5daf335b1274174e01bc20531781acbacb26984d327161c2d",
+      "durationSeconds": 15.15102,
+      "previousAudioSHA256": "73fb32be94fcf8400993ddc5435e62cd6732d5a2aa1faa143ce5e3c6d646b81a",
+      "previousTextSHA256": "4de47bddce403dada67834db74bf00c2eb6a76f5eafe0fa5361099d85a7ada94",
+      "renderedText": "Az Enceládusz jeges világ. A [[ kɑssˈini ]] megfigyeléseiből számított terepmodellt látsz, a Samarkand Sulci kiválasztott régiójában. A 200 méteres rács nem jelent ilyen finom, minden ponton közvetlen mérést. Ez nem élő felvétel.",
+      "pronunciationSpans": [
+        {
+          "start": 3,
+          "end": 12,
+          "display": "Enceladus",
+          "spoken": "Enceládusz",
+          "policy": "Hungarian planetary nomenclature, ELTE p.302"
+        },
+        {
+          "start": 28,
+          "end": 35,
+          "display": "Cassini",
+          "spoken": "[[ kɑssˈini ]]",
+          "policy": "prior exact span"
+        }
+      ],
+      "source": "https://planetologia.elte.hu/nevanyag.pdf#page=23",
+      "sourcePolicy": "Exact V53 text; Enceládusz in Hungarian scientific usage.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "history-v28:audio-ganymede-flyby",
+      "filename": "c0154eb2efd23b71.mp3",
+      "text": "Ganymedes mágneses környezete. A Juno 10–50 kHz-es rádiójeleket mért Ganymedes mellett. A középtájon hallható váltás különböző mágneses tartományokat jelöl. A hangtár forrás szerinti időmegjelölése: 2021. június 7.. A hanganyag nem élő adás.",
+      "textSha256": "79ec8e732d2665d4271562c7305006a5a93f0ef2740553842066386e9ad6a51c",
+      "bytes": 75772,
+      "sha256": "d47f4cb43d42b3fc6cb77b9dce3ee892b655d5d624b28f64ea28b76c7c0ad669",
+      "durationSeconds": 18.886531,
+      "previousAudioSHA256": "eba45094b9108a041fdbbe14e6a9f69be259d7eeb3476e1d76f7e9f7899050c0",
+      "previousTextSHA256": "79ec8e732d2665d4271562c7305006a5a93f0ef2740553842066386e9ad6a51c",
+      "renderedText": "Ganümédesz mágneses környezete. A [[ dʒˈuːnoː ]] 10–50 kHz-es rádiójeleket mért Ganümédesz mellett. A középtájon hallható váltás különböző mágneses tartományokat jelöl. A hangtár forrás szerinti időmegjelölése: 2021. június 7.. A hanganyag nem élő adás.",
+      "pronunciationSpans": [
+        {
+          "start": 0,
+          "end": 9,
+          "display": "Ganymedes",
+          "spoken": "Ganümédesz",
+          "policy": "Hungarian planetary nomenclature, ELTE p.302"
+        },
+        {
+          "start": 33,
+          "end": 37,
+          "display": "Juno",
+          "spoken": "[[ dʒˈuːnoː ]]",
+          "policy": "US spacecraft name"
+        },
+        {
+          "start": 69,
+          "end": 78,
+          "display": "Ganymedes",
+          "spoken": "Ganümédesz",
+          "policy": "Hungarian planetary nomenclature, ELTE p.302"
+        }
+      ],
+      "source": "https://planetologia.elte.hu/nevanyag.pdf#page=23",
+      "sourcePolicy": "Exact archive explanation; Hungarian Ganümédesz; preserve historical date and archive status.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "course:also:holdak:intro",
+      "filename": "db704682ce63e91a.mp3",
+      "text": "Mi a különbség bolygó és hold között? Hasonlítsd össze a Hold, Charon és a Föld adatlapját!",
+      "textSha256": "556f049ac5e4b9ba848c44e9359ced2fa2e5fa3411e057897cfd721af2b06845",
+      "bytes": 24781,
+      "sha256": "485ec2c7ed370fd8543b7a53def3e94d95a9de7555bf0d125c9919c97ece7f34",
+      "durationSeconds": 6.138776,
+      "previousAudioSHA256": "634e4b5dc1a3bf135e3a41621a50d9eef16183092296691685349b799a5f806f",
+      "previousTextSHA256": "556f049ac5e4b9ba848c44e9359ced2fa2e5fa3411e057897cfd721af2b06845",
+      "renderedText": "Mi a különbség bolygó és hold között? Hasonlítsd össze a Hold, Kárón és a Föld adatlapját!",
+      "pronunciationSpans": [
+        {
+          "start": 63,
+          "end": 69,
+          "display": "Charon",
+          "spoken": "Kárón",
+          "policy": "Hungarian planetary nomenclature, ELTE p.302"
+        }
+      ],
+      "source": "https://planetologia.elte.hu/nevanyag.pdf#page=23",
+      "sourcePolicy": "Exact course text; Kárón in Hungarian scientific usage.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "course:also:holdak:explain",
+      "filename": "9d85985a37959814.mp3",
+      "text": "A hold egy égitest körül kering; a Naprendszer bolygói közvetlenül a Nap körül. A Plútó törpebolygó, a Charon a kísérője.",
+      "textSha256": "abbb543ed9808acc31ebbd7597abf973557c76bee203417c212b5e417ac36cad",
+      "bytes": 34185,
+      "sha256": "0adf401c6ae052943548dc5e5b0b21bc11bbad96b3156d6ed22b36a96a03c62c",
+      "durationSeconds": 8.489796,
+      "previousAudioSHA256": "695285137fe1db3eae75a8afe5bf9306852a0962d61e16b8794b7f80338302a2",
+      "previousTextSHA256": "abbb543ed9808acc31ebbd7597abf973557c76bee203417c212b5e417ac36cad",
+      "renderedText": "A hold egy égitest körül kering; a Naprendszer bolygói közvetlenül a Nap körül. A Plútó törpebolygó, a Kárón a kísérője.",
+      "pronunciationSpans": [
+        {
+          "start": 103,
+          "end": 109,
+          "display": "Charon",
+          "spoken": "Kárón",
+          "policy": "Hungarian planetary nomenclature, ELTE p.302"
+        }
+      ],
+      "source": "https://planetologia.elte.hu/nevanyag.pdf#page=23",
+      "sourcePolicy": "Exact course text; Kárón in Hungarian scientific usage.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "comet:borrelly",
+      "filename": "e3d88d24afc8dedc.mp3",
+      "text": "19P/Borrelly. 19P/Borrelly: a Deep Space 1 valódi, legnagyobb felbontású képe a magról (kb. 45 m/pixel), 2001. szeptember 22. Alphonse Louis Nicolas Borrelly fedezte fel 1904. december 28-án, Marseille-ben.",
+      "textSha256": "2b67b8df64a11c1f0c416c70fff81fec0e35bf8cc433a8e321e5d10bf191d349",
+      "bytes": 68980,
+      "sha256": "9631e6d3d62f1962424aca6130926ad464bde0991809cc782d9e4678096c41fd",
+      "durationSeconds": 17.188571,
+      "previousAudioSHA256": "d9d47b6683f7bf5cc939e1eeea37fdc88cb8d1ab6a94bf0faf5d5b7c50153470",
+      "previousTextSHA256": "9521dabe8ea051142c3339438f2b7d92db805c72975c497d5dde8373ef48559e",
+      "renderedText": "19 pé, [[ borɛlˈi ]]. 19 pé, [[ borɛlˈi ]]: a [[ dˈiːp spˈeːjs ]] 1 valódi, legnagyobb felbontású képe a magról (kb. 45 m/pixel), 2001. szeptember 22. [[ ɑlfons lui nikolˈɑ borɛlˈi ]] fedezte fel 1904. december 28-án, [[ mɑrsˈɛj ]]-ben.",
+      "pronunciationSpans": [
+        {
+          "start": 0,
+          "end": 4,
+          "display": "19P/",
+          "spoken": "19 pé, ",
+          "policy": "read catalogue type P in Hungarian"
+        },
+        {
+          "start": 4,
+          "end": 12,
+          "display": "Borrelly",
+          "spoken": "[[ borɛlˈi ]]",
+          "policy": "French-context approximation, not direct historical testimony"
+        },
+        {
+          "start": 14,
+          "end": 18,
+          "display": "19P/",
+          "spoken": "19 pé, ",
+          "policy": "read catalogue type P in Hungarian"
+        },
+        {
+          "start": 18,
+          "end": 26,
+          "display": "Borrelly",
+          "spoken": "[[ borɛlˈi ]]",
+          "policy": "French-context approximation, not direct historical testimony"
+        },
+        {
+          "start": 30,
+          "end": 40,
+          "display": "Deep Space",
+          "spoken": "[[ dˈiːp spˈeːjs ]]",
+          "policy": "existing English span"
+        },
+        {
+          "start": 126,
+          "end": 157,
+          "display": "Alphonse Louis Nicolas Borrelly",
+          "spoken": "[[ ɑlfons lui nikolˈɑ borɛlˈi ]]",
+          "policy": "French-context linguistic approximation, family-name native review pending"
+        },
+        {
+          "start": 192,
+          "end": 201,
+          "display": "Marseille",
+          "spoken": "[[ mɑrsˈɛj ]]",
+          "policy": "French place name approximation"
+        }
+      ],
+      "source": "https://science.nasa.gov/solar-system/comets/19p-borrelly/",
+      "sourcePolicy": "Current visible photo/discovery story; French surname approximation; previous audio archived.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "pluto:charon",
+      "filename": "c1ed92bb887f77e2.mp3",
+      "text": "Charon. A Plútó legnagyobb holdja. A két égitest közös tömegközéppont körül kering. Átmérője körülbelül 1212 kilométer. James Christy 1978-ban fedezte fel. Egy kör a Plútó körül körülbelül 6,387 földi nap.",
+      "textSha256": "21145267b46b8124b0b893dd5feb0b3b98c3e34c55e888f86de3877f08ac4040",
+      "bytes": 76608,
+      "sha256": "043a295c7277ecd2ed670168779186b43a0fbedf498c247f4172f7fd13794bc6",
+      "durationSeconds": 19.09551,
+      "previousAudioSHA256": "f105c7ba8ca457173cb2ef7d4cd1693b4f03df1d64348dff593ac97b1cf1b68f",
+      "previousTextSHA256": "e7f994b205ecb46786ed31275339c2fe7b9213235b360f480017cd0a4ebce601",
+      "renderedText": "Kárón. A Plútó legnagyobb holdja. A két égitest közös tömegközéppont körül kering. Átmérője körülbelül 1212 kilométer. James Christy 1978-ban fedezte fel. Egy kör a Plútó körül körülbelül 6,387 földi nap.",
+      "pronunciationSpans": [
+        {
+          "start": 0,
+          "end": 6,
+          "display": "Charon",
+          "spoken": "Kárón",
+          "policy": "Hungarian planetary nomenclature, ELTE p.302"
+        }
+      ],
+      "source": "https://science.nasa.gov/dwarf-planets/pluto/moons/charon/",
+      "sourcePolicy": "Current source-backed Pluto object dossier, Kárón Hungarian pronunciation; original audio preserved.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "pronounce:io",
+      "filename": "bbe3ad94c3a279e6.mp3",
+      "text": "A név kiejtése: Io.",
+      "textSha256": "888167f3c18f40d7c6a45e9aba213545f5ff0e0a49e0ef9d5a6cb17220e36bf1",
+      "bytes": 8899,
+      "sha256": "89e0fe02bf90d9d05d1db6bfbd75e5533d1cac914f87a669917d992d0f7d82b7",
+      "durationSeconds": 2.168163,
+      "previousAudioSHA256": null,
+      "previousTextSHA256": null,
+      "renderedText": "A név kiejtése: Ió.",
+      "pronunciationSpans": [
+        {
+          "start": 16,
+          "end": 18,
+          "display": "Io",
+          "spoken": "Ió",
+          "policy": "Hungarian planetary nomenclature, ELTE p.302"
+        }
+      ],
+      "source": "https://planetologia.elte.hu/nevanyag.pdf#page=23",
+      "sourcePolicy": "Isolated name sample; Anna B approximate, native listening pending.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING",
+      "display": "Io",
+      "language": "hu"
+    },
+    {
+      "key": "pronounce:europa",
+      "filename": "7f4638464aa33db0.mp3",
+      "text": "A név kiejtése: Europa.",
+      "textSha256": "68f4f585a164b92820f02ecd6ce351c4ccc9453e6ca19ead7e82859e5712727b",
+      "bytes": 10048,
+      "sha256": "76d620836c39a6ed28176ee10262722d6c72b2b746ed861e27501b45d4ab4667",
+      "durationSeconds": 2.45551,
+      "previousAudioSHA256": null,
+      "previousTextSHA256": null,
+      "renderedText": "A név kiejtése: Európa.",
+      "pronunciationSpans": [
+        {
+          "start": 16,
+          "end": 22,
+          "display": "Europa",
+          "spoken": "Európa",
+          "policy": "Hungarian planetary nomenclature, ELTE p.302"
+        }
+      ],
+      "source": "https://planetologia.elte.hu/nevanyag.pdf#page=23",
+      "sourcePolicy": "Isolated name sample; Anna B approximate, native listening pending.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING",
+      "display": "Europa",
+      "language": "hu"
+    },
+    {
+      "key": "pronounce:ganymede",
+      "filename": "4cbf746d4597917f.mp3",
+      "text": "A név kiejtése: Ganymede.",
+      "textSha256": "452824bae45e6a0a097c07f88b4710b9aa500d8fef8b716982e23b795f5f944f",
+      "bytes": 10048,
+      "sha256": "3b9c6ea136f817250627c196823ea148a70189cd083150903e781409c4fd8d4d",
+      "durationSeconds": 2.45551,
+      "previousAudioSHA256": null,
+      "previousTextSHA256": null,
+      "renderedText": "A név kiejtése: Ganümédesz.",
+      "pronunciationSpans": [
+        {
+          "start": 16,
+          "end": 24,
+          "display": "Ganymede",
+          "spoken": "Ganümédesz",
+          "policy": "Hungarian planetary nomenclature, ELTE p.302"
+        }
+      ],
+      "source": "https://planetologia.elte.hu/nevanyag.pdf#page=23",
+      "sourcePolicy": "Isolated name sample; Anna B approximate, native listening pending.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING",
+      "display": "Ganymede",
+      "language": "hu"
+    },
+    {
+      "key": "pronounce:callisto",
+      "filename": "a75235e67e737ea8.mp3",
+      "text": "A név kiejtése: Callisto.",
+      "textSha256": "e40f2a66c0c15bc7c32231bc640716987fac5fd38500419e0a80cefe17b15c24",
+      "bytes": 10466,
+      "sha256": "36a523300e9f2ba1dfd417f95dfa8661a5bfc0c99e1727ef7118c88204b9e90d",
+      "durationSeconds": 2.56,
+      "previousAudioSHA256": null,
+      "previousTextSHA256": null,
+      "renderedText": "A név kiejtése: Kallisztó.",
+      "pronunciationSpans": [
+        {
+          "start": 16,
+          "end": 24,
+          "display": "Callisto",
+          "spoken": "Kallisztó",
+          "policy": "Hungarian planetary nomenclature, ELTE p.302"
+        }
+      ],
+      "source": "https://planetologia.elte.hu/nevanyag.pdf#page=23",
+      "sourcePolicy": "Isolated name sample; Anna B approximate, native listening pending.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING",
+      "display": "Callisto",
+      "language": "hu"
+    },
+    {
+      "key": "pronounce:enceladus",
+      "filename": "fc1b560adc934d38.mp3",
+      "text": "A név kiejtése: Enceladus.",
+      "textSha256": "50fe1580c0d99323de881f0cc5d324025faacf78b39fc362abd8d0d1cc1af2de",
+      "bytes": 10884,
+      "sha256": "81e42967b295f75f4e86b0c3198efb0e3e2e09d68b9e583fbada43fa81f30a6b",
+      "durationSeconds": 2.66449,
+      "previousAudioSHA256": null,
+      "previousTextSHA256": null,
+      "renderedText": "A név kiejtése: Enceládusz.",
+      "pronunciationSpans": [
+        {
+          "start": 16,
+          "end": 25,
+          "display": "Enceladus",
+          "spoken": "Enceládusz",
+          "policy": "Hungarian planetary nomenclature, ELTE p.302"
+        }
+      ],
+      "source": "https://planetologia.elte.hu/nevanyag.pdf#page=23",
+      "sourcePolicy": "Isolated name sample; Anna B approximate, native listening pending.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING",
+      "display": "Enceladus",
+      "language": "hu"
+    },
+    {
+      "key": "pronounce:charon",
+      "filename": "bc31eea39fb50d8a.mp3",
+      "text": "A név kiejtése: Charon.",
+      "textSha256": "1d92e5c8bb235065e938b61f297585d99f0986940bf0089b1fcafab270d83f67",
+      "bytes": 9839,
+      "sha256": "1a94d67dd02ae682241720f162b2c35e04fed58c6bb50d0380ef089f709b750e",
+      "durationSeconds": 2.403265,
+      "previousAudioSHA256": null,
+      "previousTextSHA256": null,
+      "renderedText": "A név kiejtése: Kárón.",
+      "pronunciationSpans": [
+        {
+          "start": 16,
+          "end": 22,
+          "display": "Charon",
+          "spoken": "Kárón",
+          "policy": "Hungarian planetary nomenclature, ELTE p.302"
+        }
+      ],
+      "source": "https://planetologia.elte.hu/nevanyag.pdf#page=23",
+      "sourcePolicy": "Isolated name sample; Anna B approximate, native listening pending.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING",
+      "display": "Charon",
+      "language": "hu"
+    },
+    {
+      "key": "pronounce:iapetus",
+      "filename": "c8530ca3ff14167e.mp3",
+      "text": "A név kiejtése: Iapetus.",
+      "textSha256": "a91cd6fdfbf795623a95cd24bc5341195e6f0314c6a8e3408dc6f7b0b908316c",
+      "bytes": 10257,
+      "sha256": "deb78bf28b051dfca5463610ba28826a30789f5f4dd249c3692900537df32f03",
+      "durationSeconds": 2.507755,
+      "previousAudioSHA256": null,
+      "previousTextSHA256": null,
+      "renderedText": "A név kiejtése: Japetusz.",
+      "pronunciationSpans": [
+        {
+          "start": 16,
+          "end": 23,
+          "display": "Iapetus",
+          "spoken": "Japetusz",
+          "policy": "Hungarian planetary nomenclature, ELTE p.302"
+        }
+      ],
+      "source": "https://planetologia.elte.hu/nevanyag.pdf#page=23",
+      "sourcePolicy": "Isolated name sample; Anna B approximate, native listening pending.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING",
+      "display": "Iapetus",
+      "language": "hu"
+    },
+    {
+      "key": "pronounce:william-herschel",
+      "filename": "372ee315fed3a6c9.mp3",
+      "text": "A név kiejtése: William Herschel.",
+      "textSha256": "09929f42d339dd2719ea128b7f2b6706a8deb64711c3110b3ab2a6690c61a602",
+      "bytes": 11093,
+      "sha256": "75aea3e13e4948f2b412de15e79e7a81efcbdb601dc335993484415055f1f564",
+      "durationSeconds": 2.716735,
+      "previousAudioSHA256": null,
+      "previousTextSHA256": null,
+      "renderedText": "A név kiejtése: [[ vˈiljɛm hˈɛːʃɛl ]].",
+      "pronunciationSpans": [
+        {
+          "start": 16,
+          "end": 32,
+          "display": "William Herschel",
+          "spoken": "[[ vˈiljɛm hˈɛːʃɛl ]]",
+          "policy": "UK /ˈwɪliəm ˈhɜːʃəl/"
+        }
+      ],
+      "source": "https://dictionary.cambridge.org/pronunciation/english/herschel",
+      "sourcePolicy": "Isolated name sample; Anna B approximate, native listening pending.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING",
+      "display": "William Herschel",
+      "language": "en-gb"
+    },
+    {
+      "key": "pronounce:wilhelm-tempel",
+      "filename": "4a8c22fe01bd2019.mp3",
+      "text": "A név kiejtése: Wilhelm Tempel.",
+      "textSha256": "d959d290cabdb68f432898b9b6acaa57f46066b0612d22f9622329e9e7ec8a5c",
+      "bytes": 10884,
+      "sha256": "e3791b04b557702e3033da46ba8a654fa5cb6a1a9545302f3a86fce05a1a6146",
+      "durationSeconds": 2.66449,
+      "previousAudioSHA256": null,
+      "previousTextSHA256": null,
+      "renderedText": "A név kiejtése: [[ vˈilhɛlm tˈɛmpɛl ]].",
+      "pronunciationSpans": [
+        {
+          "start": 16,
+          "end": 30,
+          "display": "Wilhelm Tempel",
+          "spoken": "[[ vˈilhɛlm tˈɛmpɛl ]]",
+          "policy": "German /ˈvɪlhɛlm ˈtɛmpəl/ approximation"
+        }
+      ],
+      "source": "https://catalogue.museogalileo.it/biography/ErnstWilhelmLeberechtTempel.html",
+      "sourcePolicy": "Isolated name sample; Anna B approximate, native listening pending.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING",
+      "display": "Wilhelm Tempel",
+      "language": "de"
+    },
+    {
+      "key": "pronounce:alphonse-borrelly",
+      "filename": "503045710ad82e2a.mp3",
+      "text": "A név kiejtése: Alphonse Borrelly.",
+      "textSha256": "971eba2ca8af813195e1edd4ba6c5827ecb2d61172b0d27494425f6b896c180a",
+      "bytes": 10362,
+      "sha256": "d57eb0aea0b9164b87b08639f6de825f1577b8530c48b1cd32629ba9b9a6757a",
+      "durationSeconds": 2.533878,
+      "previousAudioSHA256": null,
+      "previousTextSHA256": null,
+      "renderedText": "A név kiejtése: [[ ɑlfons borɛlˈi ]].",
+      "pronunciationSpans": [
+        {
+          "start": 16,
+          "end": 33,
+          "display": "Alphonse Borrelly",
+          "spoken": "[[ ɑlfons borɛlˈi ]]",
+          "policy": "French-context linguistic approximation, family-name native review pending"
+        }
+      ],
+      "source": "https://science.nasa.gov/solar-system/comets/19p-borrelly/",
+      "sourcePolicy": "Isolated name sample; Anna B approximate, native listening pending.",
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING",
+      "display": "Alphonse Borrelly",
+      "language": "fr"
+    },
+    {
+      "key": "body:skathi",
+      "filename": "d649dbf6979bfde7.mp3",
+      "text": "Skathi a Szaturnusz távoli, 2000-ben felfedezett Norse-holdja. Ymirrel együtt felmerült, hogy az Iapetus sötét felszínére kerülő anyag egyik forrása lehet; ez hipotézis.",
+      "textSha256": "d4ad87d6538ce50f3ff99d44bd537ce8f096f75a169b9d7e46528d7a5eec07f1",
+      "bytes": 43589,
+      "sha256": "22487acd3526969f8252fbf5a424ce559d69a669754222d0f3db0f188c336d83",
+      "durationSeconds": 10.840816,
+      "previousAudioSHA256": "edfa6d14db8a210432fd1818c3da6816e2d88d161677ac996cf7d9edaf4491de",
+      "previousTextSHA256": "d4ad87d6538ce50f3ff99d44bd537ce8f096f75a169b9d7e46528d7a5eec07f1",
+      "renderedText": "szkáti a Szaturnusz távoli, 2000-ben felfedezett Norse-holdja. Ymirrel együtt felmerült, hogy az Japetusz sötét felszínére kerülő anyag egyik forrása lehet; ez hipotézis.",
+      "source": "https://planetologia.elte.hu/nevanyag.pdf#page=23",
+      "sourcePolicy": "Exact current moon-core text; only the one documented Hungarian moon-name form changes in the previous spoken text, all other approximations retained.",
+      "pronunciationSpans": [
+        {
+          "display": "Iapetus",
+          "spoken": "Japetusz",
+          "policy": "ELTE printed p.302"
+        }
+      ],
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "body:anthe",
+      "filename": "e34157d281c8e8aa.mp3",
+      "text": "Anthe Methone és Pallene közelében, Mimas és Enceladus között kering. Pályáján halvány, részleges porgyűrűívet figyeltek meg. A kutatók szerint a holdból apró becsapódásokkal kiszóródott anyag táplálhatja.",
+      "textSha256": "d6d12d1af4c3673720b5d525b39e8a997f9ecb693f567cc803a232696972d0aa",
+      "bytes": 53934,
+      "sha256": "bc6118b3945899694592fa915e243787eaa050d6a7a27c7dcd02c32a1f3a863a",
+      "durationSeconds": 13.426939,
+      "previousAudioSHA256": "1458811ca34add7933dae5aec3684e489b302fded1789229301b563d75fd879c",
+      "previousTextSHA256": "d6d12d1af4c3673720b5d525b39e8a997f9ecb693f567cc803a232696972d0aa",
+      "renderedText": "anté metóné és palléné közelében, mimász és enceládusz között kering. Pályáján halvány, részleges porgyűrűívet figyeltek meg. A kutatók szerint a holdból apró becsapódásokkal kiszóródott anyag táplálhatja.",
+      "source": "https://planetologia.elte.hu/nevanyag.pdf#page=23",
+      "sourcePolicy": "Exact current moon-core text; only the one documented Hungarian moon-name form changes in the previous spoken text, all other approximations retained.",
+      "pronunciationSpans": [
+        {
+          "display": "enkeládusz",
+          "spoken": "enceládusz",
+          "policy": "ELTE printed p.302"
+        }
+      ],
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "body:methone",
+      "filename": "533797296c06c709.mp3",
+      "text": "Methone a Mimas és az Enceladus közötti apró Szaturnusz-hold. A Cassini képein tojásra emlékeztető alakja látszik. A szomszédos, sokkal nagyobb Mimas gravitációja módosítja pályáját.",
+      "textSha256": "5b6c4254cdd0ded2dbf4db999c0d60524f7ce866e080a3c92a0145b95d59a4cc",
+      "bytes": 50695,
+      "sha256": "b7494f0fcd3dcb7bb1b2b0c16ca93aa5d6042ab8c55c308ed58b0b163b9e0026",
+      "durationSeconds": 12.617143,
+      "previousAudioSHA256": "16af6b5326b08c6aeae6b2723ceba1069f6a53d0ca615531666d6525ef575836",
+      "previousTextSHA256": "5b6c4254cdd0ded2dbf4db999c0d60524f7ce866e080a3c92a0145b95d59a4cc",
+      "renderedText": "metóné a mimász és az enceládusz közötti apró Szaturnusz-hold. A kasszíni képein tojásra emlékeztető alakja látszik. A szomszédos, sokkal nagyobb mimász gravitációja módosítja pályáját.",
+      "source": "https://planetologia.elte.hu/nevanyag.pdf#page=23",
+      "sourcePolicy": "Exact current moon-core text; only the one documented Hungarian moon-name form changes in the previous spoken text, all other approximations retained.",
+      "pronunciationSpans": [
+        {
+          "display": "enkeládusz",
+          "spoken": "enceládusz",
+          "policy": "ELTE printed p.302"
+        }
+      ],
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "body:pallene",
+      "filename": "17c3635d62648005.mp3",
+      "text": "Pallene apró hold, amely Mimas és Enceladus között jár a Szaturnusz körül. 2004-ben Cassini-felvételeken azonosították; egy 1981-es Voyager-2 képen is feltűnhetett. Pályáján halvány porgyűrű található.",
+      "textSha256": "6bc64f584cc04f78b3d10a6f36980263963100c3e13e2e8ff257d9c8aeccc97b",
+      "bytes": 62502,
+      "sha256": "2f994f442582c107812085c02b317b4b56a46a9ba0b2c0a6a6e677adb35e3a2c",
+      "durationSeconds": 15.56898,
+      "previousAudioSHA256": "208e571a1020747f21d362ec8f1f7eb0f6bb9d7bca0f677db2b43e02242d2b4c",
+      "previousTextSHA256": "6bc64f584cc04f78b3d10a6f36980263963100c3e13e2e8ff257d9c8aeccc97b",
+      "renderedText": "palléné apró hold, amely mimász és enceládusz között jár a Szaturnusz körül. 2004-ben kasszíni-felvételeken azonosították; egy 1981-es vojidzser-2 képen is feltűnhetett. Pályáján halvány porgyűrű található.",
+      "source": "https://planetologia.elte.hu/nevanyag.pdf#page=23",
+      "sourcePolicy": "Exact current moon-core text; only the one documented Hungarian moon-name form changes in the previous spoken text, all other approximations retained.",
+      "pronunciationSpans": [
+        {
+          "display": "enkeládusz",
+          "spoken": "enceládusz",
+          "policy": "ELTE printed p.302"
+        }
+      ],
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    }
+  ]
+}
