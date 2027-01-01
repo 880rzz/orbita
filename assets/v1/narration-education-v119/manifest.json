@@ -1,0 +1,333 @@
+{
+  "version": "V119",
+  "voice": "Anna – same existing offline model",
+  "voiceModelSHA256": "134086669d0c0565672a4d9db812d8a8578d8dfc8f675a3f730456cf535bd1f2",
+  "voiceConfigSHA256": "29471452aad97f5d6143c2fe346bf205cb0e42acdb7b6595413695d792efe5e5",
+  "license": "Existing Anna model license retained; see ORBITA narration/VOICE-CREDIT.txt",
+  "files": [
+    {
+      "key": "video:orion-return",
+      "filename": "778b8fb4f42a11e9.mp3",
+      "text": "Az Orion űrhajó kabinjának ablakából látod a visszatérést. Amikor a kapszula nagy sebességgel belép a légkörbe, az előtte összesűrűsödő levegő és a lökéshullám nagyon felmelegszik. A forró gáz ionizálódhat, ekkor fénylő plazma veszi körül az űrhajót, és a rádiókapcsolat átmenetileg megszakadhat. A hőpajzs védi a kabint. A légellenállás lassítja a kapszulát, az ejtőernyők pedig tovább fékezik, mielőtt az óceánba ér. A kamerafelvétel valódi, nem animáció.",
+      "textSha256": "85a6f742dd3f3a4142098df3a10aed04a12de6eb2508f70051e5ffce9fe773ae",
+      "bytes": 122479,
+      "sha256": "9ad9e68af7ab3ef7a79200c61f9b718066b30c8b3a9a413888972324a9b310d0",
+      "durationSeconds": 30.563265,
+      "renderedText": "Az Orájon űrhajó kabinjának ablakából látod a visszatérést. Amikor a kapszula nagy sebességgel belép a légkörbe, az előtte összesűrűsödő levegő és a lökéshullám nagyon felmelegszik. A forró gáz ionizálódhat, ekkor fénylő plazma veszi körül az űrhajót, és a rádiókapcsolat átmenetileg megszakadhat. A hőpajzs védi a kabint. A légellenállás lassítja a kapszulát, az ejtőernyők pedig tovább fékezik, mielőtt az óceánba ér. A kamerafelvétel valódi, nem animáció.",
+      "source": "https://images.nasa.gov/details/GP011149",
+      "pronunciationSpans": [
+        {
+          "display": "Orion",
+          "spoken": "Orájon",
+          "policy": "Hungarian Anna phonetic approximation, not independently native-certified"
+        }
+      ],
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "video:bennu-return",
+      "filename": "b2ad1ca5352bb404.mp3",
+      "text": "A Bennu kisbolygóról hozott kőzetminták egy külön visszatérő kapszulában érkeztek a Földre. A szonda nem szállt le: továbbhaladt a Nap körüli pályáján. A kapszula hőpajzsa és ejtőernyői védték az értékes mintát, amely 2023 szeptemberében az Utah sivatagában ért földet. Ezen a filmen űreszközről, repülőgépről és a földről készített, összevágott valódi felvételek láthatók.",
+      "textSha256": "7a876c00a9f1d2ced5fa4d539cebfbf71b885fa42eb84b8c1ffe013448325e7b",
+      "bytes": 101163,
+      "sha256": "ce7215078532206e5e12a8d6df1900bca795948fa6972012a57c1e591ff5cced",
+      "durationSeconds": 25.234286,
+      "renderedText": "A Bennu kisbolygóról hozott kőzetminták egy külön visszatérő kapszulában érkeztek a Földre. A szonda nem szállt le: továbbhaladt a Nap körüli pályáján. A kapszula hőpajzsa és ejtőernyői védték az értékes mintát, amely kétezerhuszonhárom szeptemberében az Jútá sivatagában ért földet. Ezen a filmen űreszközről, repülőgépről és a földről készített, összevágott valódi felvételek láthatók.",
+      "source": "https://science.nasa.gov/svs/significant-mission-milestones-in-osiris-rex-journey-to-bennu-and-back/",
+      "pronunciationSpans": [
+        {
+          "display": "Utah",
+          "spoken": "Jútá",
+          "policy": "Hungarian Anna phonetic approximation, not independently native-certified"
+        },
+        {
+          "display": "2023",
+          "spoken": "kétezerhuszonhárom",
+          "policy": "Hungarian Anna phonetic approximation, not independently native-certified"
+        }
+      ],
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "video:solar-flare",
+      "filename": "888a41ce917b2cb3.mp3",
+      "text": "A Nap nem egy nyugodt, izzó gömb. A naplégkör forró plazmája mágneses erővonalak mentén mozog. A felvételen a 2024. október 3-i X9 osztályú napkitörés látszik, az ultraibolya tartomány egyik hullámhosszán. A NASA a mérési képeket látható színnel jelöli, ezért a színek nem azt mutatják, amit szabad szemmel látnánk.",
+      "textSha256": "5e4dba599ec60a28b40d357bb5bb531c57c954baa1bd312fd132aa62ab3f084a",
+      "bytes": 87788,
+      "sha256": "ed2b73869aaf22023fb6ee3fd88d5a041e2c9a43a77e77a2abc92369bc501516",
+      "durationSeconds": 21.890612,
+      "renderedText": "A Nap nem egy nyugodt, izzó gömb. A naplégkör forró plazmája mágneses erővonalak mentén mozog. A felvételen a kétezerhuszonnégy október 3-i iksz kilences osztályú napkitörés látszik, az ultraibolya tartomány egyik hullámhosszán. A NASA a mérési képeket látható színnel jelöli, ezért a színek nem azt mutatják, amit szabad szemmel látnánk.",
+      "source": "https://science.nasa.gov/svs/sun-emits-x90-flare-on-october-3-2024/",
+      "pronunciationSpans": [
+        {
+          "display": "X9",
+          "spoken": "iksz kilences",
+          "policy": "Hungarian Anna phonetic approximation, not independently native-certified"
+        },
+        {
+          "display": "2024.",
+          "spoken": "kétezerhuszonnégy",
+          "policy": "Hungarian Anna phonetic approximation, not independently native-certified"
+        }
+      ],
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "video:moon-phases",
+      "filename": "f17d8db34803afbf.mp3",
+      "text": "A Holdnak nincs saját fénye, a Nap világítja meg. A Föld körül keringve más-más részét látjuk a megvilágított félgömbnek. Így lesz a vékony sarlóból telihold, majd ismét sarló. A holdfázisokat nem a Föld árnyéka okozza: az csak holdfogyatkozáskor vetül a Holdra. Ez egy gyorsított, szemléltető animáció, nem élő felvétel.",
+      "textSha256": "0533fc9d559be7b3e1fd4a208a2f18c4c5b0e8f0e21401c8f7334e0037c593d3",
+      "bytes": 84445,
+      "sha256": "72e4f0049e57ca6050cc0aeaddf23be0612f45e0d67cca3d71bb53ce50c59e9a",
+      "durationSeconds": 21.054694,
+      "renderedText": "A Holdnak nincs saját fénye, a Nap világítja meg. A Föld körül keringve más-más részét látjuk a megvilágított félgömbnek. Így lesz a vékony sarlóból telihold, majd ismét sarló. A holdfázisokat nem a Föld árnyéka okozza: az csak holdfogyatkozáskor vetül a Holdra. Ez egy gyorsított, szemléltető animáció, nem élő felvétel.",
+      "source": "https://science.nasa.gov/svs/moon-phases-loop/",
+      "pronunciationSpans": [],
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "video:mars-landing",
+      "filename": "4d482e91392b73df.mp3",
+      "text": "A Mars légköre jóval ritkább a földinél. A Perseverance a légkörben fékeződött, majd ejtőernyőt nyitott. A leszállóegység hajtóművekkel lassított, és a marsjárót köteleken engedte le a Jezero-kráter felszínére. A kamerák több irányból rögzítették a tényleges leszállást. Figyeld meg a kinyíló ejtőernyőt és a felszínhez közeledő járművet.",
+      "textSha256": "cd5ef3203c42dacc308699626b86296d16211f2c535324e75042de6f4c64654d",
+      "bytes": 87162,
+      "sha256": "c72a9c71c2f3ad7d7e4b32fd57e273d5c500d04c17f024e203336204c496f401",
+      "durationSeconds": 21.733878,
+      "renderedText": "A Mars légköre jóval ritkább a földinél. A Pőszivirensz a légkörben fékeződött, majd ejtőernyőt nyitott. A leszállóegység hajtóművekkel lassított, és a marsjárót köteleken engedte le a Jezero-kráter felszínére. A kamerák több irányból rögzítették a tényleges leszállást. Figyeld meg a kinyíló ejtőernyőt és a felszínhez közeledő járművet.",
+      "source": "https://science.nasa.gov/resource/perseverance-rovers-descent-and-touchdown-on-mars-onboard-camera-views/",
+      "pronunciationSpans": [
+        {
+          "display": "Perseverance",
+          "spoken": "Pőszivirensz",
+          "policy": "Hungarian Anna phonetic approximation, not independently native-certified"
+        },
+        {
+          "display": "Jezero",
+          "spoken": "Jezero",
+          "policy": "Hungarian Anna phonetic approximation, not independently native-certified"
+        }
+      ],
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "video:bennu-touch",
+      "filename": "6f069bfc30c0e9cf.mp3",
+      "text": "A Bennu felszínét az OSIRIS-REx űrszonda mintavevő egysége csak rövid időre érintette meg. A kamera valódi képeiből készült felgyorsított felvételen látható, ahogy a laza por és kövek felkavarodnak, miközben a szonda mintát gyűjt, majd eltávolodik. Ez nem hagyományos leszállás, hanem rövid érintés és mintavétel.",
+      "textSha256": "ff8ee7e11cfab98264176c1b0b82b35ea46d20d072da6c990b7e22ae34fabf60",
+      "bytes": 79847,
+      "sha256": "2174ce7c74e4dd9ac2feb0aef32535a5df5128adc5c4ef9af9ce092ccd6ae61e",
+      "durationSeconds": 19.905306,
+      "renderedText": "A Bennu felszínét az Oszájrisz-rex űrszonda mintavevő egysége csak rövid időre érintette meg. A kamera valódi képeiből készült felgyorsított felvételen látható, ahogy a laza por és kövek felkavarodnak, miközben a szonda mintát gyűjt, majd eltávolodik. Ez nem hagyományos leszállás, hanem rövid érintés és mintavétel.",
+      "source": "https://science.nasa.gov/svs/osiris-rex-tags-asteroid-bennu-videos/",
+      "pronunciationSpans": [
+        {
+          "display": "OSIRIS-REx",
+          "spoken": "Oszájrisz-rex",
+          "policy": "Hungarian Anna phonetic approximation, not independently native-certified"
+        }
+      ],
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "video:dart-aftermath",
+      "filename": "23ce46ba67131995.mp3",
+      "text": "A NASA DART bolygóvédelmi kísérletének űreszköze 2022 szeptemberében a Dimorphos nevű kisbolygóholdnak ütközött. A Hubble űrtávcső képeiből összeállított idősoron a becsapódás után kiszabadult por és törmelék alakulása követhető. A Nap fényének nyomása a finom port csóvaszerű alakzatba rendezte. A film a becsapódás következményeit mutatja távolról, nem a szonda összetörésének közeli felvételét.",
+      "textSha256": "df9a5121292e3e64d7f9a0ac66f983cb4ae97e4f32b658f61e654f623044b58e",
+      "bytes": 104089,
+      "sha256": "63d731ac57980d6ef66eedf5279cedfec2b3a916ee3d949dd6ae67348377d3cc",
+      "durationSeconds": 25.965714,
+      "renderedText": "A NASA Dárt bolygóvédelmi kísérletének űreszköze kétezerhuszonkettő szeptemberében a Dimorfosz nevű kisbolygóholdnak ütközött. A Haböl űrtávcső képeiből összeállított idősoron a becsapódás után kiszabadult por és törmelék alakulása követhető. A Nap fényének nyomása a finom port csóvaszerű alakzatba rendezte. A film a becsapódás következményeit mutatja távolról, nem a szonda összetörésének közeli felvételét.",
+      "source": "https://science.nasa.gov/asset/hubble/time-lapse-video-of-didymos-dimorphos-system/",
+      "pronunciationSpans": [
+        {
+          "display": "Hubble",
+          "spoken": "Haböl",
+          "policy": "Hungarian Anna phonetic approximation, not independently native-certified"
+        },
+        {
+          "display": "DART",
+          "spoken": "Dárt",
+          "policy": "Hungarian Anna phonetic approximation, not independently native-certified"
+        },
+        {
+          "display": "Dimorphos",
+          "spoken": "Dimorfosz",
+          "policy": "Hungarian Anna phonetic approximation, not independently native-certified"
+        },
+        {
+          "display": "2022",
+          "spoken": "kétezerhuszonkettő",
+          "policy": "Hungarian Anna phonetic approximation, not independently native-certified"
+        }
+      ],
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "creation:deeper:origin",
+      "filename": "644e1bf95c78fdc1.mp3",
+      "text": "A könyv és a kérdés. Dion Fortune brit ezoterikus író volt, aki a nyugati misztikus hagyományok iránt érdeklődött. A Kozmikus tan alapjául szolgáló feljegyzéseket 1923-ban és 1924-ben készítette. Úgy értelmezte őket, mint egy spirituális tanítás közvetítését. A mű első kiadása 1949-ben jelent meg, már a szerző halála után. A könyv arra keres választ, hogyan lehet a létezés eredetéről, a tudatról és az ember helyéről gondolkodni. Nem csillagászati kutatások beszámolója. Az Orbitában a szerző gondolatait saját magyar magyarázatainkkal, kérdéseinkkel és jelképes képeinkkel járjuk körül. Te is mérlegelheted a különféle elképzeléseket. Mitől más egy filozófiai elképzelés és egy megfigyelésekkel ellenőrizhető állítás?",
+      "textSha256": "8fdcf96bc1724489bd17555097215a79dd38cd15b6895fc4cdd9f0b655dec086",
+      "bytes": 206907,
+      "sha256": "3ef90043e51b747ae8ca27df036fd0c13177ec63fe359474c611ad4c7bbb901d",
+      "durationSeconds": 51.670204,
+      "renderedText": "A könyv és a kérdés. Díon Forcsön brit ezoterikus író volt, aki a nyugati misztikus hagyományok iránt érdeklődött. A Kozmikus tan alapjául szolgáló feljegyzéseket ezerkilencszázhuszonháromban és ezerkilencszázhuszonnégyben készítette. Úgy értelmezte őket, mint egy spirituális tanítás közvetítését. A mű első kiadása ezerkilencszáznegyvenkilencben jelent meg, már a szerző halála után. A könyv arra keres választ, hogyan lehet a létezés eredetéről, a tudatról és az ember helyéről gondolkodni. Nem csillagászati kutatások beszámolója. Az Orbitában a szerző gondolatait saját magyar magyarázatainkkal, kérdéseinkkel és jelképes képeinkkel járjuk körül. Te is mérlegelheted a különféle elképzeléseket. Mitől más egy filozófiai elképzelés és egy megfigyelésekkel ellenőrizhető állítás?",
+      "source": "https://redwheelweiser.com/book/the-cosmic-doctrine-9781578631605/",
+      "pronunciationSpans": [
+        {
+          "display": "Dion Fortune",
+          "spoken": "Díon Forcsön",
+          "policy": "Hungarian Anna phonetic approximation, not independently native-certified"
+        },
+        {
+          "display": "1923-ban",
+          "spoken": "ezerkilencszázhuszonháromban",
+          "policy": "Hungarian Anna phonetic approximation, not independently native-certified"
+        },
+        {
+          "display": "1924-ben",
+          "spoken": "ezerkilencszázhuszonnégyben",
+          "policy": "Hungarian Anna phonetic approximation, not independently native-certified"
+        },
+        {
+          "display": "1949-ben",
+          "spoken": "ezerkilencszáznegyvenkilencben",
+          "policy": "Hungarian Anna phonetic approximation, not independently native-certified"
+        }
+      ],
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "creation:deeper:patterns",
+      "filename": "cea787d5e5756cfc.mp3",
+      "text": "Rend a mozgásban. Képzelj el egy játszóteret, ahol mindenki egyszerre indul el. Egy idő múlva közös irányok és találkozási pontok alakulhatnak ki. Fortune másként, jelképes gyűrűk és fényutak segítségével érzékelteti a rendezettség kialakulását. A mozgás, a visszahatás és a kialakuló határ nála egymáshoz kapcsolódó alapgondolat. Az egyik jelkép megmutathatja, hogyan kezdődik egy változás, a másik, hogyan módosul, a harmadik pedig, hogyan kap meghatározott keretet. A tizenkét sugár és a hét sík a könyv saját fogalmi térképéhez tartozik. A tudományban a fizikai mozgást mérésekkel, matematikai modellekkel vizsgáljuk; ez a jelképrendszer nem azok helyettesítője. Mi történik, ha két ember egyszerre húz egy kötelet különböző irányba?",
+      "textSha256": "0b4dfd53dc90fb1f4b40b832e67e69af9bd2778a2ee0144d98b920c53d9a30eb",
+      "bytes": 189770,
+      "sha256": "9aacf34c1c7c207d7d3402383c8c47191518b3109c4563e249613e426982448b",
+      "durationSeconds": 47.386122,
+      "renderedText": "Rend a mozgásban. Képzelj el egy játszóteret, ahol mindenki egyszerre indul el. Egy idő múlva közös irányok és találkozási pontok alakulhatnak ki. Forcsön másként, jelképes gyűrűk és fényutak segítségével érzékelteti a rendezettség kialakulását. A mozgás, a visszahatás és a kialakuló határ nála egymáshoz kapcsolódó alapgondolat. Az egyik jelkép megmutathatja, hogyan kezdődik egy változás, a másik, hogyan módosul, a harmadik pedig, hogyan kap meghatározott keretet. A tizenkét sugár és a hét sík a könyv saját fogalmi térképéhez tartozik. A tudományban a fizikai mozgást mérésekkel, matematikai modellekkel vizsgáljuk; ez a jelképrendszer nem azok helyettesítője. Mi történik, ha két ember egyszerre húz egy kötelet különböző irányba?",
+      "source": "https://redwheelweiser.com/book/the-cosmic-doctrine-9781578631605/",
+      "pronunciationSpans": [
+        {
+          "display": "Fortune",
+          "spoken": "Forcsön",
+          "policy": "Hungarian Anna phonetic approximation, not independently native-certified"
+        }
+      ],
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "creation:deeper:scale",
+      "filename": "2a83117d85f5928a.mp3",
+      "text": "A kicsitől a nagyig. Egyetlen téglából még nem lesz ház, ám sok különbözően elrendezett téglából egészen eltérő épületek készülhetnek. Fortune is arra figyel, miként alkothatnak egyszerűnek képzelt elemek összetettebb rendszereket. A régi kozmikus atom, az örvény és a nagy lény az ő könyvében metafizikai képek. A mai fizikában az atomnak egészen más, kísérletekkel vizsgált jelentése van. A naprendszerek kialakulását is fizikai megfigyelésekből és modellekből tanuljuk, melyekben fontos a gravitáció, a gáz és a por. A kétféle magyarázatot nem szükséges egymással azonosítani: a könyv filozófiai kérdéseket tesz fel, a csillagászat mérhető folyamatokat kutat. Hogyan lehetne külön jelmagyarázatot készíteni a mese atomjához és a fizikai atomhoz?",
+      "textSha256": "0c2838b4106a07d8634e9c3ee8472b71f94050d570a847e2273e3b445288149b",
+      "bytes": 191442,
+      "sha256": "f8628ee012cb204fa4a18e7d6a45b013fba12bc50bd7eaae48d0cdd119cdc2cb",
+      "durationSeconds": 47.804082,
+      "renderedText": "A kicsitől a nagyig. Egyetlen téglából még nem lesz ház, ám sok különbözően elrendezett téglából egészen eltérő épületek készülhetnek. Forcsön is arra figyel, miként alkothatnak egyszerűnek képzelt elemek összetettebb rendszereket. A régi kozmikus atom, az örvény és a nagy lény az ő könyvében metafizikai képek. A mai fizikában az atomnak egészen más, kísérletekkel vizsgált jelentése van. A naprendszerek kialakulását is fizikai megfigyelésekből és modellekből tanuljuk, melyekben fontos a gravitáció, a gáz és a por. A kétféle magyarázatot nem szükséges egymással azonosítani: a könyv filozófiai kérdéseket tesz fel, a csillagászat mérhető folyamatokat kutat. Hogyan lehetne külön jelmagyarázatot készíteni a mese atomjához és a fizikai atomhoz?",
+      "source": "https://redwheelweiser.com/book/the-cosmic-doctrine-9781578631605/",
+      "pronunciationSpans": [
+        {
+          "display": "Fortune",
+          "spoken": "Forcsön",
+          "policy": "Hungarian Anna phonetic approximation, not independently native-certified"
+        }
+      ],
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "creation:deeper:awareness",
+      "filename": "87293283f6fa4999.mp3",
+      "text": "Az élményből gondolat. Amikor először látsz egy ismeretlen tárgyat, talán csak az alakjára figyelsz. Később felismered, mire való, és össze tudod kötni korábbi élményeiddel. A könyv a tudatot, az emlékezetet és az elme fejlődését úgy vizsgálja, mint a tapasztalat összerendeződésének nagy történetét. Az isteni szikra Fortune vallási-filozófiai jelképe az egyéni létezésre, nem kimutatható részecske. A modern pszichológia az észlelés, tanulás és emlékezet jelenségeit más módszerekkel kutatja. Ebben a mesében megfigyelhetjük, hogy ugyanazt az eseményt két ember különbözően értelmezheti. Ettől még mindkét embernek lehet értékes nézőpontja. Miben változott egy tárgyról alkotott véleményed, amikor többet megtudtál róla?",
+      "textSha256": "2ec701eaa024479c055710ef9fa14f1bbb0db04776743251a55742f5268d2a6d",
+      "bytes": 183919,
+      "sha256": "3c6759d1611772f782c694dc04246f0fb6398f289fff94f86bba6d9dc2f8a745",
+      "durationSeconds": 45.923265,
+      "renderedText": "Az élményből gondolat. Amikor először látsz egy ismeretlen tárgyat, talán csak az alakjára figyelsz. Később felismered, mire való, és össze tudod kötni korábbi élményeiddel. A könyv a tudatot, az emlékezetet és az elme fejlődését úgy vizsgálja, mint a tapasztalat összerendeződésének nagy történetét. Az isteni szikra Forcsön vallási-filozófiai jelképe az egyéni létezésre, nem kimutatható részecske. A modern pszichológia az észlelés, tanulás és emlékezet jelenségeit más módszerekkel kutatja. Ebben a mesében megfigyelhetjük, hogy ugyanazt az eseményt két ember különbözően értelmezheti. Ettől még mindkét embernek lehet értékes nézőpontja. Miben változott egy tárgyról alkotott véleményed, amikor többet megtudtál róla?",
+      "source": "https://redwheelweiser.com/book/the-cosmic-doctrine-9781578631605/",
+      "pronunciationSpans": [
+        {
+          "display": "Fortune",
+          "spoken": "Forcsön",
+          "policy": "Hungarian Anna phonetic approximation, not independently native-certified"
+        }
+      ],
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "creation:deeper:living-world",
+      "filename": "dda5786f84ca84cb.mp3",
+      "text": "Az élet sokféle képe. Fortune a világ fejlődését különféle hullámokkal és jelképes mesterekkel írja le. Az egyik az elindító lendületre, egy másik az alakuló szerkezetekre, a harmadik a gondolkodásra irányítja a figyelmet. Hasonlatként képzelj el egy közösséget, amelyben valaki ötletet ad, mások megépítik, megint mások továbbgondolják. A bolygói lény a könyvben spirituális elképzelés. A Föld valódi anyagi szerkezete, időjárása, élővilága és az élet evolúciója ezzel szemben külön tudományos kutatási területek. A természetben a változás nem azért megy végbe, mert egy jelképes tanító irányítja. A mesés képek inkább arra ösztönözhetnek, hogy észrevegyük a különböző folyamatok kapcsolatát. Milyen különböző feladatok szükségesek egy közös alkotás elkészítéséhez?",
+      "textSha256": "4a10b4061a3975a3b6c84199b998b4264e71e6dc95703f52f869f14419bff1af",
+      "bytes": 201787,
+      "sha256": "95c8105555bb7bc3a93e780e3980782e6bcf9286a5d576eff82088fca79ae468",
+      "durationSeconds": 50.390204,
+      "renderedText": "Az élet sokféle képe. Forcsön a világ fejlődését különféle hullámokkal és jelképes mesterekkel írja le. Az egyik az elindító lendületre, egy másik az alakuló szerkezetekre, a harmadik a gondolkodásra irányítja a figyelmet. Hasonlatként képzelj el egy közösséget, amelyben valaki ötletet ad, mások megépítik, megint mások továbbgondolják. A bolygói lény a könyvben spirituális elképzelés. A Föld valódi anyagi szerkezete, időjárása, élővilága és az élet evolúciója ezzel szemben külön tudományos kutatási területek. A természetben a változás nem azért megy végbe, mert egy jelképes tanító irányítja. A mesés képek inkább arra ösztönözhetnek, hogy észrevegyük a különböző folyamatok kapcsolatát. Milyen különböző feladatok szükségesek egy közös alkotás elkészítéséhez?",
+      "source": "https://redwheelweiser.com/book/the-cosmic-doctrine-9781578631605/",
+      "pronunciationSpans": [
+        {
+          "display": "Fortune",
+          "spoken": "Forcsön",
+          "policy": "Hungarian Anna phonetic approximation, not independently native-certified"
+        }
+      ],
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "creation:deeper:influences",
+      "filename": "2a31be8f438060fc.mp3",
+      "text": "Hatások és döntések. Egy döntésed egyszerre függhet attól, ami körülötted történik, és attól, ahogyan megértetted a helyzetet. Fortune a külvilág, a közösség és a belső élet összefüggéseit sokféle, egymásba ágyazott hatással szemlélteti. A Logoszt a könyv alkotó, értelmet adó elvként használja. A bolygókhoz és égi ritmusokhoz társított hatásokról szóló sziderikus asztrológia a mű történeti világképének része, nem igazolt fizikai vagy lélektani törvényszerűség. Valódi csillagászati hatás például a Nap sugárzása vagy a gravitáció. Egy ember döntéseit azonban nem lehet a csillagok állásából bizonyítottan megjósolni. A közösségi következményeket a saját cselekedeteinken is megfigyelhetjük. Milyen következménye lehet annak, ha valaki türelmesen meghallgatja a másikat?",
+      "textSha256": "9b2fc0a2d9c5766901bd0fed59a0cc52e66b52e9899e304245154c0bfea3ab4c",
+      "bytes": 201578,
+      "sha256": "bfd187e62ca9b2fca257ff7fa6edc9eaa1121347da3dcf7ba3f9e13bf17fdc5d",
+      "durationSeconds": 50.337959,
+      "renderedText": "Hatások és döntések. Egy döntésed egyszerre függhet attól, ami körülötted történik, és attól, ahogyan megértetted a helyzetet. Forcsön a külvilág, a közösség és a belső élet összefüggéseit sokféle, egymásba ágyazott hatással szemlélteti. A Logoszt a könyv alkotó, értelmet adó elvként használja. A bolygókhoz és égi ritmusokhoz társított hatásokról szóló sziderikus asztrológia a mű történeti világképének része, nem igazolt fizikai vagy lélektani törvényszerűség. Valódi csillagászati hatás például a Nap sugárzása vagy a gravitáció. Egy ember döntéseit azonban nem lehet a csillagok állásából bizonyítottan megjósolni. A közösségi következményeket a saját cselekedeteinken is megfigyelhetjük. Milyen következménye lehet annak, ha valaki türelmesen meghallgatja a másikat?",
+      "source": "https://redwheelweiser.com/book/the-cosmic-doctrine-9781578631605/",
+      "pronunciationSpans": [
+        {
+          "display": "Fortune",
+          "spoken": "Forcsön",
+          "policy": "Hungarian Anna phonetic approximation, not independently native-certified"
+        }
+      ],
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "creation:deeper:limits",
+      "filename": "003b255e4dc1f6d7.mp3",
+      "text": "Keretek, fordulópontok, új kezdetek. Néha akkor lehet befejezni valamit, ha megállunk, és eldöntjük, mi a fontos. Máskor egy régi szokás helyett új megoldást keresünk. Fortune a korlátozás, a változás, az ellentétes irányok és a középponthoz való közeledés képeivel gondolkodik az emberi fejlődésről. Ezek a fogalmak a könyv belső, spirituális rendszeréhez tartoznak. A hét halál kifejezése itt jelképes átalakulások megnevezése, nem fizikai halálra vagy veszélyes cselekvésre szólít fel. Gondolj inkább arra, ahogy kinövünk egy korábbi szerepet, megtanulunk bocsánatot kérni, vagy elengedünk egy sikertelen tervet. Egy gondolatot biztonságos, hétköznapi példával is meg lehet érteni. Van olyan készség, amelyhez egy korábbi szokásodat meg kellett változtatnod?",
+      "textSha256": "c0e18eb8b0337a97f544ecb95f9662bb7f267e224a93d87646db646bceb3c7f7",
+      "bytes": 197294,
+      "sha256": "6a56b73e6faa7ef41e629941e5184bfd576af58a64d6ae7a673f56ce4cdff044",
+      "durationSeconds": 49.266939,
+      "renderedText": "Keretek, fordulópontok, új kezdetek. Néha akkor lehet befejezni valamit, ha megállunk, és eldöntjük, mi a fontos. Máskor egy régi szokás helyett új megoldást keresünk. Forcsön a korlátozás, a változás, az ellentétes irányok és a középponthoz való közeledés képeivel gondolkodik az emberi fejlődésről. Ezek a fogalmak a könyv belső, spirituális rendszeréhez tartoznak. A hét halál kifejezése itt jelképes átalakulások megnevezése, nem fizikai halálra vagy veszélyes cselekvésre szólít fel. Gondolj inkább arra, ahogy kinövünk egy korábbi szerepet, megtanulunk bocsánatot kérni, vagy elengedünk egy sikertelen tervet. Egy gondolatot biztonságos, hétköznapi példával is meg lehet érteni. Van olyan készség, amelyhez egy korábbi szokásodat meg kellett változtatnod?",
+      "source": "https://redwheelweiser.com/book/the-cosmic-doctrine-9781578631605/",
+      "pronunciationSpans": [
+        {
+          "display": "Fortune",
+          "spoken": "Forcsön",
+          "policy": "Hungarian Anna phonetic approximation, not independently native-certified"
+        }
+      ],
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    },
+    {
+      "key": "creation:deeper:worldviews",
+      "filename": "ca13370e1ba4fff4.mp3",
+      "text": "Több út, közös otthon. A könyv kiegészítései különféle régi vallási, mitológiai és csillagképi motívumokkal térnek vissza a közös eredet és a fejlődés kérdéséhez. Az életfa, Hórusz, Erósz vagy a Szíriusz más-más kulturális hagyományokból kapott jelentést. Fortune ezeket a saját ezoterikus rendszerében kapcsolja össze. Nem kell egy vallási vagy filozófiai elképzelést elfogadni ahhoz, hogy megértsük, milyen kérdést próbál megválaszolni. A tudomány és a kultúrtörténet külön módszerekkel vizsgálja az ember és a világ kapcsolatát. Földünkön közös felelősségünk, hogy figyeljünk egymásra és megőrizzük a természetet. Ez a gondolat nemcsak egy mesében, hanem a mindennapi tetteinkben is fontos lehet. Hogyan mutatnád be a világot egy más kultúrából érkezett barátodnak?",
+      "textSha256": "7269d051de211afc42b4a4b66df6ce4d603fa75bdf1c0e0740c1b62a5e5aec2f",
+      "bytes": 195517,
+      "sha256": "9dd635f91f9f92ab87bf1f18a0dc8c62e406b9412cc71f6d297943bea7e1530a",
+      "durationSeconds": 48.822857,
+      "renderedText": "Több út, közös otthon. A könyv kiegészítései különféle régi vallási, mitológiai és csillagképi motívumokkal térnek vissza a közös eredet és a fejlődés kérdéséhez. Az életfa, Hórusz, Erósz vagy a Szíriusz más-más kulturális hagyományokból kapott jelentést. Forcsön ezeket a saját ezoterikus rendszerében kapcsolja össze. Nem kell egy vallási vagy filozófiai elképzelést elfogadni ahhoz, hogy megértsük, milyen kérdést próbál megválaszolni. A tudomány és a kultúrtörténet külön módszerekkel vizsgálja az ember és a világ kapcsolatát. Földünkön közös felelősségünk, hogy figyeljünk egymásra és megőrizzük a természetet. Ez a gondolat nemcsak egy mesében, hanem a mindennapi tetteinkben is fontos lehet. Hogyan mutatnád be a világot egy más kultúrából érkezett barátodnak?",
+      "source": "https://redwheelweiser.com/book/the-cosmic-doctrine-9781578631605/",
+      "pronunciationSpans": [
+        {
+          "display": "Fortune",
+          "spoken": "Forcsön",
+          "policy": "Hungarian Anna phonetic approximation, not independently native-certified"
+        }
+      ],
+      "status": "RENDERED_APPROXIMATION_NATIVE_LISTENING_PENDING"
+    }
+  ]
+}
