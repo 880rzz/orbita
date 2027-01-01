@@ -5340,6 +5340,201 @@
       "path": "assets/v1/satellites/catalog-update.json",
       "sha256": "137a1be0d7ec6e64e940dec310345c31ac5cfc6117d2bc459108c046967321ed",
       "size": 231698
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/0db6b95960921348.mp3",
+      "sha256": "739acf735cb5cab39707fed21b4f3ddff1849c4ceb6d61c21a044803903d46cf",
+      "size": 78907
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/151354d64b6d0881.mp3",
+      "sha256": "62e01202a53d3fe5daf335b1274174e01bc20531781acbacb26984d327161c2d",
+      "size": 60830
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/17c3635d62648005.mp3",
+      "sha256": "2f994f442582c107812085c02b317b4b56a46a9ba0b2c0a6a6e677adb35e3a2c",
+      "size": 62502
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/1ff9ca0849b1f740.mp3",
+      "sha256": "b944720591e5f5e0d4185819452daac4a18d42f32364ca8f8006e2a7eef2314c",
+      "size": 126241
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/2be6a80a584f753b.mp3",
+      "sha256": "a9222e63f1935b0b54326871a46e306a73676a346e15e89d4fe06aa5e23d2113",
+      "size": 123106
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/33fd5042079d8122.mp3",
+      "sha256": "d7764b65863dbce86a5e8f531bb8c9089a6bdc54cfcf2dbb072195a03b98f37a",
+      "size": 193114
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/372ee315fed3a6c9.mp3",
+      "sha256": "75aea3e13e4948f2b412de15e79e7a81efcbdb601dc335993484415055f1f564",
+      "size": 11093
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/3c55f1b64f0077f9.mp3",
+      "sha256": "be42b6e2fa4ee8af13201c193732b005a4163ce56abaa1c5d9b42018ee213dd4",
+      "size": 45366
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/47fbd452361ba9d7.mp3",
+      "sha256": "464b0d2c70835e05c27a5d563c1670b726647db6d8fe786eda39d9adb77ad048",
+      "size": 163230
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/4a8c22fe01bd2019.mp3",
+      "sha256": "e3791b04b557702e3033da46ba8a654fa5cb6a1a9545302f3a86fce05a1a6146",
+      "size": 10884
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/4cbf746d4597917f.mp3",
+      "sha256": "3b9c6ea136f817250627c196823ea148a70189cd083150903e781409c4fd8d4d",
+      "size": 10048
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/4f35fd07039bac06.mp3",
+      "sha256": "a9af11a656aaec15dfa46da7fd92de3a788d7cdefbc07efa92f992d5881f5db6",
+      "size": 154975
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/503045710ad82e2a.mp3",
+      "sha256": "d57eb0aea0b9164b87b08639f6de825f1577b8530c48b1cd32629ba9b9a6757a",
+      "size": 10362
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/533797296c06c709.mp3",
+      "sha256": "b7494f0fcd3dcb7bb1b2b0c16ca93aa5d6042ab8c55c308ed58b0b163b9e0026",
+      "size": 50695
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/57cb19c328f1c488.mp3",
+      "sha256": "5aa9c117ed384911fe5f0fbbbf30aff1b4155a60bb2e0ade828a2c8329bf8b31",
+      "size": 178590
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/6ef67c919980de71.mp3",
+      "sha256": "b33c5c7e65f48722651be9507f3080628a5a386574680b2de21a2e0f7cc0cad8",
+      "size": 52889
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/733e9af15e9d699a.mp3",
+      "sha256": "38667f259af1e37a5005702bdaad6323b76339bcc87081f84214357459c3711e",
+      "size": 39096
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/7a872ac0593860ae.mp3",
+      "sha256": "3e2a96764e35b12dfecae83172cd692149b38dac6c2979dd6405c93acdabbc90",
+      "size": 164170
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/7f4638464aa33db0.mp3",
+      "sha256": "76d620836c39a6ed28176ee10262722d6c72b2b746ed861e27501b45d4ab4667",
+      "size": 10048
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/952c54fa59631628.mp3",
+      "sha256": "cb00720880a8c8db3a1e63769228005e2411067892421697506dee271c681f39",
+      "size": 33349
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/958371d1f5c39ac2.mp3",
+      "sha256": "03e2fc73e51042d81c4e7acda931393957a31e0e62b0f78816c25aca2277a310",
+      "size": 133659
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/9d85985a37959814.mp3",
+      "sha256": "0adf401c6ae052943548dc5e5b0b21bc11bbad96b3156d6ed22b36a96a03c62c",
+      "size": 34185
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/a42775d148680787.mp3",
+      "sha256": "5e70c403681e6765c68f9f1e1a17db19dd2e1d34c65d0f6544a234e62ec09e64",
+      "size": 40350
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/a75235e67e737ea8.mp3",
+      "sha256": "36a523300e9f2ba1dfd417f95dfa8661a5bfc0c99e1727ef7118c88204b9e90d",
+      "size": 10466
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/aaa8842dfb1cfe18.mp3",
+      "sha256": "27c78c29b9be6a642773b60bccf30b70a69fcd0e8127847051e52af67130ed47",
+      "size": 46410
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/b86e037085a175b9.mp3",
+      "sha256": "f5705eb29207613c1cdac76aef2d117ba1a250469dd3d6700f001508cd5a9a69",
+      "size": 78698
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/bbe3ad94c3a279e6.mp3",
+      "sha256": "89e0fe02bf90d9d05d1db6bfbd75e5533d1cac914f87a669917d992d0f7d82b7",
+      "size": 8899
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/bc31eea39fb50d8a.mp3",
+      "sha256": "1a94d67dd02ae682241720f162b2c35e04fed58c6bb50d0380ef089f709b750e",
+      "size": 9839
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/c0154eb2efd23b71.mp3",
+      "sha256": "d47f4cb43d42b3fc6cb77b9dce3ee892b655d5d624b28f64ea28b76c7c0ad669",
+      "size": 75772
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/c1ed92bb887f77e2.mp3",
+      "sha256": "043a295c7277ecd2ed670168779186b43a0fbedf498c247f4172f7fd13794bc6",
+      "size": 76608
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/c41ee5c754d35c5e.mp3",
+      "sha256": "ef6a8f25f8d9eb9b8fada5aae3c4a82caf8952b10f748bd3a7bd7aa1510ef898",
+      "size": 179113
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/c8530ca3ff14167e.mp3",
+      "sha256": "deb78bf28b051dfca5463610ba28826a30789f5f4dd249c3692900537df32f03",
+      "size": 10257
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/d649dbf6979bfde7.mp3",
+      "sha256": "22487acd3526969f8252fbf5a424ce559d69a669754222d0f3db0f188c336d83",
+      "size": 43589
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/db704682ce63e91a.mp3",
+      "sha256": "485ec2c7ed370fd8543b7a53def3e94d95a9de7555bf0d125c9919c97ece7f34",
+      "size": 24781
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/e34157d281c8e8aa.mp3",
+      "sha256": "bc6118b3945899694592fa915e243787eaa050d6a7a27c7dcd02c32a1f3a863a",
+      "size": 53934
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/e3d88d24afc8dedc.mp3",
+      "sha256": "9631e6d3d62f1962424aca6130926ad464bde0991809cc782d9e4678096c41fd",
+      "size": 68980
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/e62260d17fed9875.mp3",
+      "sha256": "3296bb344aea2e030931d7dcad41b13dc1960165872f96403a0b0c5d7e564fed",
+      "size": 120494
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/fc1b560adc934d38.mp3",
+      "sha256": "81e42967b295f75f4e86b0c3198efb0e3e2e09d68b9e583fbada43fa81f30a6b",
+      "size": 10884
+    },
+    {
+      "path": "assets/v1/narration-pronunciation-v118/manifest.json",
+      "sha256": "7eae993c5574d736389e2e6d77ac4bb9b857ff276beb74d6d4555ba6e1941c68",
+      "size": 68295
     }
   ]
 }
