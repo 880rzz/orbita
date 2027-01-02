@@ -1,0 +1,14 @@
+ORBITA — AI-narráció, magyar nyelv
+Hang: Anna, hu_HU-anna-medium (Piper 1.9.2, Open Home Foundation / OHF-Voice).
+Szintetikusan felolvasott, gyermekbarát magyar, NASA/JPL-forrású eredeti oktatási magyarázat. Nem eredeti emberi hangfelvétel.
+Magyar hangadat: OHF-Voice/voice-datasets — CC0.
+https://github.com/OHF-Voice/voice-datasets
+A hangmodell tanítási alapja: Hi-Fi Multi-Speaker English TTS (Hi-Fi TTS), Cori Samuel (92. felolvasó), CC BY 4.0.
+https://www.openslr.org/109/
+https://creativecommons.org/licenses/by/4.0/
+Modell és modellkártya: https://huggingface.co/rhasspy/piper-voices/tree/main/hu/hu_HU/anna/medium
+Teljes tanítási lánc kereskedelmi használatának dokumentációja: https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md
+Piper motor (GPL-3.0-or-later): https://github.com/OHF-Voice/piper1-gpl
+A motor futtatása helyben történt, a publikált fájlok csak a szintetizált MP3 hangot tartalmazzák; modell és futtatókörnyezet nem kerül a webalkalmazásba.
+A hanganyag szintetizálása után a hangerőt normalizáltuk és MP3-ba tömörítettük.
+Model checksum SHA-256: 134086669d0c0565672a4d9db812d8a8578d8dfc8f675a3f730456cf535bd1f2
