@@ -6578,8 +6578,8 @@
     },
     {
       "path": "assets/v1/freshness/astro-daily.json",
-      "sha256": "f00758c73bfe4d36838b27acf995f0327b05b0e7399a97eb193be351e7e82bbd",
-      "size": 1348
+      "sha256": "78d6e188e1c906b9e512da0ea7984aa3f522d621fceefe5ca7bddebec8b23b65",
+      "size": 1344
     }
   ]
 }
