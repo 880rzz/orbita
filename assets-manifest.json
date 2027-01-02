@@ -5338,8 +5338,8 @@
     },
     {
       "path": "assets/v1/satellites/catalog-update.json",
-      "sha256": "137a1be0d7ec6e64e940dec310345c31ac5cfc6117d2bc459108c046967321ed",
-      "size": 231698
+      "sha256": "5f2d89ce71475dfc4133a851f10f31110a8c65fb4d4a10e72c408cbf0a915a58",
+      "size": 232560
     },
     {
       "path": "assets/v1/narration-pronunciation-v118/0db6b95960921348.mp3",
