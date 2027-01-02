@@ -6580,6 +6580,156 @@
       "path": "assets/v1/freshness/astro-daily.json",
       "sha256": "78d6e188e1c906b9e512da0ea7984aa3f522d621fceefe5ca7bddebec8b23b65",
       "size": 1344
+    },
+    {
+      "path": "assets/v1/narration-v144/VOICE-CREDIT.txt",
+      "sha256": "e8dcce980fd888622639472913c6c9bf386c53008b6f96d68934c460e4d6aa1c",
+      "size": 1219
+    },
+    {
+      "path": "assets/v1/narration-v144/archive-curiosity.mp3",
+      "sha256": "ad1a5627a49e19918a158561114f94a54372662699cb91cb891965e1a041667a",
+      "size": 288095
+    },
+    {
+      "path": "assets/v1/narration-v144/archive-huygens.mp3",
+      "sha256": "ab4064331c20ebeaad812518dce0e4c72f0eb62a6a7e2c93c6af36642393dc63",
+      "size": 286946
+    },
+    {
+      "path": "assets/v1/narration-v144/archive-perseverance.mp3",
+      "sha256": "ed65d257854345e51a0ae253a5036c1f29cae61fd6e39dac1e5ce307f2042a0a",
+      "size": 304187
+    },
+    {
+      "path": "assets/v1/narration-v144/archive-philae.mp3",
+      "sha256": "7ee1a26c7341b5703bd4985a56511c7a90da1551dc303f2940e26a39df92d5f4",
+      "size": 321950
+    },
+    {
+      "path": "assets/v1/narration-v144/archive-viking-lander.mp3",
+      "sha256": "090ae762b90dac8343a02c812f6baf510b305efa9175437aa3c5de8bab63ee56",
+      "size": 342221
+    },
+    {
+      "path": "assets/v1/narration-v144/corrected-cassini.mp3",
+      "sha256": "785d2d6f8e66f622dd0c053de51c2efbb3de45b6262886b048c7660c79690cce",
+      "size": 173888
+    },
+    {
+      "path": "assets/v1/narration-v144/corrected-europa-clipper.mp3",
+      "sha256": "2962b94e41d2c2e7d89750845f20861ac2f71d5c973cf2dd60b2c75b71d0d276",
+      "size": 156438
+    },
+    {
+      "path": "assets/v1/narration-v144/corrected-galileo.mp3",
+      "sha256": "aa6322669ea32e517fda84452df03ff9edd294123564f1c158b0e3e6f9af14ac",
+      "size": 160200
+    },
+    {
+      "path": "assets/v1/narration-v144/corrected-juice.mp3",
+      "sha256": "ec4fbc4c9515bf71d190bd2062c08054a1ee81404640ce7fe59fbda8c357909c",
+      "size": 156438
+    },
+    {
+      "path": "assets/v1/narration-v144/corrected-juno.mp3",
+      "sha256": "4cd8d9fcf700eb3b286131b0581aef79a18b6d80d684b31fa827ff8239e1105b",
+      "size": 152572
+    },
+    {
+      "path": "assets/v1/narration-v144/corrected-lro.mp3",
+      "sha256": "85be95c3ea55e602e1e72f582c56cbcf571b899350aad04fa6d381ed4620c77b",
+      "size": 159573
+    },
+    {
+      "path": "assets/v1/narration-v144/corrected-mars-reconnaissance-orbiter.mp3",
+      "sha256": "b38d14086890ede46c52cb5f860905e71f50a454025aedafdb5d2937d8605acd",
+      "size": 136690
+    },
+    {
+      "path": "assets/v1/narration-v144/corrected-voyager-1.mp3",
+      "sha256": "f32cef04777097ac064e9403919295b5cb64c329dd03a456d060ec355d8de4dc",
+      "size": 155184
+    },
+    {
+      "path": "assets/v1/narration-v144/manifest.json",
+      "sha256": "1cd57059ad6f5086955b4a168c2ba8eee08bbb1295f0771ecb3da749f57b5225",
+      "size": 46993
+    },
+    {
+      "path": "assets/v1/narration-v144/moon-s-2003-j23.mp3",
+      "sha256": "d61a198b097a303028e56724d03d33f3af3dd36632636ba32be3cde4f0dfd124",
+      "size": 45784
+    },
+    {
+      "path": "assets/v1/narration-v144/moon-s-2003-j24.mp3",
+      "sha256": "af3b2d8d9bab81bd6dfe890bf986f1ce36e852bbeb655ee77650a562fcc3d525",
+      "size": 79220
+    },
+    {
+      "path": "assets/v1/narration-v144/moon-s-2010-j3.mp3",
+      "sha256": "c454a72c58b56f7f4bc9fec17531db3785064d8d68a2f85b245792f622a4c479",
+      "size": 95103
+    },
+    {
+      "path": "assets/v1/narration-v144/moon-s-2010-j4.mp3",
+      "sha256": "a46c990d5402767c0179856c54d7286d2eb19a84f32dee541948bf57c5d1a79e",
+      "size": 89042
+    },
+    {
+      "path": "assets/v1/narration-v144/moon-s-2010-j5.mp3",
+      "sha256": "46a77148e277f00c34a4f8061784ccf359ec0182baad22354bc8a466c2420cf1",
+      "size": 67726
+    },
+    {
+      "path": "assets/v1/narration-v144/moon-s-2010-j6.mp3",
+      "sha256": "4934a90690a75b0ebd1c06b158053d9bee756966d46756a7c5e3b06004d8aa49",
+      "size": 84758
+    },
+    {
+      "path": "assets/v1/narration-v144/moon-s-2016-j1.mp3",
+      "sha256": "31813bb21dd3455e4c9459303eaaede2141ceedb738ed51d9edbefa7f66f7615",
+      "size": 66368
+    },
+    {
+      "path": "assets/v1/narration-v144/moon-s-2017-j1.mp3",
+      "sha256": "33a103ae2e5ebe3b4b10fae8a8a0c3f0bda5c37812f8a18261158eadbbc1f65e",
+      "size": 92699
+    },
+    {
+      "path": "assets/v1/narration-v144/moon-s-2017-j2.mp3",
+      "sha256": "8de45809c5477b5f4a30b26b46272aae075d6480111cecc8314ae2602d46212b",
+      "size": 74518
+    },
+    {
+      "path": "assets/v1/narration-v144/moon-s-2017-j3.mp3",
+      "sha256": "786cd3e442cb974043f271e0fb41c1291f80682eab99a5ca1021cc4eaabec613",
+      "size": 71384
+    },
+    {
+      "path": "assets/v1/narration-v144/moon-s-2017-j5.mp3",
+      "sha256": "ac6a19d607c47a22a654d3c2e221bc55c5e4dc24cdce3111d10a267b9a457e77",
+      "size": 54561
+    },
+    {
+      "path": "assets/v1/narration-v144/moon-s-2017-j6.mp3",
+      "sha256": "33a21358030369134156bd064637df8b95f5d237505693c6a8097c8bf7bc1e36",
+      "size": 79325
+    },
+    {
+      "path": "assets/v1/narration-v144/moon-s-2017-j7.mp3",
+      "sha256": "9ce825f23545051ecc39c4a161530d6c53677a069ac92d797f6ddb52765eef81",
+      "size": 72219
+    },
+    {
+      "path": "assets/v1/narration-v144/moon-s-2017-j8.mp3",
+      "sha256": "8c86be73662f2d31762fac9c89e5788859783fbf5ace9735c7e0e7a1a387e310",
+      "size": 68876
+    },
+    {
+      "path": "assets/v1/narration-v144/moon-s-2017-j9.mp3",
+      "sha256": "8e7073cbd8fa87a90eea3189b187431bd675c03237f8bd11d7a548987ad5f334",
+      "size": 76504
     }
   ]
 }
